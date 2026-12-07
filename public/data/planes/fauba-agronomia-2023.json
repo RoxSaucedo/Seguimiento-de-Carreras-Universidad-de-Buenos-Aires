@@ -1,0 +1,1100 @@
+{
+  "schemaVersion": 1,
+  "id": "fauba-agronomia-2023",
+  "facultad": "Facultad de Agronomía",
+  "facultadSigla": "FAUBA",
+  "carrera": "Agronomía (Título: Ingeniero/a Agrónomo/a)",
+  "planNombre": "Plan 2021 — T.O. 2023 (ACS-2023-305)",
+  "anioPlan": 2023,
+  "esEjemplo": false,
+  "fuenteOficial": "FAUBA — ACS-2023-305-UBA-SG#REC (EX-2023-01403097)",
+  "ultimaActualizacion": "2026-12-07",
+  "notasPlan": "Plan 2021 (Texto Ordenado 2023, ACS-2023-305). Duración teórica: 5 años y medio (11 cuatrimestres), 234,5 créditos / 3752 horas totales (1 crédito = 16 hs): CBC (6 materias, 35 cr), 48 materias obligatorias del Ciclo Profesional (184 cr), 13,5 créditos de asignaturas electivas (6 cr Producción Animal, 3,5 cr Producción Vegetal, 4 cr Libre Elección) y 2 créditos de asignaturas optativas. Regla general: para cursar y aprobar se requieren correlativas aprobadas, salvo excepciones con regularización habilitada. Título intermedio: Bachiller Universitario en Agronomía (asignaturas #1 a #28, 117 cr / 1872 hs).",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "aprobada",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "agro-01",
+      "codigo": "CBC-01",
+      "nombre": "Matemática",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 144,
+      "creditos": 9,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "agro-02",
+      "codigo": "CBC-02",
+      "nombre": "Química",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "creditos": 6,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "agro-03",
+      "codigo": "CBC-03",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "agro-04",
+      "codigo": "CBC-04",
+      "nombre": "Biología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "creditos": 6,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "agro-05",
+      "codigo": "CBC-05",
+      "nombre": "Física e Introducción a la Biofísica",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "creditos": 6,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "agro-06",
+      "codigo": "CBC-06",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "agro-07",
+      "codigo": "7",
+      "nombre": "Química Aplicada",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80,
+      "creditos": 5,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada" }]
+    },
+    {
+      "id": "agro-08",
+      "codigo": "8",
+      "nombre": "Biomoléculas",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada" }]
+    },
+    {
+      "id": "agro-09",
+      "codigo": "9",
+      "nombre": "Física Aplicada",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "creditos": 3,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada" }]
+    },
+    {
+      "id": "agro-10",
+      "codigo": "10",
+      "nombre": "Estadística General",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80,
+      "creditos": 5,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada" }]
+    },
+    {
+      "id": "agro-11",
+      "codigo": "11",
+      "nombre": "Botánica Morfológica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada" }]
+    },
+    {
+      "id": "agro-12",
+      "codigo": "12",
+      "nombre": "Bioquímica Aplicada",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "materia", "materiaId": "agro-08", "condicion": "regular" }],
+      "correlativasFinal": [{ "tipo": "materia", "materiaId": "agro-08", "condicion": "regular" }]
+    },
+    {
+      "id": "agro-13",
+      "codigo": "13",
+      "nombre": "Edafología",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80,
+      "creditos": 5,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "materia", "materiaId": "agro-07", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-09", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "materia", "materiaId": "agro-07", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-09", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "agro-14",
+      "codigo": "14",
+      "nombre": "Climatología y Agrometeorología",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "materia", "materiaId": "agro-10", "condicion": "aprobada" }],
+      "correlativasFinal": [{ "tipo": "materia", "materiaId": "agro-10", "condicion": "aprobada" }]
+    },
+    {
+      "id": "agro-15",
+      "codigo": "15",
+      "nombre": "Botánica Sistemática",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "materia", "materiaId": "agro-11", "condicion": "aprobada" }],
+      "correlativasFinal": [{ "tipo": "materia", "materiaId": "agro-11", "condicion": "aprobada" }]
+    },
+    {
+      "id": "agro-16",
+      "codigo": "16",
+      "nombre": "Inglés",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 2,
+      "cargaHorariaTotal": 32,
+      "creditos": 2,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada" }]
+    },
+    {
+      "id": "agro-17",
+      "codigo": "17",
+      "nombre": "Informática",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "2° Cuatrimestre (Bimestral)",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 32,
+      "creditos": 2,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada" }]
+    },
+    {
+      "id": "agro-18",
+      "codigo": "18",
+      "nombre": "Fisiología de las Plantas Superiores",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "materia", "materiaId": "agro-12", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-11", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-14", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "materia", "materiaId": "agro-12", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-11", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-14", "condicion": "regular" }
+      ]
+    },
+    {
+      "id": "agro-19",
+      "codigo": "19",
+      "nombre": "Genética",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80,
+      "creditos": 5,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "materia", "materiaId": "agro-12", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-11", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-10", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-16", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "materia", "materiaId": "agro-12", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-11", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-10", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-16", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "agro-20",
+      "codigo": "20",
+      "nombre": "Microbiología Agrícola y Ambiental",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "creditos": 3,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "materia", "materiaId": "agro-12", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-13", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "materia", "materiaId": "agro-12", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-13", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "agro-21",
+      "codigo": "21",
+      "nombre": "Bases Biológicas para la Producción Animal",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "materia", "materiaId": "agro-12", "condicion": "aprobada" }],
+      "correlativasFinal": [{ "tipo": "materia", "materiaId": "agro-12", "condicion": "aprobada" }]
+    },
+    {
+      "id": "agro-22",
+      "codigo": "22",
+      "nombre": "Topografía Agrícola",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada" }]
+    },
+    {
+      "id": "agro-23",
+      "codigo": "23",
+      "nombre": "Producción Vegetal",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "creditos": 3,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "materia", "materiaId": "agro-18", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-15", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-14", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "materia", "materiaId": "agro-18", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-15", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-14", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "agro-24",
+      "codigo": "24",
+      "nombre": "Ecología",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "materia", "materiaId": "agro-15", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-13", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-18", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-14", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "materia", "materiaId": "agro-15", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-13", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-18", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-14", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "agro-25",
+      "codigo": "25",
+      "nombre": "Nutrición y Alimentación Animal",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "materia", "materiaId": "agro-08", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-21", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-20", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "materia", "materiaId": "agro-08", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-21", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-20", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "agro-26",
+      "codigo": "26",
+      "nombre": "Economía Política",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "materia", "materiaId": "agro-17", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-10", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "materia", "materiaId": "agro-17", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-10", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "agro-27",
+      "codigo": "27",
+      "nombre": "Modelos Estadísticos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "creditos": 3,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "materia", "materiaId": "agro-10", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-17", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "materia", "materiaId": "agro-10", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-17", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "agro-28",
+      "codigo": "28",
+      "nombre": "Taller de Práctica I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 2,
+      "cargaHorariaTotal": 32,
+      "creditos": 2,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Se requiere ser alumno regular de la Facultad (CBC aprobado) con al menos 60% de presencialidad / práctica en territorio."
+    },
+    {
+      "id": "agro-29",
+      "codigo": "29",
+      "nombre": "Malezas",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 2.5,
+      "cargaHorariaTotal": 40,
+      "creditos": 2.5,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "materia", "materiaId": "agro-23", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-24", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "materia", "materiaId": "agro-23", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-24", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "agro-30",
+      "codigo": "30",
+      "nombre": "Producción y Utilización de Forrajes",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80,
+      "creditos": 5,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "materia", "materiaId": "agro-23", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-25", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "materia", "materiaId": "agro-23", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-25", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "agro-31",
+      "codigo": "31",
+      "nombre": "Mejoramiento Genético",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "materia", "materiaId": "agro-19", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-27", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "materia", "materiaId": "agro-19", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-27", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "agro-32",
+      "codigo": "32",
+      "nombre": "Economía Agrícola",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "materia", "materiaId": "agro-26", "condicion": "aprobada" }],
+      "correlativasFinal": [{ "tipo": "materia", "materiaId": "agro-26", "condicion": "aprobada" }]
+    },
+    {
+      "id": "agro-33",
+      "codigo": "33",
+      "nombre": "Teledetección y Sistemas de Información Geográfica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 2,
+      "cargaHorariaTotal": 32,
+      "creditos": 2,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "materia", "materiaId": "agro-24", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-22", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-17", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "materia", "materiaId": "agro-24", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-22", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-17", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "agro-34",
+      "codigo": "34",
+      "nombre": "Fitopatología",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "creditos": 3,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "materia", "materiaId": "agro-23", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-20", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "materia", "materiaId": "agro-23", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-20", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "agro-35",
+      "codigo": "35",
+      "nombre": "Zoología Agrícola",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "creditos": 3,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "materia", "materiaId": "agro-23", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-24", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "materia", "materiaId": "agro-23", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-24", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "agro-36",
+      "codigo": "36",
+      "nombre": "Fertilidad de Suelos y Fertilización",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80,
+      "creditos": 5,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "materia", "materiaId": "agro-24", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-20", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "materia", "materiaId": "agro-24", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-20", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "agro-37",
+      "codigo": "37",
+      "nombre": "Máquinas Agrícolas",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80,
+      "creditos": 5,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "materia", "materiaId": "agro-13", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-22", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "materia", "materiaId": "agro-13", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-22", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "agro-38",
+      "codigo": "38",
+      "nombre": "Taller de Trabajo Final",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 1,
+      "cargaHorariaTotal": 16,
+      "creditos": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 28,
+          "condicion": "aprobada",
+          "materiaIds": [
+            "agro-01","agro-02","agro-03","agro-04","agro-05","agro-06",
+            "agro-07","agro-08","agro-09","agro-10","agro-11","agro-12","agro-13","agro-14","agro-15","agro-16","agro-17",
+            "agro-18","agro-19","agro-20","agro-21","agro-22","agro-23","agro-24","agro-25","agro-26","agro-27","agro-28"
+          ],
+          "label": "Asignaturas #1 a #28 aprobadas (1° a 3° año / Bachiller)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 28,
+          "condicion": "aprobada",
+          "materiaIds": [
+            "agro-01","agro-02","agro-03","agro-04","agro-05","agro-06",
+            "agro-07","agro-08","agro-09","agro-10","agro-11","agro-12","agro-13","agro-14","agro-15","agro-16","agro-17",
+            "agro-18","agro-19","agro-20","agro-21","agro-22","agro-23","agro-24","agro-25","agro-26","agro-27","agro-28"
+          ],
+          "label": "Asignaturas #1 a #28 aprobadas (1° a 3° año / Bachiller)"
+        }
+      ]
+    },
+    {
+      "id": "agro-39",
+      "codigo": "39",
+      "nombre": "Taller de Práctica II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 2,
+      "cargaHorariaTotal": 32,
+      "creditos": 2,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "materia", "materiaId": "agro-28", "condicion": "aprobada" }],
+      "correlativasFinal": [{ "tipo": "materia", "materiaId": "agro-28", "condicion": "aprobada" }]
+    },
+    {
+      "id": "agro-40",
+      "codigo": "40",
+      "nombre": "Sociología y Extensión Agrarias",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "materia", "materiaId": "agro-32", "condicion": "aprobada" }],
+      "correlativasFinal": [{ "tipo": "materia", "materiaId": "agro-32", "condicion": "aprobada" }]
+    },
+    {
+      "id": "agro-41",
+      "codigo": "41",
+      "nombre": "Producción Lechera",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "materia", "materiaId": "agro-25", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-31", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "materia", "materiaId": "agro-25", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-31", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "agro-42",
+      "codigo": "42",
+      "nombre": "Producción de Carne Bovina",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "materia", "materiaId": "agro-25", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-31", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "materia", "materiaId": "agro-25", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-31", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "agro-43",
+      "codigo": "43",
+      "nombre": "Protección Vegetal",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "creditos": 3,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "materia", "materiaId": "agro-34", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-35", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-29", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "materia", "materiaId": "agro-34", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-35", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-29", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "agro-44",
+      "codigo": "44",
+      "nombre": "Derechos Humanos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "1° Cuatrimestre (Bimestral)",
+      "cargaHoraria": 2,
+      "cargaHorariaTotal": 16,
+      "creditos": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "materia", "materiaId": "agro-32", "condicion": "aprobada" }],
+      "correlativasFinal": [{ "tipo": "materia", "materiaId": "agro-32", "condicion": "aprobada" }]
+    },
+    {
+      "id": "agro-45",
+      "codigo": "45",
+      "nombre": "Producción de Granos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "creditos": 6,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "materia", "materiaId": "agro-43", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-36", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-37", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "materia", "materiaId": "agro-43", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-36", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-37", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "agro-46",
+      "codigo": "46",
+      "nombre": "Conservación y Planificación del Uso de la Tierra",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80,
+      "creditos": 5,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "materia", "materiaId": "agro-30", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-36", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-37", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "materia", "materiaId": "agro-30", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-36", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-37", "condicion": "regular" }
+      ]
+    },
+    {
+      "id": "agro-47",
+      "codigo": "47",
+      "nombre": "Horticultura",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "materia", "materiaId": "agro-43", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-36", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "materia", "materiaId": "agro-43", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-36", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "agro-48",
+      "codigo": "48",
+      "nombre": "Sistemas de Riego y Drenaje",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "materia", "materiaId": "agro-23", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-36", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-37", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "materia", "materiaId": "agro-23", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-36", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-37", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "agro-49",
+      "codigo": "49",
+      "nombre": "Taller de Práctica III",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 2,
+      "cargaHorariaTotal": 32,
+      "creditos": 2,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "materia", "materiaId": "agro-39", "condicion": "aprobada" }],
+      "correlativasFinal": [{ "tipo": "materia", "materiaId": "agro-39", "condicion": "aprobada" }]
+    },
+    {
+      "id": "agro-50",
+      "codigo": "50",
+      "nombre": "Fruticultura",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 3.5,
+      "cargaHorariaTotal": 56,
+      "creditos": 3.5,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "materia", "materiaId": "agro-43", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-48", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "materia", "materiaId": "agro-43", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-48", "condicion": "regular" }
+      ]
+    },
+    {
+      "id": "agro-51",
+      "codigo": "51",
+      "nombre": "Producción Forestal",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "materia", "materiaId": "agro-43", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-36", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "materia", "materiaId": "agro-43", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-36", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "agro-52",
+      "codigo": "52",
+      "nombre": "Administración Rural",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "materia", "materiaId": "agro-32", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-45", "condicion": "regular" },
+        { "tipo": "materia", "materiaId": "agro-46", "condicion": "regular" },
+        { "tipo": "anyOf", "opciones": ["agro-42", "agro-41"], "condicion": "aprobada", "label": "Producción de Carne Bovina o Producción Lechera" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "materia", "materiaId": "agro-32", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-45", "condicion": "regular" },
+        { "tipo": "materia", "materiaId": "agro-46", "condicion": "regular" },
+        { "tipo": "anyOf", "opciones": ["agro-42", "agro-41"], "condicion": "aprobada", "label": "Producción de Carne Bovina o Producción Lechera" }
+      ]
+    },
+    {
+      "id": "agro-53",
+      "codigo": "53",
+      "nombre": "Mercados Agropecuarios",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "creditos": 3,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "materia", "materiaId": "agro-32", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-45", "condicion": "regular" },
+        { "tipo": "anyOf", "opciones": ["agro-47", "agro-51", "agro-50"], "condicion": "aprobada", "label": "Horticultura, Producción Forestal o Fruticultura (o electiva vegetal)" },
+        { "tipo": "anyOf", "opciones": ["agro-42", "agro-41"], "condicion": "aprobada", "label": "Producción de Carne Bovina o Producción Lechera (o electiva animal)" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "materia", "materiaId": "agro-32", "condicion": "aprobada" },
+        { "tipo": "materia", "materiaId": "agro-45", "condicion": "regular" },
+        { "tipo": "anyOf", "opciones": ["agro-47", "agro-51", "agro-50"], "condicion": "aprobada", "label": "Horticultura, Producción Forestal o Fruticultura (o electiva vegetal)" },
+        { "tipo": "anyOf", "opciones": ["agro-42", "agro-41"], "condicion": "aprobada", "label": "Producción de Carne Bovina o Producción Lechera (o electiva animal)" }
+      ]
+    },
+    {
+      "id": "agro-54",
+      "codigo": "54",
+      "nombre": "Trabajo Final",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 14,
+      "cargaHorariaTotal": 224,
+      "creditos": 14,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada" },
+        { "tipo": "tramoCompleto", "tramo": "carrera", "excludeIds": ["agro-54"], "condicion": "aprobada", "label": "Todas las asignaturas obligatorias (#1 a #53) aprobadas" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada" },
+        { "tipo": "tramoCompleto", "tramo": "carrera", "excludeIds": ["agro-54"], "condicion": "aprobada", "label": "Todas las asignaturas obligatorias (#1 a #53) aprobadas" }
+      ],
+      "descripcion": "Requiere además haber aprobado 13,5 créditos en asignaturas electivas y 2 créditos en asignaturas optativas (220,5 créditos totales previos)."
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridosCreditos": 15.5,
+      "descripcion": "13,5 créditos de asignaturas electivas (6 cr de Producción Animal, 3,5 cr de Producción Vegetal y 4 cr de Libre Elección) más 2 créditos de asignaturas optativas.",
+      "sugeridas": [
+        { "id": "agro-el-01", "nombre": "[Animal] Producción Aviar (req. Nutrición Animal y Mejoramiento Genético)", "creditos": 2, "cargaHoraria": 32 },
+        { "id": "agro-el-02", "nombre": "[Animal] Producción de Pequeños Rumiantes (req. Nutrición Animal y Mejoramiento Genético)", "creditos": 3, "cargaHoraria": 48 },
+        { "id": "agro-el-03", "nombre": "[Animal] Producción Porcina (req. Nutrición Animal y Mejoramiento Genético)", "creditos": 3, "cargaHoraria": 48 },
+        { "id": "agro-el-04", "nombre": "[Animal] Producciones Animales Alternativas (req. Nutrición Animal y Mejoramiento Genético)", "creditos": 2, "cargaHoraria": 32 },
+        { "id": "agro-el-05", "nombre": "[Animal] Producción Equina (req. Nutrición Animal y Mejoramiento Genético)", "creditos": 2, "cargaHoraria": 32 },
+        { "id": "agro-el-06", "nombre": "[Animal] Apicultura (req. Nutrición Animal y Mejoramiento Genético)", "creditos": 2, "cargaHoraria": 32 },
+        { "id": "agro-el-07", "nombre": "[Animal] Acuicultura (req. Nutrición Animal y Mejoramiento Genético)", "creditos": 2, "cargaHoraria": 32 },
+        { "id": "agro-el-08", "nombre": "[Animal] Calidad de Productos Pecuarios (req. Nutrición Animal y Mejoramiento Genético)", "creditos": 2, "cargaHoraria": 32 },
+        { "id": "agro-el-09", "nombre": "[Animal] Mejoramiento Genético Animal (req. Nutrición Animal y Mejoramiento Genético)", "creditos": 2, "cargaHoraria": 32 },
+        { "id": "agro-el-10", "nombre": "[Vegetal] Cultivos Industriales", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "agro-el-11", "nombre": "[Vegetal] Floricultura", "creditos": 3.5, "cargaHoraria": 56 },
+        { "id": "agro-el-12", "nombre": "[Vegetal] Biotecnología Agrícola Experimental", "creditos": 3.5, "cargaHoraria": 56 },
+        { "id": "agro-el-13", "nombre": "[Vegetal] Mejoramiento Genético Vegetal", "creditos": 3.5, "cargaHoraria": 56 },
+        { "id": "agro-el-14", "nombre": "[Libre] Gestión Competitiva de Cadenas Agroalimentarias y Agroindustriales", "creditos": 2, "cargaHoraria": 32 },
+        { "id": "agro-el-15", "nombre": "[Libre] Investigación y Extensión en Agroecología", "creditos": 2, "cargaHoraria": 32 },
+        { "id": "agro-el-16", "nombre": "[Libre] Turismo Rural", "creditos": 2, "cargaHoraria": 32 },
+        { "id": "agro-el-17", "nombre": "[Libre] Impacto Ambiental de los Agroecosistemas", "creditos": 2, "cargaHoraria": 32 },
+        { "id": "agro-el-18", "nombre": "[Libre] Planificación y Diseño de Espacios Verdes", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "agro-el-19", "nombre": "[Libre] Política Ambiental del Sector Agropecuario", "creditos": 2, "cargaHoraria": 32 },
+        { "id": "agro-el-20", "nombre": "[Libre] Gestión de Proyectos", "creditos": 2, "cargaHoraria": 32 },
+        { "id": "agro-el-21", "nombre": "[Libre] Planeamiento Estratégico en la Empresa Agropecuaria", "creditos": 2, "cargaHoraria": 32 },
+        { "id": "agro-el-22", "nombre": "[Libre] Agroecología", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "agro-el-23", "nombre": "[Libre] Agroecosistemas Campesinos", "creditos": 4, "cargaHoraria": 64 }
+      ]
+    },
+    "otrosRequisitos": [
+      {
+        "id": "req-bachiller-agro",
+        "tipo": "otro",
+        "nombre": "Título intermedio: Bachiller Universitario en Agronomía",
+        "descripcion": "Se otorga al aprobar las asignaturas obligatorias #1 a #28 (117 créditos / 1872 horas, CBC a 3° año inclusive)."
+      }
+    ]
+  }
+}

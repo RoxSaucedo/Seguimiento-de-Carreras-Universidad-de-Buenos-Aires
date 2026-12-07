@@ -37,6 +37,15 @@ export type CorrelativeRule =
       materiaIds?: string[];
       excludeIds?: string[];
       label?: string;
+    }
+  | {
+      tipo: 'creditosMinimos';
+      creditos: number;
+      condicion?: CorrelativeCondition;
+      tramo?: TramoTipo;
+      excludeIds?: string[];
+      includeElectivas?: boolean;
+      label?: string;
     };
 
 export type TramoTipo = 'cbc' | 'carrera';

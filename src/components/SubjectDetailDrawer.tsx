@@ -10,6 +10,7 @@ import {
   CurriculumPlan,
   Subject,
   SubjectStatus,
+  UserElectiveEntry,
   UserSubjectProgress,
 } from '../types/curriculum';
 import {
@@ -23,6 +24,7 @@ interface SubjectDetailDrawerProps {
   plan: CurriculumPlan;
   subject: Subject | null;
   progressMap: Record<string, UserSubjectProgress>;
+  electivas?: UserElectiveEntry[];
   onClose: () => void;
   onSelectSubject: (subjectId: string) => void;
   onUpdateSubject: (subjectId: string, next: UserSubjectProgress) => void;
@@ -40,6 +42,7 @@ export function SubjectDetailDrawer({
   plan,
   subject,
   progressMap,
+  electivas = [],
   onClose,
   onSelectSubject,
   onUpdateSubject,
@@ -63,7 +66,12 @@ export function SubjectDetailDrawer({
     observaciones: '',
   };
 
-  const evalResult = evaluateSubjectCorrelatives(subject, plan, progressMap);
+  const evalResult = evaluateSubjectCorrelatives(
+    subject,
+    plan,
+    progressMap,
+    electivas
+  );
   const unlocks = getUnlockedSubjects(subject.id, plan);
   const subjectById = new Map(plan.materias.map((m) => [m.id, m]));
   const defaultCursar = plan.reglaCorrelativasPorDefecto?.paraCursar ?? 'regular';
@@ -80,7 +88,8 @@ export function SubjectDetailDrawer({
         plan,
         subjectById,
         progressMap,
-        defaultCursar
+        defaultCursar,
+        electivas
       ).detail
   );
 
@@ -95,7 +104,8 @@ export function SubjectDetailDrawer({
         plan,
         subjectById,
         progressMap,
-        defaultFinal
+        defaultFinal,
+        electivas
       ).detail
   );
 

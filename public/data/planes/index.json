@@ -270,6 +270,136 @@
       "archivo": "fd-caligrafo-publico-2015.json",
       "esEjemplo": false,
       "resumen": "Plan 2015 y Correlatividades 2017. 28 materias (3 CBC y 25 de Facultad: 14 cuatrimestrales y 11 anuales, 3 años estimados en Facultad)."
+    },
+    {
+      "id": "fiuba-civil-2023",
+      "facultad": "Facultad de Ingeniería",
+      "facultadSigla": "FIUBA",
+      "carrera": "Ingeniería Civil",
+      "planNombre": "Plan 2020 (Actualización 2023)",
+      "archivo": "fiuba-civil-2023.json",
+      "esEjemplo": false,
+      "resumen": "251 créditos (4016 hs) en 11 cuatrimestres: CBC (38 cr), 37 obligatorias (177 cr), 24 cr electivas, TIF (12 cr / 192 hs PPS), Inglés y Bachiller intermedio."
+    },
+    {
+      "id": "fiuba-alimentos-2024",
+      "facultad": "Facultad de Ingeniería",
+      "facultadSigla": "FIUBA",
+      "carrera": "Ingeniería en Alimentos",
+      "planNombre": "Plan 2024 (RESCS-2024-399)",
+      "archivo": "fiuba-alimentos-2024.json",
+      "esEjemplo": false,
+      "resumen": "RESCS-2024-399. 243 créditos (3888 hs) en 11 cuatrimestres: CBC (38 cr), 35 obligatorias (181 cr, incl. FCEN y FFyB), 12 cr electivas, TIF (12 cr), Inglés y Bachiller."
+    },
+    {
+      "id": "fiuba-energia-electrica-2024",
+      "facultad": "Facultad de Ingeniería",
+      "facultadSigla": "FIUBA",
+      "carrera": "Ingeniería en Energía Eléctrica",
+      "planNombre": "Plan 2024 (RESCS-2024-581)",
+      "archivo": "fiuba-energia-electrica-2024.json",
+      "esEjemplo": false,
+      "resumen": "RESCS-2024-581. 250 créditos (4000 hs) en 11 cuatrimestres: CBC (38 cr), 32 obligatorias (182 cr), 18 cr electivas, TIF (12 cr / 192 hs PPS), Inglés y Bachiller."
+    },
+    {
+      "id": "fiuba-electronica-2023",
+      "facultad": "Facultad de Ingeniería",
+      "facultadSigla": "FIUBA",
+      "carrera": "Ingeniería Electrónica",
+      "planNombre": "Plan 2020 (Actualización 2023)",
+      "archivo": "fiuba-electronica-2023.json",
+      "esEjemplo": false,
+      "resumen": "228 créditos (3648 hs) en 10 cuatrimestres: CBC (38 cr), 28 obligatorias (154 cr), 24 cr electivas, TIF (12 cr / 192 hs PPS), Inglés y Bachiller intermedio."
+    },
+    {
+      "id": "fiuba-agrimensura-2023",
+      "facultad": "Facultad de Ingeniería",
+      "facultadSigla": "FIUBA",
+      "carrera": "Ingeniería en Agrimensura",
+      "planNombre": "Plan 2020 (Actualización 2023)",
+      "archivo": "fiuba-agrimensura-2023.json",
+      "esEjemplo": false,
+      "resumen": "227 créditos (3632 hs) en 10 cuatrimestres: CBC (38 cr), 35 obligatorias (161 cr), 16 cr electivas, TIF (12 cr / 192 hs PPS), Inglés y Bachiller intermedio."
+    },
+    {
+      "id": "fiuba-informatica-2023",
+      "facultad": "Facultad de Ingeniería",
+      "facultadSigla": "FIUBA",
+      "carrera": "Ingeniería en Informática",
+      "planNombre": "Plan 2020 (Actualización 2023)",
+      "archivo": "fiuba-informatica-2023.json",
+      "esEjemplo": false,
+      "resumen": "226 créditos (3616 hs) en 10 cuatrimestres: CBC (38 cr), 24 obligatorias (152 cr), 24 cr electivas, TIF (12 cr / 192 hs PPS), Inglés y Bachiller intermedio."
+    },
+    {
+      "id": "fiuba-petroleo-2023",
+      "facultad": "Facultad de Ingeniería",
+      "facultadSigla": "FIUBA",
+      "carrera": "Ingeniería en Petróleo",
+      "planNombre": "Plan 2020 (Actualización 2023)",
+      "archivo": "fiuba-petroleo-2023.json",
+      "esEjemplo": false,
+      "resumen": "241 créditos (3856 hs) en 11 cuatrimestres: CBC (38 cr), 32 obligatorias (177 cr), 14 cr electivas, TIF I y II (12 cr / 192 hs PPS), Inglés y Bachiller intermedio."
+    },
+    {
+      "id": "fiuba-industrial-2023",
+      "facultad": "Facultad de Ingeniería",
+      "facultadSigla": "FIUBA",
+      "carrera": "Ingeniería Industrial",
+      "planNombre": "Plan 2020 (RESCS-2024-63)",
+      "archivo": "fiuba-industrial-2023.json",
+      "esEjemplo": false,
+      "resumen": "RESCS-2024-63. 236 créditos (3776 hs) en 10 cuatrimestres: CBC (38 cr), 28 obligatorias (162 cr), 24 cr electivas, TIF (12 cr / 192 hs PPS), Inglés y Bachiller."
+    },
+    {
+      "id": "fiuba-mecanica-2024",
+      "facultad": "Facultad de Ingeniería",
+      "facultadSigla": "FIUBA",
+      "carrera": "Ingeniería Mecánica",
+      "planNombre": "Plan 2024 (RESCS-2024-580)",
+      "archivo": "fiuba-mecanica-2024.json",
+      "esEjemplo": false,
+      "resumen": "RESCS-2024-580. 250 créditos (4000 hs) en 11 cuatrimestres: CBC (38 cr), 37 obligatorias (186 cr), 14 cr electivas, TIF (12 cr / 192 hs PPS), Inglés y Bachiller."
+    },
+    {
+      "id": "fiuba-naval-2024",
+      "facultad": "Facultad de Ingeniería",
+      "facultadSigla": "FIUBA",
+      "carrera": "Ingeniería Naval",
+      "planNombre": "Plan 2024 (ACS-2024-371)",
+      "archivo": "fiuba-naval-2024.json",
+      "esEjemplo": false,
+      "resumen": "ACS-2024-371. 260 créditos (4160 hs) en 11 cuatrimestres: CBC (38 cr), 37 obligatorias (192 cr), 18 cr electivas, TIF (12 cr / 192 hs PPS), Inglés y Bachiller."
+    },
+    {
+      "id": "fiuba-quimica-2023",
+      "facultad": "Facultad de Ingeniería",
+      "facultadSigla": "FIUBA",
+      "carrera": "Ingeniería Química",
+      "planNombre": "Plan 2020 (Actualización 2023)",
+      "archivo": "fiuba-quimica-2023.json",
+      "esEjemplo": false,
+      "resumen": "231 créditos (3696 hs) en 11 cuatrimestres: CBC (38 cr), 28 obligatorias (167 cr), 14 cr electivas, TIF (12 cr / 192 hs PPS), Inglés y Bachiller intermedio."
+    },
+    {
+      "id": "fiuba-sistemas-2014",
+      "facultad": "Facultad de Ingeniería",
+      "facultadSigla": "FIUBA",
+      "carrera": "Licenciatura en Análisis de Sistemas",
+      "planNombre": "Plan 1986 (Modif. 2014 — Res. CS 1662/14)",
+      "archivo": "fiuba-sistemas-2014.json",
+      "esEjemplo": false,
+      "resumen": "Res. CS 1662/14. 9 cuatrimestres (3424 hs): CBC (6 materias, 608 hs), 24 obligatorias (148 cr) y 28 créditos electivos (máximo 1 idioma de 4 cr)."
+    },
+    {
+      "id": "fiuba-bioingenieria-2024",
+      "facultad": "Facultad de Ingeniería",
+      "facultadSigla": "FIUBA",
+      "carrera": "Bioingeniería",
+      "planNombre": "Plan 2024 (ACS-2024-372)",
+      "archivo": "fiuba-bioingenieria-2024.json",
+      "esEjemplo": false,
+      "resumen": "ACS-2024-372. 250 créditos (4000 hs) en 11 cuatrimestres: CBC (38 cr), 33 obligatorias (184 cr), 16 cr electivas, TIF (12 cr / 192 hs PPS), Inglés y Bachiller."
     }
   ]
 }

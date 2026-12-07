@@ -81,7 +81,12 @@ export function computePlanMetrics(
   const cycleMap = new Map<string, { tramo: TramoTipo; total: number; approved: number }>();
 
   for (const subject of plan.materias) {
-    const evalResult = evaluateSubjectCorrelatives(subject, plan, progress.materias);
+    const evalResult = evaluateSubjectCorrelatives(
+      subject,
+      plan,
+      progress.materias,
+      progress.electivas
+    );
     const status = evalResult.status;
     const tramo: TramoTipo = subject.tramo === 'cbc' ? 'cbc' : 'carrera';
     const cycleName =

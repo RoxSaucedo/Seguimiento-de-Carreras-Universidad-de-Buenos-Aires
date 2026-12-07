@@ -12,6 +12,7 @@ import {
   Subject,
   SubjectStatus,
   TramoTipo,
+  UserElectiveEntry,
   UserSubjectProgress,
 } from '../types/curriculum';
 import {
@@ -23,6 +24,7 @@ interface SubjectListProps {
   plan: CurriculumPlan;
   subjects: Subject[];
   progressMap: Record<string, UserSubjectProgress>;
+  electivas?: UserElectiveEntry[];
   selectedSubjectId: string | null;
   onSelectSubject: (subjectId: string) => void;
   onChangeStatus: (subjectId: string, status: SubjectStatus) => void;
@@ -41,6 +43,7 @@ export function SubjectList({
   plan,
   subjects,
   progressMap,
+  electivas = [],
   selectedSubjectId,
   onSelectSubject,
   onChangeStatus,
@@ -144,7 +147,8 @@ export function SubjectList({
                         const evalResult = evaluateSubjectCorrelatives(
                           subject,
                           plan,
-                          progressMap
+                          progressMap,
+                          electivas
                         );
                         const unlocks = getUnlockedSubjects(subject.id, plan);
                         const userEntry = progressMap[subject.id];

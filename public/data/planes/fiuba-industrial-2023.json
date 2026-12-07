@@ -1,0 +1,676 @@
+{
+  "schemaVersion": 1,
+  "id": "fiuba-industrial-2023",
+  "facultad": "Facultad de Ingeniería",
+  "facultadSigla": "FIUBA",
+  "carrera": "Ingeniería Industrial",
+  "planNombre": "Plan 2020 (RESCS-2024-63)",
+  "anioPlan": 2024,
+  "esEjemplo": false,
+  "fuenteOficial": "FIUBA — Plan de Estudios Ingeniería Industrial (RESCS-2024-63 / ACS-2024-29-UBA-SG#REC | Res. ME 1543/2021)",
+  "ultimaActualizacion": "2026-12-07",
+  "notasPlan": "Plan 2020 (Actualización RESCS-2024-63). Duración teórica: 10 cuatrimestres (5 años), 3776 horas reloj y 236 créditos totales (1 crédito = 16 horas reloj): CBC (6 materias, 38 créditos / 608 hs) + Segundo Ciclo (162 créditos en 28 obligatorias, 24 créditos electivos/optativos y 12 créditos del TIF). Las correlativas de créditos mínimos incluyen los 38 créditos del CBC. Incluye título intermedio de Bachiller Universitario en Ciencias de la Ingeniería - Trayecto Industrial (al aprobar los 5 primeros cuatrimestres).",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "ind-cbc-24",
+      "codigo": "24",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ind-cbc-40",
+      "codigo": "40",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ind-cbc-66",
+      "codigo": "66",
+      "nombre": "Análisis Matemático A",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 144,
+      "creditos": 9,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ind-cbc-62",
+      "codigo": "62",
+      "nombre": "Álgebra A",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 144,
+      "creditos": 9,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ind-cbc-03",
+      "codigo": "03",
+      "nombre": "Física",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "creditos": 6,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ind-cbc-90",
+      "codigo": "90",
+      "nombre": "Pensamiento Computacional",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "creditos": 6,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ind-03-01",
+      "codigo": "03.01",
+      "nombre": "Análisis Matemático II",
+      "tramo": "carrera",
+      "ciclo": "Segundo Ciclo",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "3° Cuatrimestre",
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 128,
+      "creditos": 8,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "ind-03-02",
+      "codigo": "03.02",
+      "nombre": "Física de los Sistemas de Partículas",
+      "tramo": "carrera",
+      "ciclo": "Segundo Ciclo",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "3° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "creditos": 6,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "ind-03-03",
+      "codigo": "03.03",
+      "nombre": "Principios de Ingeniería Industrial",
+      "tramo": "carrera",
+      "ciclo": "Segundo Ciclo",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "3° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "creditos": 6,
+      "esObligatoria": true,
+      "descripcion": "Proyecto Inicial de la carrera.",
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "ind-04-01",
+      "codigo": "04.01",
+      "nombre": "Álgebra Lineal",
+      "tramo": "carrera",
+      "ciclo": "Segundo Ciclo",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "4° Cuatrimestre",
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 128,
+      "creditos": 8,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "ind-04-02",
+      "codigo": "04.02",
+      "nombre": "Química Básica",
+      "tramo": "carrera",
+      "ciclo": "Segundo Ciclo",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "4° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "creditos": 6,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "ind-04-03",
+      "codigo": "04.03",
+      "nombre": "Estática y Resistencia de Materiales",
+      "tramo": "carrera",
+      "ciclo": "Segundo Ciclo",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "4° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "creditos": 6,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "ind-03-01" }, { "materiaId": "ind-03-02" }],
+      "correlativasFinal": [{ "materiaId": "ind-03-01" }, { "materiaId": "ind-03-02" }]
+    },
+    {
+      "id": "ind-04-04",
+      "codigo": "04.04",
+      "nombre": "Organización y Dirección Empresaria",
+      "tramo": "carrera",
+      "ciclo": "Segundo Ciclo",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "4° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "creditos": 6,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "ind-03-03" }],
+      "correlativasFinal": [{ "materiaId": "ind-03-03" }]
+    },
+    {
+      "id": "ind-05-01",
+      "codigo": "05.01",
+      "nombre": "Probabilidad",
+      "tramo": "carrera",
+      "ciclo": "Segundo Ciclo",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "5° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "creditos": 6,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "ind-03-01" }],
+      "correlativasFinal": [{ "materiaId": "ind-03-01" }]
+    },
+    {
+      "id": "ind-05-02",
+      "codigo": "05.02",
+      "nombre": "Economía",
+      "tramo": "carrera",
+      "ciclo": "Segundo Ciclo",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "5° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "creditos": 6,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "ind-03-01" }, { "materiaId": "ind-03-03" }],
+      "correlativasFinal": [{ "materiaId": "ind-03-01" }, { "materiaId": "ind-03-03" }]
+    },
+    {
+      "id": "ind-05-03",
+      "codigo": "05.03",
+      "nombre": "Materiales y Aplicaciones I",
+      "tramo": "carrera",
+      "ciclo": "Segundo Ciclo",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "5° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "creditos": 6,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "ind-04-02" },
+        { "materiaId": "ind-04-03" },
+        { "materiaId": "ind-03-03" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "ind-04-02" },
+        { "materiaId": "ind-04-03" },
+        { "materiaId": "ind-03-03" }
+      ]
+    },
+    {
+      "id": "ind-05-04",
+      "codigo": "05.04",
+      "nombre": "Transformación de la Energía",
+      "tramo": "carrera",
+      "ciclo": "Segundo Ciclo",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "5° Cuatrimestre",
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 128,
+      "creditos": 8,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "ind-03-01" },
+        { "materiaId": "ind-03-02" },
+        { "materiaId": "ind-04-02" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "ind-03-01" },
+        { "materiaId": "ind-03-02" },
+        { "materiaId": "ind-04-02" }
+      ]
+    },
+    {
+      "id": "ind-06-01",
+      "codigo": "06.01",
+      "nombre": "Electricidad y Magnetismo",
+      "tramo": "carrera",
+      "ciclo": "Segundo Ciclo",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "6° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "creditos": 6,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "ind-03-01" }, { "materiaId": "ind-03-02" }],
+      "correlativasFinal": [{ "materiaId": "ind-03-01" }, { "materiaId": "ind-03-02" }]
+    },
+    {
+      "id": "ind-06-02",
+      "codigo": "06.02",
+      "nombre": "Desarrollo Económico",
+      "tramo": "carrera",
+      "ciclo": "Segundo Ciclo",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "6° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "ind-05-02" }],
+      "correlativasFinal": [{ "materiaId": "ind-05-02" }]
+    },
+    {
+      "id": "ind-06-03",
+      "codigo": "06.03",
+      "nombre": "Estadística Aplicada",
+      "tramo": "carrera",
+      "ciclo": "Segundo Ciclo",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "6° Cuatrimestre",
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 128,
+      "creditos": 8,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "ind-05-01" }],
+      "correlativasFinal": [{ "materiaId": "ind-05-01" }]
+    },
+    {
+      "id": "ind-06-04",
+      "codigo": "06.04",
+      "nombre": "Gestión Integral de la Cadena de Valor",
+      "tramo": "carrera",
+      "ciclo": "Segundo Ciclo",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "6° Cuatrimestre",
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 128,
+      "creditos": 8,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "ind-04-04" }],
+      "correlativasFinal": [{ "materiaId": "ind-04-04" }]
+    },
+    {
+      "id": "ind-07-01",
+      "codigo": "07.01",
+      "nombre": "Electrotecnia, Máquinas e Instalaciones Eléctricas",
+      "tramo": "carrera",
+      "ciclo": "Segundo Ciclo",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "7° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "creditos": 6,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "ind-06-01" }],
+      "correlativasFinal": [{ "materiaId": "ind-06-01" }]
+    },
+    {
+      "id": "ind-07-02",
+      "codigo": "07.02",
+      "nombre": "Investigación Operativa",
+      "tramo": "carrera",
+      "ciclo": "Segundo Ciclo",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "7° Cuatrimestre",
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 128,
+      "creditos": 8,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "ind-04-01" }, { "materiaId": "ind-05-01" }],
+      "correlativasFinal": [{ "materiaId": "ind-04-01" }, { "materiaId": "ind-05-01" }]
+    },
+    {
+      "id": "ind-07-03",
+      "codigo": "07.03",
+      "nombre": "Sistemas Contables y Gestión de Costos",
+      "tramo": "carrera",
+      "ciclo": "Segundo Ciclo",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "7° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "ind-05-02" }, { "materiaId": "ind-06-04" }],
+      "correlativasFinal": [{ "materiaId": "ind-05-02" }, { "materiaId": "ind-06-04" }]
+    },
+    {
+      "id": "ind-07-04",
+      "codigo": "07.04",
+      "nombre": "Industrias Digitales",
+      "tramo": "carrera",
+      "ciclo": "Segundo Ciclo",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "7° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "ind-06-03" }],
+      "correlativasFinal": [{ "materiaId": "ind-06-03" }]
+    },
+    {
+      "id": "ind-07-05",
+      "codigo": "07.05",
+      "nombre": "Ingeniería Ambiental, Sustentabilidad y Cuidado del Planeta",
+      "tramo": "carrera",
+      "ciclo": "Segundo Ciclo",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "7° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "creditosMinimos", "creditos": 100, "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "creditosMinimos", "creditos": 100, "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "ind-08-01",
+      "codigo": "08.01",
+      "nombre": "Ingeniería Económica",
+      "tramo": "carrera",
+      "ciclo": "Segundo Ciclo",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "8° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "ind-06-02" }, { "materiaId": "ind-07-03" }],
+      "correlativasFinal": [{ "materiaId": "ind-06-02" }, { "materiaId": "ind-07-03" }]
+    },
+    {
+      "id": "ind-08-02",
+      "codigo": "08.02",
+      "nombre": "Equipos y Sistemas para Automatización Industrial",
+      "tramo": "carrera",
+      "ciclo": "Segundo Ciclo",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "8° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "creditos": 6,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "ind-07-01" }, { "materiaId": "ind-05-03" }],
+      "correlativasFinal": [{ "materiaId": "ind-07-01" }, { "materiaId": "ind-05-03" }]
+    },
+    {
+      "id": "ind-08-03",
+      "codigo": "08.03",
+      "nombre": "Industrias Químicas",
+      "tramo": "carrera",
+      "ciclo": "Segundo Ciclo",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "8° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "ind-05-03" }, { "materiaId": "ind-05-04" }],
+      "correlativasFinal": [{ "materiaId": "ind-05-03" }, { "materiaId": "ind-05-04" }]
+    },
+    {
+      "id": "ind-08-04",
+      "codigo": "08.04",
+      "nombre": "Transformación de Materiales",
+      "tramo": "carrera",
+      "ciclo": "Segundo Ciclo",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "8° Cuatrimestre",
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 128,
+      "creditos": 8,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "ind-05-03" }],
+      "correlativasFinal": [{ "materiaId": "ind-05-03" }]
+    },
+    {
+      "id": "ind-08-05",
+      "codigo": "08.05",
+      "nombre": "Higiene y Seguridad",
+      "tramo": "carrera",
+      "ciclo": "Segundo Ciclo",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "8° Cuatrimestre",
+      "cargaHoraria": 2,
+      "cargaHorariaTotal": 32,
+      "creditos": 2,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "creditosMinimos", "creditos": 100, "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "creditosMinimos", "creditos": 100, "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "ind-09-01",
+      "codigo": "09.01",
+      "nombre": "Industrias Extractivas",
+      "tramo": "carrera",
+      "ciclo": "Segundo Ciclo",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "9° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "ind-05-04" }, { "materiaId": "ind-05-03" }],
+      "correlativasFinal": [{ "materiaId": "ind-05-04" }, { "materiaId": "ind-05-03" }]
+    },
+    {
+      "id": "ind-09-02",
+      "codigo": "09.02",
+      "nombre": "Proyecto Industrial",
+      "tramo": "carrera",
+      "ciclo": "Segundo Ciclo",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "9° Cuatrimestre",
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 128,
+      "creditos": 8,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "ind-07-01" },
+        { "materiaId": "ind-05-03" },
+        { "materiaId": "ind-05-04" },
+        { "materiaId": "ind-08-05" },
+        { "materiaId": "ind-07-05" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "ind-07-01" },
+        { "materiaId": "ind-05-03" },
+        { "materiaId": "ind-05-04" },
+        { "materiaId": "ind-08-05" },
+        { "materiaId": "ind-07-05" }
+      ]
+    },
+    {
+      "id": "ind-tif",
+      "codigo": "TIF",
+      "nombre": "Trabajo Profesional o Tesis de Ingeniería Industrial",
+      "tramo": "carrera",
+      "ciclo": "Segundo Ciclo",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "9° y 10° Cuatrimestre",
+      "cargaHoraria": 12,
+      "cargaHorariaTotal": 192,
+      "creditos": 12,
+      "esObligatoria": true,
+      "opciones": [
+        "Trabajo Profesional de Ingeniería Industrial",
+        "Tesis de Ingeniería Industrial"
+      ],
+      "descripcion": "Se cursa en 2 cuatrimestres (6 + 6 créditos). Incluye 192 horas supervisadas de práctica profesional.",
+      "correlativasCursar": [
+        { "tipo": "creditosMinimos", "creditos": 140, "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "creditosMinimos", "creditos": 140, "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "ind-10-01",
+      "codigo": "10.01",
+      "nombre": "Legislación y Ejercicio Profesional",
+      "tramo": "carrera",
+      "ciclo": "Segundo Ciclo",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "10° Cuatrimestre",
+      "cargaHoraria": 2,
+      "cargaHorariaTotal": 32,
+      "creditos": 2,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "creditosMinimos", "creditos": 100, "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "creditosMinimos", "creditos": 100, "condicion": "aprobada" }
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridosCreditos": 24,
+      "descripcion": "24 créditos en asignaturas electivas/optativas de libre elección (hasta 24 créditos mediante asignaturas optativas y hasta 10 créditos mediante actividades académicas afines).",
+      "sugeridas": [
+        { "id": "ind-el-01", "nombre": "Gestión Financiera y Presupuestaria", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "ind-el-02", "nombre": "Análisis de Casos", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "ind-el-03", "nombre": "Ciencia de Datos para la Toma de Decisiones", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "ind-el-04", "nombre": "Estadística Aplicada Superior", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "ind-el-05", "nombre": "Investigación Operativa Superior", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "ind-el-06", "nombre": "Capital Humano y Comportamiento Organizacional", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "ind-el-07", "nombre": "Comercialización de Productos y Servicios", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "ind-el-08", "nombre": "Gerenciamiento de la Calidad", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "ind-el-09", "nombre": "Informática para la Gestión de Empresas", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "ind-el-10", "nombre": "Logística y Supply Chain", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "ind-el-11", "nombre": "Innovación y Gestión de Proyectos", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "ind-el-12", "nombre": "Emprendimientos en Ingeniería", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "ind-el-13", "nombre": "Diseño de Producto", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "ind-el-14", "nombre": "Diseño de Producto Digital", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "ind-el-15", "nombre": "Ingeniería y Desarrollo de Envases y Embalajes", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "ind-el-16", "nombre": "Agroindustria y Bioeconomía", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "ind-el-17", "nombre": "Biopolímeros e Industrias Plásticas", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "ind-el-18", "nombre": "Industria Automotriz", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "ind-el-19", "nombre": "Industrias de Celulosa y Papel", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "ind-el-20", "nombre": "Industrias de la Alimentación", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "ind-el-21", "nombre": "Industrias Petrolíferas", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "ind-el-22", "nombre": "Industrias Textiles", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "ind-el-23", "nombre": "Mantenimiento e Ingeniería de Planta", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "ind-el-24", "nombre": "Materiales y Aplicaciones II", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "ind-el-25", "nombre": "Introducción a la Transición Energética", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "ind-el-26", "nombre": "Energías Renovables", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "ind-el-27", "nombre": "Uso Eficiente de la Energía", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "ind-el-28", "nombre": "Fuentes Convencionales en la Transición Energética", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "ind-el-29", "nombre": "Tecnologías Emergentes en la Transición Energética", "creditos": 4, "cargaHoraria": 64 },
+        { "id": "ind-el-30", "nombre": "Taller de Manufactura", "creditos": 3, "cargaHoraria": 48 }
+      ]
+    },
+    "idiomas": [
+      {
+        "id": "ind-idioma-ingles",
+        "idioma": "Idioma Inglés",
+        "nivelExigido": "Prueba de nivel (Aprobado / Desaprobado)",
+        "descripcion": "Capacidad de entender textos sencillos e ideas principales de textos complejos de carácter técnico dentro del campo de la especialidad."
+      }
+    ],
+    "otrosRequisitos": [
+      {
+        "id": "ind-practica-profesional",
+        "tipo": "practica",
+        "nombre": "Práctica Profesional Supervisada",
+        "descripcion": "Integrada y acreditada dentro del Trabajo Integrador Final (TIF), conforme al Anexo III de la Res. ME 1543/2021.",
+        "valorObjetivo": 192,
+        "unidad": "hs"
+      },
+      {
+        "id": "ind-bachiller",
+        "tipo": "otro",
+        "nombre": "Título intermedio: Bachiller Universitario en Ciencias de la Ingeniería - Trayecto Industrial",
+        "descripcion": "Se otorga al aprobar las asignaturas de los 5 primeros cuatrimestres del plan de estudios."
+      }
+    ]
+  }
+}

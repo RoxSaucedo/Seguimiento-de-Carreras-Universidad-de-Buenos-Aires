@@ -304,7 +304,8 @@ export default function App() {
       const evalResult = evaluateSubjectCorrelatives(
         subject,
         activePlan,
-        progress.materias
+        progress.materias,
+        progress.electivas
       );
 
       if (onlyUnlockedToggle && evalResult.availability !== 'habilitada') {
@@ -336,6 +337,7 @@ export default function App() {
     onlyUnlockedToggle,
     statusFilter,
     progress.materias,
+    progress.electivas,
   ]);
 
   const selectedSubject = useMemo(() => {
@@ -445,6 +447,7 @@ export default function App() {
                   plan={activePlan}
                   subjects={filteredSubjects}
                   progressMap={progress.materias}
+                  electivas={progress.electivas}
                   selectedSubjectId={selectedSubjectId}
                   onSelectSubject={setSelectedSubjectId}
                   onChangeStatus={handleChangeSubjectStatus}
@@ -484,6 +487,7 @@ export default function App() {
           plan={activePlan}
           subject={selectedSubject}
           progressMap={progress.materias}
+          electivas={progress.electivas}
           onClose={() => setSelectedSubjectId(null)}
           onSelectSubject={setSelectedSubjectId}
           onUpdateSubject={handleUpdateSubjectDetail}

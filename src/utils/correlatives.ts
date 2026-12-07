@@ -4,6 +4,7 @@ import {
   CurriculumPlan,
   Subject,
   SubjectStatus,
+  UserElectiveEntry,
   UserSubjectProgress,
 } from '../types/curriculum';
 
@@ -19,7 +20,12 @@ export interface MissingCorrelative {
 
 export interface EvaluatedRuleDetail {
   key: string;
-  kind: 'materia' | 'tramoCompleto' | 'anyOf' | 'cantidadMinima';
+  kind:
+    | 'materia'
+    | 'tramoCompleto'
+    | 'anyOf'
+    | 'cantidadMinima'
+    | 'creditosMinimos';
   label: string;
   required: CorrelativeCondition;
   satisfied: boolean;
@@ -153,6 +159,13 @@ function doesSubjectMatchRuleScope(
     };
   }
 
+  if (rule.tipo === 'creditosMinimos') {
+    return {
+      matches: false,
+      condicion: cond,
+    };
+  }
+
   return {
     matches: rule.materiaId === candidateSubjectId,
     condicion: cond,
@@ -166,7 +179,8 @@ export function evaluateCorrelativeRuleDetail(
   plan: CurriculumPlan,
   subjectById: Map<string, Subject>,
   progressMap: Record<string, UserSubjectProgress>,
-  defaultCondition: CorrelativeCondition
+  defaultCondition: CorrelativeCondition,
+  electivas: UserElectiveEntry[] = []
 ): { detail: EvaluatedRuleDetail; missing: MissingCorrelative | null } {
   if (typeof rawRule === 'string' || 'materiaId' in rawRule) {
     const materiaId = typeof rawRule === 'string' ? rawRule : rawRule.materiaId;
@@ -317,6 +331,68 @@ export function evaluateCorrelativeRuleDetail(
     };
   }
 
+  if (rawRule.tipo === 'creditosMinimos') {
+    const condicion = rawRule.condicion ?? defaultCondition;
+    const excluded = new Set<string>([
+      targetSubjectId,
+      ...(rawRule.excludeIds ?? []),
+    ]);
+    let earnedCredits = 0;
+
+    for (const m of plan.materias) {
+      if (excluded.has(m.id)) continue;
+      if (rawRule.tramo && m.tramo !== rawRule.tramo) continue;
+      const st = progressMap[m.id]?.estado ?? 'pendiente';
+      if (isConditionSatisfied(st, condicion)) {
+        earnedCredits += typeof m.creditos === 'number' ? m.creditos : 0;
+      }
+    }
+
+    const shouldIncludeElectivas =
+      rawRule.includeElectivas ?? rawRule.tramo !== 'cbc';
+    if (shouldIncludeElectivas) {
+      for (const el of electivas) {
+        if (isConditionSatisfied(el.estado, condicion)) {
+          earnedCredits += typeof el.creditos === 'number' ? el.creditos : 0;
+        }
+      }
+    }
+
+    const ok = earnedCredits >= rawRule.creditos;
+    const condText = condicion === 'aprobada' ? 'aprobados' : 'regularizados';
+    const label =
+      rawRule.label ??
+      `${rawRule.creditos} créditos ${condText}${
+        rawRule.tramo === 'carrera'
+          ? ' (Segundo Ciclo)'
+          : rawRule.tramo === 'cbc'
+            ? ' (CBC)'
+            : ''
+      }`;
+
+    return {
+      detail: {
+        key: `credits-${rawRule.creditos}-${rawRule.tramo ?? 'all'}-${condicion}-${index}`,
+        kind: 'creditosMinimos',
+        label,
+        required: condicion,
+        satisfied: ok,
+        statusText: `${earnedCredits} de ${rawRule.creditos} créditos ${condText}`,
+        linkedSubjects: [],
+      },
+      missing: ok
+        ? null
+        : {
+            materiaId: `creditos:${rawRule.creditos}`,
+            codigo: `${rawRule.creditos} cr.`,
+            nombre: label,
+            shortLabel: `${rawRule.creditos} cr. (${earnedCredits}/${rawRule.creditos})`,
+            required: condicion,
+            currentStatus: 'pendiente',
+          },
+    };
+  }
+
   // cantidadMinima
   const condicion = rawRule.condicion ?? defaultCondition;
   const pool = getPoolForScope(plan, subjectById, targetSubjectId, {
@@ -369,7 +445,8 @@ export function evaluateCorrelativeRuleDetail(
 export function evaluateSubjectCorrelatives(
   subject: Subject,
   plan: CurriculumPlan,
-  progressMap: Record<string, UserSubjectProgress>
+  progressMap: Record<string, UserSubjectProgress>,
+  electivas: UserElectiveEntry[] = []
 ): SubjectEvaluation {
   const subjectById = new Map<string, Subject>();
   for (const m of plan.materias) {
@@ -391,7 +468,8 @@ export function evaluateSubjectCorrelatives(
       plan,
       subjectById,
       progressMap,
-      defaultCursar
+      defaultCursar,
+      electivas
     );
     if (missing) {
       missingForEnroll.push(missing);
@@ -407,7 +485,8 @@ export function evaluateSubjectCorrelatives(
       plan,
       subjectById,
       progressMap,
-      defaultFinal
+      defaultFinal,
+      electivas
     );
     if (missing) {
       missingForFinal.push(missing);
