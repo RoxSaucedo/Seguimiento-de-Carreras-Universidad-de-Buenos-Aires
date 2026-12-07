@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 1,
+  "id": "ffyl-antropologia-plan-1985",
+  "facultad": "Facultad de Filosofía y Letras",
+  "facultadSigla": "FFyL",
+  "carrera": "Ciencias Antropológicas — Licenciatura y Profesorado (Plan 1985 — Transición)",
+  "planNombre": "Plan 1985 (Res. CS 79/85 y modifs.)",
+  "anioPlan": 1985,
+  "esEjemplo": false,
+  "fuenteOficial": "Res. CS N° 79/85 y modificatorias (Res. CS 699/85, 1543/87, 1590/91 y Res. D 1077/17) — FFyL UBA",
+  "ultimaActualizacion": "2026-12-07",
+  "notasPlan": "Plan de estudios de 1985 para cohortes anteriores / transición (caduca a los 6 años de entrada en vigencia del Plan 2023). Consta de Ciclo Básico Común (6 materias), Ciclo de Grado (11 materias básicas obligatorias) y Ciclo de Orientación en 2 orientaciones de 12 espacios c/u: Sociocultural (con Res. CS 699/85: Tres Seminarios de Antropología Social, Res. CS 1590/91: habilitación de seminarios de otros Dptos./Facultades, y Res. D 1077/17: reemplazos con Cs. de la Educación Plan 2016) o Arqueológica (con Res. CS 1543/87: 1 optativa, 1 Seminario de Arqueología y Seminario de Investigación en Arqueología anual). Profesorado: todas las materias del plan excepto el Seminario de Investigación anual y la Tesis, más Didáctica General y Didáctica Especial y Prácticas de la Enseñanza.",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "ant85-cbc-01",
+      "codigo": "CBC-01",
+      "nombre": "Asignatura del CBC 1",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ant85-cbc-02",
+      "codigo": "CBC-02",
+      "nombre": "Asignatura del CBC 2",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ant85-cbc-03",
+      "codigo": "CBC-03",
+      "nombre": "Asignatura del CBC 3",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ant85-cbc-04",
+      "codigo": "CBC-04",
+      "nombre": "Asignatura del CBC 4",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ant85-cbc-05",
+      "codigo": "CBC-05",
+      "nombre": "Asignatura del CBC 5",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ant85-cbc-06",
+      "codigo": "CBC-06",
+      "nombre": "Asignatura del CBC 6",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ant85-bas-01",
+      "codigo": "CA85-01",
+      "nombre": "Antropología Sistemática I (Organización social y política)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado — Materias Básicas (11 obligatorias)",
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ant85-bas-02",
+      "codigo": "CA85-02",
+      "nombre": "Historia Social General",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado — Materias Básicas (11 obligatorias)",
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ant85-bas-03",
+      "codigo": "CA85-03",
+      "nombre": "Fundamentos de Prehistoria",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado — Materias Básicas (11 obligatorias)",
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ant85-bas-04",
+      "codigo": "CA85-04",
+      "nombre": "Historia de la Teoría Antropológica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado — Materias Básicas (11 obligatorias)",
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ant85-bas-05",
+      "codigo": "CA85-05",
+      "nombre": "Elementos de Lingüística y Semiótica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado — Materias Básicas (11 obligatorias)",
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ant85-bas-06",
+      "codigo": "CA85-06",
+      "nombre": "Sistemas Socioculturales de América I (Cazadores, recolectores, agricultores incipientes)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado — Materias Básicas (11 obligatorias)",
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ant85-bas-07",
+      "codigo": "CA85-07",
+      "nombre": "Antropología Sistemática II (Antropología Económica)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado — Materias Básicas (11 obligatorias)",
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ant85-bas-08",
+      "codigo": "CA85-08",
+      "nombre": "Métodos Cuantitativos en Antropología",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado — Materias Básicas (11 obligatorias)",
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ant85-bas-09",
+      "codigo": "CA85-09",
+      "nombre": "Antropología Biológica y Paleoantropología",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado — Materias Básicas (11 obligatorias)",
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ant85-bas-10",
+      "codigo": "CA85-10",
+      "nombre": "Antropología Sistemática III (Sistemas Simbólicos)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado — Materias Básicas (11 obligatorias)",
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ant85-bas-11",
+      "codigo": "CA85-11",
+      "nombre": "Folklore General",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado — Materias Básicas (11 obligatorias)",
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ant85-ori-01",
+      "codigo": "ORI-01",
+      "nombre": "Orientación — Espacio 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación (Sociocultural / Arqueológica)",
+      "esObligatoria": true,
+      "opciones": [
+        "Sociocultural: Sistemas Socioculturales de América II (Agricultores medios y sociedades estatales)",
+        "Arqueológica: Teoría Arqueológica Contemporánea"
+      ],
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ant85-ori-02",
+      "codigo": "ORI-02",
+      "nombre": "Orientación — Espacio 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación (Sociocultural / Arqueológica)",
+      "esObligatoria": true,
+      "opciones": [
+        "Sociocultural: Teorías Antropológicas Contemporáneas",
+        "Arqueológica: Metodología y Técnicas de la Investigación Arqueológica"
+      ],
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ant85-ori-03",
+      "codigo": "ORI-03",
+      "nombre": "Orientación — Espacio 3",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación (Sociocultural / Arqueológica)",
+      "esObligatoria": true,
+      "opciones": [
+        "Sociocultural: Epistemología y Métodos de Investigación Social",
+        "Arqueológica: Prehistoria del Viejo Mundo"
+      ],
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ant85-ori-04",
+      "codigo": "ORI-04",
+      "nombre": "Orientación — Espacio 4",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación (Sociocultural / Arqueológica)",
+      "esObligatoria": true,
+      "opciones": [
+        "Sociocultural: Metodología y Técnicas de la Investigación de Campo",
+        "Arqueológica: Prehistoria Americana y Argentina I (Culturas de cazadores-recolectores)"
+      ],
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ant85-ori-05",
+      "codigo": "ORI-05",
+      "nombre": "Orientación — Espacio 5",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación (Sociocultural / Arqueológica)",
+      "esObligatoria": true,
+      "opciones": [
+        "Sociocultural (a opción): Teoría Sociológica / Sociología Sistemática / Sociología de la Educación (Res. D 1077/17)",
+        "Arqueológica: Geología General y Geomorfología del Cuartario"
+      ],
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ant85-ori-06",
+      "codigo": "ORI-06",
+      "nombre": "Orientación — Espacio 6",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación (Sociocultural / Arqueológica)",
+      "esObligatoria": true,
+      "opciones": [
+        "Sociocultural (a opción): Psicología General / Psicología Evolutiva (o Teorías Psicológicas de la Subjetividad / Psicología del Desarrollo por Res. D 1077/17)",
+        "Arqueológica: Prehistoria Americana y Argentina II (Culturas agro-alfareras)"
+      ],
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ant85-ori-07",
+      "codigo": "ORI-07",
+      "nombre": "Orientación — Espacio 7",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación (Sociocultural / Arqueológica)",
+      "esObligatoria": true,
+      "opciones": [
+        "Sociocultural: Seminario de Antropología Social I (Res. CS 699/85 y CS 1590/91)",
+        "Arqueológica: Modelos y Métodos de Análisis en Economía Prehistórica"
+      ],
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ant85-ori-08",
+      "codigo": "ORI-08",
+      "nombre": "Orientación — Espacio 8",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación (Sociocultural / Arqueológica)",
+      "esObligatoria": true,
+      "opciones": [
+        "Sociocultural: Seminario de Antropología Social II (Res. CS 699/85 y CS 1590/91)",
+        "Arqueológica: Ergología y Tecnología"
+      ],
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ant85-ori-09",
+      "codigo": "ORI-09",
+      "nombre": "Orientación — Espacio 9",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación (Sociocultural / Arqueológica)",
+      "esObligatoria": true,
+      "opciones": [
+        "Sociocultural: Seminario de Antropología Social III (Res. CS 699/85 y CS 1590/91)",
+        "Arqueológica: Arqueología Argentina"
+      ],
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ant85-ori-10",
+      "codigo": "ORI-10",
+      "nombre": "Orientación — Espacio 10 (Optativa)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación (Sociocultural / Arqueológica)",
+      "esObligatoria": false,
+      "opciones": [
+        "Sociocultural: Materia a opción 1 (Dpto. Cs. Antropológicas / otros Dptos. FFyL / otras Facultades UBA)",
+        "Arqueológica: Una materia optativa (modif. Res. CS 1543/87)"
+      ],
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ant85-ori-11",
+      "codigo": "ORI-11",
+      "nombre": "Orientación — Espacio 11 (Optativa / Seminario)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación (Sociocultural / Arqueológica)",
+      "esObligatoria": false,
+      "opciones": [
+        "Sociocultural: Materia a opción 2 (Dpto. Cs. Antropológicas / otros Dptos. FFyL / otras Facultades UBA)",
+        "Arqueológica: Un Seminario de Arqueología (modif. Res. CS 1543/87)"
+      ],
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ant85-ori-12",
+      "codigo": "ORI-12",
+      "nombre": "Seminario de Investigación (Anual)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación (Sociocultural / Arqueológica)",
+      "cuatrimestreSugerido": "Anual",
+      "esObligatoria": true,
+      "descripcion": "Requerido en ambas orientaciones para la Licenciatura (modif. Res. CS 1543/87 para Arqueología). No requerido para el Profesorado.",
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": []
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 2,
+      "descripcion": "En Sociocultural: 2 cursos a opción + 2 materias a opción. En Arqueología: 1 materia optativa (Res. CS 1543/87)."
+    },
+    "seminarios": {
+      "requeridosCantidad": 4,
+      "descripcion": "Sociocultural: 3 Seminarios de Antropología Social (Res. CS 699/85 y 1590/91) + Seminario de Investigación anual. Arqueología: 1 Seminario de Arqueología + Seminario de Investigación en Arqueología anual (Res. CS 1543/87)."
+    },
+    "idiomas": [
+      {
+        "id": "ant85-idioma-latino",
+        "idioma": "Idioma Latino (Italiano o Francés)",
+        "nivelExigido": "3 niveles aprobados",
+        "descripcion": "Aprobación de 3 niveles de un idioma moderno latino."
+      },
+      {
+        "id": "ant85-idioma-sajon",
+        "idioma": "Idioma Sajón (Inglés o Alemán)",
+        "nivelExigido": "3 niveles aprobados",
+        "descripcion": "Aprobación de 3 niveles de un idioma moderno sajón."
+      }
+    ],
+    "otrosRequisitos": [
+      {
+        "id": "ant85-tesis",
+        "tipo": "tesis",
+        "nombre": "Tesis de Licenciatura",
+        "descripcion": "Requisito final para el título de Licenciado/a en Ciencias Antropológicas."
+      },
+      {
+        "id": "ant85-profesorado",
+        "tipo": "otro",
+        "nombre": "Opción Profesorado (Plan 1985)",
+        "descripcion": "Aprobar todas las materias del plan excepto el Seminario de Investigación anual y la Tesis, más Didáctica General y Didáctica Especial y Prácticas de la Enseñanza."
+      }
+    ]
+  }
+}

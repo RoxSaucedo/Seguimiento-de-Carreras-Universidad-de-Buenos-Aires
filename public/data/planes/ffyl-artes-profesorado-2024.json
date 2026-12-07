@@ -1,0 +1,769 @@
+{
+  "schemaVersion": 1,
+  "id": "ffyl-artes-profesorado-2024",
+  "facultad": "Facultad de Filosofía y Letras",
+  "facultadSigla": "FFyL",
+  "carrera": "Profesorado en Enseñanza Secundaria y Superior en Artes",
+  "planNombre": "Plan 2019 (RESCS-2024)",
+  "anioPlan": 2024,
+  "esEjemplo": false,
+  "fuenteOficial": "Esquema de Plan Profesorado en Artes (Plan 2019, actualización 2024) — FFyL UBA",
+  "ultimaActualizacion": "2026-12-07",
+  "notasPlan": "Duración estimada: 6 años (3392 horas reloj totales). Consta de CBC (6 materias, 384 hs), Ciclo Troncal (8 obligatorias, 768 hs), Ciclo Orientado (18 espacios que incluyen asignaturas de orientación, Epistemología 16009, electivas Dpto. Artes / otros Dptos. FFyL y el tramo de Formación Docente: 16054 Proyecto de Aproximación a la Práctica Docente, 2 materias de Cs. de la Educación, 11058 Didáctica General anual, 16055 Didáctica de las Artes anual y 16056 Residencia) más 2 idiomas (Sajón y Latino, 3 niveles c/u, 384 hs). Incluye las 6 orientaciones (Visuales, Música, Escénicas, Cine, Arte Latinoamericano y Argentino, Arte Moderno y Contemporáneo).",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "artp-cbc-01",
+      "codigo": "CBC24 / CBC34",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "artp-cbc-02",
+      "codigo": "CBC40 / CBC35",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "artp-cbc-03",
+      "codigo": "CBC42 / CBC67",
+      "nombre": "Filosofía",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "artp-cbc-04",
+      "codigo": "CBC43 / CBC56",
+      "nombre": "Semiología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "artp-cbc-05",
+      "codigo": "CBC-OPT-1",
+      "nombre": "Electiva 1 (CBC)",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "opciones": [
+        "CBC16 / CBC31 — Antropología",
+        "CBC14 / CBC33 — Sociología",
+        "CBC21 / CBC38 — Economía",
+        "CBC15 / CBC32 — Psicología",
+        "CBC22 / CBC37 — Ciencia Política"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "artp-cbc-06",
+      "codigo": "CBC-OPT-2",
+      "nombre": "Electiva 2 (CBC)",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "opciones": [
+        "CBC16 / CBC31 — Antropología",
+        "CBC14 / CBC33 — Sociología",
+        "CBC21 / CBC38 — Economía",
+        "CBC15 / CBC32 — Psicología",
+        "CBC22 / CBC37 — Ciencia Política"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "artp-tr-16001",
+      "codigo": "16001",
+      "nombre": "Introducción a las Artes Visuales",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Troncal — Introductorias",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "artp-tr-16002",
+      "codigo": "16002",
+      "nombre": "Introducción a la Música",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Troncal — Introductorias",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "artp-tr-16003",
+      "codigo": "16003",
+      "nombre": "Introducción a las Artes Escénicas",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Troncal — Introductorias",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "artp-tr-16004",
+      "codigo": "16004",
+      "nombre": "Introducción al Cine y las Artes Audiovisuales",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Troncal — Introductorias",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "artp-tr-16005",
+      "codigo": "16005",
+      "nombre": "Estética",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Troncal — Teóricas",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "artp-tr-16006",
+      "codigo": "16006",
+      "nombre": "Teoría de los Medios y de la Comunicación",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Troncal — Teóricas",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "artp-tr-16007",
+      "codigo": "16007",
+      "nombre": "Sociología y Antropología del Arte",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Troncal — Teóricas",
+      "anioSugerido": 3,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "artp-tr-16008",
+      "codigo": "16008",
+      "nombre": "Psicología del Arte",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Troncal — Teóricas",
+      "anioSugerido": 3,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "artp-ori-01",
+      "codigo": "ORI-01",
+      "nombre": "Materia de Orientación 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Asignaturas de Orientación",
+      "anioSugerido": 3,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "descripcion": "Obligatorias según orientación: Música (16025, 16026, 16027), Escénicas (16038, 16039 [req. 16005]), Cine (16046, 16047 [req. 16005]), Artes Visuales (16022). Resto electivas según orientación (16011–16053).",
+      "correlativasCursar": [
+        { "materiaId": "artp-tr-16001", "condicion": "regular" },
+        { "materiaId": "artp-tr-16002", "condicion": "regular" },
+        { "materiaId": "artp-tr-16003", "condicion": "regular" },
+        { "materiaId": "artp-tr-16004", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artp-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artp-ori-02",
+      "codigo": "ORI-02",
+      "nombre": "Materia de Orientación 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Asignaturas de Orientación",
+      "anioSugerido": 3,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "artp-tr-16001", "condicion": "regular" },
+        { "materiaId": "artp-tr-16002", "condicion": "regular" },
+        { "materiaId": "artp-tr-16003", "condicion": "regular" },
+        { "materiaId": "artp-tr-16004", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artp-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artp-ori-03",
+      "codigo": "ORI-03",
+      "nombre": "Materia de Orientación 3",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Asignaturas de Orientación",
+      "anioSugerido": 3,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "artp-tr-16001", "condicion": "regular" },
+        { "materiaId": "artp-tr-16002", "condicion": "regular" },
+        { "materiaId": "artp-tr-16003", "condicion": "regular" },
+        { "materiaId": "artp-tr-16004", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artp-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artp-ori-04",
+      "codigo": "ORI-04",
+      "nombre": "Materia de Orientación 4",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Asignaturas de Orientación",
+      "anioSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "artp-tr-16001", "condicion": "regular" },
+        { "materiaId": "artp-tr-16002", "condicion": "regular" },
+        { "materiaId": "artp-tr-16003", "condicion": "regular" },
+        { "materiaId": "artp-tr-16004", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artp-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artp-ori-05",
+      "codigo": "ORI-05",
+      "nombre": "Materia de Orientación 5",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Asignaturas de Orientación",
+      "anioSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "artp-tr-16001", "condicion": "regular" },
+        { "materiaId": "artp-tr-16002", "condicion": "regular" },
+        { "materiaId": "artp-tr-16003", "condicion": "regular" },
+        { "materiaId": "artp-tr-16004", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artp-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artp-ori-06",
+      "codigo": "ORI-06",
+      "nombre": "Materia de Orientación 6",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Asignaturas de Orientación",
+      "anioSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "artp-tr-16001", "condicion": "regular" },
+        { "materiaId": "artp-tr-16002", "condicion": "regular" },
+        { "materiaId": "artp-tr-16003", "condicion": "regular" },
+        { "materiaId": "artp-tr-16004", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artp-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artp-ori-07",
+      "codigo": "ORI-07",
+      "nombre": "Materia de Orientación 7",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Asignaturas de Orientación",
+      "anioSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "artp-tr-16001", "condicion": "regular" },
+        { "materiaId": "artp-tr-16002", "condicion": "regular" },
+        { "materiaId": "artp-tr-16003", "condicion": "regular" },
+        { "materiaId": "artp-tr-16004", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artp-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artp-ori-08",
+      "codigo": "16022 / ORI-08",
+      "nombre": "Materia de Orientación 8 (o Electiva Dpto. Artes)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Asignaturas de Orientación",
+      "anioSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "descripcion": "En Artes Visuales: 16022 Teoría e Historiografía de las Artes Visuales. En Transversales: 8ª materia de orientación. En Música, Escénicas y Cine: electiva del Dpto. de Artes.",
+      "correlativasCursar": [
+        { "materiaId": "artp-tr-16001", "condicion": "regular" },
+        { "materiaId": "artp-tr-16002", "condicion": "regular" },
+        { "materiaId": "artp-tr-16003", "condicion": "regular" },
+        { "materiaId": "artp-tr-16004", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artp-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artp-ori-16009",
+      "codigo": "16009",
+      "nombre": "Epistemología y Metodología de la Investigación en Artes",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Asignaturas de Orientación",
+      "anioSugerido": 5,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "artp-tr-16001", "condicion": "regular" },
+        { "materiaId": "artp-tr-16002", "condicion": "regular" },
+        { "materiaId": "artp-tr-16003", "condicion": "regular" },
+        { "materiaId": "artp-tr-16004", "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 5,
+          "condicion": "regular",
+          "materiaIds": [
+            "artp-ori-01",
+            "artp-ori-02",
+            "artp-ori-03",
+            "artp-ori-04",
+            "artp-ori-05",
+            "artp-ori-06",
+            "artp-ori-07",
+            "artp-ori-08",
+            "artp-dpt-01",
+            "artp-dpt-02",
+            "artp-ext-01"
+          ],
+          "label": "5 materias regularizadas del Ciclo Orientado"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artp-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artp-dpt-01",
+      "codigo": "DPT-01 / PST",
+      "nombre": "Seminario PST / Electiva Dpto. Artes 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Electivas y Seminarios",
+      "anioSugerido": 5,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "descripcion": "Incluye opción de Seminario de Gestión y Políticas Culturales (16010, PST) o seminario/electiva del Departamento de Artes.",
+      "correlativasCursar": [
+        { "materiaId": "artp-tr-16001", "condicion": "regular" },
+        { "materiaId": "artp-tr-16002", "condicion": "regular" },
+        { "materiaId": "artp-tr-16003", "condicion": "regular" },
+        { "materiaId": "artp-tr-16004", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artp-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artp-dpt-02",
+      "codigo": "DPT-02",
+      "nombre": "Electiva del Departamento de Artes 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Electivas y Seminarios",
+      "anioSugerido": 5,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "artp-tr-16001", "condicion": "regular" },
+        { "materiaId": "artp-tr-16002", "condicion": "regular" },
+        { "materiaId": "artp-tr-16003", "condicion": "regular" },
+        { "materiaId": "artp-tr-16004", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artp-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artp-ext-01",
+      "codigo": "EXT-01",
+      "nombre": "Materia o Seminario de otros Dptos. FFyL / PST",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Electivas y Seminarios",
+      "anioSugerido": 5,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "artp-tr-16001", "condicion": "regular" },
+        { "materiaId": "artp-tr-16002", "condicion": "regular" },
+        { "materiaId": "artp-tr-16003", "condicion": "regular" },
+        { "materiaId": "artp-tr-16004", "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 3,
+          "condicion": "regular",
+          "materiaIds": [
+            "artp-ori-01",
+            "artp-ori-02",
+            "artp-ori-03",
+            "artp-ori-04",
+            "artp-ori-05",
+            "artp-ori-06",
+            "artp-ori-07",
+            "artp-ori-08",
+            "artp-ori-16009",
+            "artp-dpt-01",
+            "artp-dpt-02"
+          ],
+          "label": "3 materias regularizadas del Ciclo Orientado"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artp-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artp-doc-16054",
+      "codigo": "16054",
+      "nombre": "Proyecto de Aproximación a la Práctica Docente",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Formación Docente",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "artp-tr-16001", "condicion": "regular" },
+        { "materiaId": "artp-tr-16002", "condicion": "regular" },
+        { "materiaId": "artp-tr-16003", "condicion": "regular" },
+        { "materiaId": "artp-tr-16004", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artp-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artp-edu-01",
+      "codigo": "EDU-01",
+      "nombre": "Electiva Departamento de Ciencias de la Educación 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Formación Docente",
+      "anioSugerido": 5,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "descripcion": "Elegir 2 asignaturas de Cs. de la Educación (96 hs c/u en Artes Visuales; 96 hs + 64 hs en las demás orientaciones).",
+      "opciones": [
+        "Política Educacional",
+        "Historia de la Educación Argentina",
+        "Pedagogía",
+        "Psicología Educacional",
+        "Educación y Experiencias Sociocomunitarias",
+        "Problemáticas de la Formación Docente I"
+      ],
+      "correlativasCursar": [
+        { "materiaId": "artp-tr-16001", "condicion": "regular" },
+        { "materiaId": "artp-tr-16002", "condicion": "regular" },
+        { "materiaId": "artp-tr-16003", "condicion": "regular" },
+        { "materiaId": "artp-tr-16004", "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 3,
+          "condicion": "regular",
+          "materiaIds": [
+            "artp-ori-01",
+            "artp-ori-02",
+            "artp-ori-03",
+            "artp-ori-04",
+            "artp-ori-05",
+            "artp-ori-06",
+            "artp-ori-07",
+            "artp-ori-08",
+            "artp-ori-16009",
+            "artp-dpt-01",
+            "artp-dpt-02",
+            "artp-ext-01"
+          ],
+          "label": "3 materias del Ciclo Orientado"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artp-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artp-edu-02",
+      "codigo": "EDU-02",
+      "nombre": "Electiva Departamento de Ciencias de la Educación 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Formación Docente",
+      "anioSugerido": 5,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "opciones": [
+        "Política Educacional",
+        "Historia de la Educación Argentina",
+        "Pedagogía",
+        "Psicología Educacional",
+        "Educación y Experiencias Sociocomunitarias",
+        "Problemáticas de la Formación Docente I"
+      ],
+      "correlativasCursar": [
+        { "materiaId": "artp-tr-16001", "condicion": "regular" },
+        { "materiaId": "artp-tr-16002", "condicion": "regular" },
+        { "materiaId": "artp-tr-16003", "condicion": "regular" },
+        { "materiaId": "artp-tr-16004", "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 3,
+          "condicion": "regular",
+          "materiaIds": [
+            "artp-ori-01",
+            "artp-ori-02",
+            "artp-ori-03",
+            "artp-ori-04",
+            "artp-ori-05",
+            "artp-ori-06",
+            "artp-ori-07",
+            "artp-ori-08",
+            "artp-ori-16009",
+            "artp-dpt-01",
+            "artp-dpt-02",
+            "artp-ext-01"
+          ],
+          "label": "3 materias del Ciclo Orientado"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artp-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artp-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artp-doc-11058",
+      "codigo": "11058",
+      "nombre": "Didáctica General (Anual)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Formación Docente",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 192,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 9,
+          "condicion": "regular",
+          "tramo": "carrera",
+          "excludeIds": [
+            "artp-doc-16054",
+            "artp-edu-01",
+            "artp-edu-02",
+            "artp-doc-11058",
+            "artp-doc-16055",
+            "artp-doc-16056"
+          ],
+          "label": "9 materias regularizadas del Ciclo Troncal y/o Ciclo Orientado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 9,
+          "condicion": "aprobada",
+          "tramo": "carrera",
+          "excludeIds": [
+            "artp-doc-16054",
+            "artp-edu-01",
+            "artp-edu-02",
+            "artp-doc-11058",
+            "artp-doc-16055",
+            "artp-doc-16056"
+          ],
+          "label": "9 materias aprobadas del Ciclo Troncal y/o Ciclo Orientado"
+        }
+      ]
+    },
+    {
+      "id": "artp-doc-16055",
+      "codigo": "16055",
+      "nombre": "Didáctica de las Artes (Anual)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Formación Docente",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 7,
+      "cargaHorariaTotal": 224,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "artp-doc-11058", "condicion": "regular" },
+        { "materiaId": "artp-edu-01", "condicion": "regular" },
+        { "materiaId": "artp-edu-02", "condicion": "regular" },
+        { "materiaId": "artp-doc-16054", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artp-doc-11058", "condicion": "aprobada" },
+        { "materiaId": "artp-edu-01", "condicion": "aprobada" },
+        { "materiaId": "artp-edu-02", "condicion": "aprobada" },
+        { "materiaId": "artp-doc-16054", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artp-doc-16056",
+      "codigo": "16056",
+      "nombre": "Residencia",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Formación Docente",
+      "anioSugerido": 6,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "artp-doc-16055", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artp-doc-16055", "condicion": "aprobada" }
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 13,
+      "descripcion": "8 asignaturas de orientación, 2 espacios de Dpto. de Artes / PST, 1 materia o seminario de otros Dptos. FFyL y 2 asignaturas del Dpto. de Ciencias de la Educación."
+    },
+    "seminarios": {
+      "requeridosCantidad": 1,
+      "descripcion": "Al menos 1 seminario PST o seminario electivo dentro del Ciclo Orientado."
+    },
+    "idiomas": [
+      {
+        "id": "artp-idioma-sajon",
+        "idioma": "Idioma Sajón (Inglés o Alemán)",
+        "nivelExigido": "Niveles I, II y III (192 hs totales)",
+        "descripcion": "Nivel I requiere CBC completo aprobado; cada nivel siguiente requiere el anterior aprobado."
+      },
+      {
+        "id": "artp-idioma-latino",
+        "idioma": "Idioma Latino (Francés, Italiano o Portugués)",
+        "nivelExigido": "Niveles I, II y III (192 hs totales)",
+        "descripcion": "Nivel I requiere CBC completo aprobado; cada nivel siguiente requiere el anterior aprobado."
+      }
+    ]
+  }
+}

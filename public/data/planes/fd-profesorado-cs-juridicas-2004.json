@@ -1,0 +1,905 @@
+{
+  "schemaVersion": 1,
+  "id": "fd-profesorado-cs-juridicas-2004",
+  "facultad": "Facultad de Derecho",
+  "facultadSigla": "FD",
+  "carrera": "Profesorado para la Enseñanza Media y Superior en Ciencias Jurídicas",
+  "planNombre": "Plan 2004 (Res. CS 3344/04, 2380/07 y 4687/07)",
+  "anioPlan": 2004,
+  "esEjemplo": false,
+  "fuenteOficial": "Res. (CS) Nº 3344/04, Res. (CS) Nº 2380/07 y Res. (CD) Nº 4687/07",
+  "ultimaActualizacion": "2026-12-07",
+  "notasPlan": "Trayecto de formación docente de 9 asignaturas pedagógicas (6 hs-cátedra/sem, 90 hs-cátedra c/u = 810 hs; duración estimada 1 año y medio) articulado con el Área Disciplinar en Derecho (CBC + CPC + 5 obligatorias comunes del CPO + 26 puntos específicos del CPO según Res. CS 2380/07; total oficial de Res. 2380/07: 2812 hs). Para inscribirse al trayecto docente se requiere título de Abogado/a o ser estudiante regular de Abogacía con el CPC aprobado y las 5 obligatorias comunes del CPO aprobadas o en curso. Filosofía y Epistemología y Metodología de la Investigación son acreditables como optativas del CPO. Para egresados del Plan 809/85 (Res. CD 4687/07) o de otras universidades rige régimen específico de equivalencias/enlace.",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "aprobada",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "prof-cbc-01",
+      "codigo": "1",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "prof-cbc-02",
+      "codigo": "2",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "prof-cbc-03",
+      "codigo": "3",
+      "nombre": "Principios Generales de Derecho Privado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "prof-cbc-04",
+      "codigo": "4",
+      "nombre": "Principios de Derechos Humanos y Derecho Constitucional",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "prof-cbc-05",
+      "codigo": "5",
+      "nombre": "Ciencia Política",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "prof-cbc-06",
+      "codigo": "6",
+      "nombre": "Sociología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "prof-cpc-07",
+      "codigo": "7",
+      "nombre": "Teoría General del Derecho",
+      "tramo": "carrera",
+      "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "prof-cpc-08",
+      "codigo": "8",
+      "nombre": "Teoría del Estado",
+      "tramo": "carrera",
+      "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "prof-cpc-09",
+      "codigo": "9",
+      "nombre": "Derechos Humanos y Garantías",
+      "tramo": "carrera",
+      "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "prof-cpc-10",
+      "codigo": "10",
+      "nombre": "Elementos de Derecho Constitucional",
+      "tramo": "carrera",
+      "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "prof-cpc-08", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "prof-cpc-08", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "prof-cpc-11",
+      "codigo": "11",
+      "nombre": "Elementos de Derecho Civil (Parte General)",
+      "tramo": "carrera",
+      "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "prof-cpc-12",
+      "codigo": "12",
+      "nombre": "Obligaciones Civiles y Comerciales",
+      "tramo": "carrera",
+      "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "prof-cpc-11", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "prof-cpc-11", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "prof-cpc-13",
+      "codigo": "13",
+      "nombre": "Contratos Civiles y Comerciales",
+      "tramo": "carrera",
+      "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "prof-cpc-12", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "prof-cpc-12", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "prof-cpc-14",
+      "codigo": "14",
+      "nombre": "Elementos de Derecho Procesal Civil y Comercial",
+      "tramo": "carrera",
+      "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "prof-cpc-12", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "prof-cpc-12", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "prof-cpc-15",
+      "codigo": "15",
+      "nombre": "Elementos de Derecho Penal y de Procesal Penal",
+      "tramo": "carrera",
+      "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "prof-cpc-07", "condicion": "aprobada" },
+        { "materiaId": "prof-cpc-09", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "prof-cpc-07", "condicion": "aprobada" },
+        { "materiaId": "prof-cpc-09", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "prof-cpc-16",
+      "codigo": "16",
+      "nombre": "Elementos de Derechos Reales",
+      "tramo": "carrera",
+      "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "prof-cpc-12", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "prof-cpc-12", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "prof-cpc-17",
+      "codigo": "17",
+      "nombre": "Elementos de Derecho Administrativo",
+      "tramo": "carrera",
+      "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "prof-cpc-09", "condicion": "aprobada" },
+        { "materiaId": "prof-cpc-10", "condicion": "aprobada" },
+        { "materiaId": "prof-cpc-12", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "prof-cpc-09", "condicion": "aprobada" },
+        { "materiaId": "prof-cpc-10", "condicion": "aprobada" },
+        { "materiaId": "prof-cpc-12", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "prof-cpc-18",
+      "codigo": "18",
+      "nombre": "Elementos de Derecho del Trabajo y de la Seguridad Social",
+      "tramo": "carrera",
+      "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "prof-cpc-10", "condicion": "aprobada" },
+        { "materiaId": "prof-cpc-13", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "prof-cpc-10", "condicion": "aprobada" },
+        { "materiaId": "prof-cpc-13", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "prof-cpc-19",
+      "codigo": "19",
+      "nombre": "Elementos de Derecho Comercial",
+      "tramo": "carrera",
+      "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 4.5,
+      "cargaHorariaTotal": 81,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "prof-cpc-11", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "prof-cpc-11", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "prof-cpc-20",
+      "codigo": "20",
+      "nombre": "Elementos de Análisis Económico y Financiero",
+      "tramo": "carrera",
+      "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "prof-cpo-21",
+      "codigo": "21",
+      "nombre": "Derecho Internacional Público",
+      "tramo": "carrera",
+      "ciclo": "Área Disciplinar — Obligatorias Comunes del CPO",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "prof-cpc-09", "condicion": "aprobada" },
+        { "materiaId": "prof-cpc-10", "condicion": "aprobada" },
+        { "materiaId": "prof-cpc-13", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "prof-cpc-09", "condicion": "aprobada" },
+        { "materiaId": "prof-cpc-10", "condicion": "aprobada" },
+        { "materiaId": "prof-cpc-13", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "prof-cpo-22",
+      "codigo": "22",
+      "nombre": "Sociedades Civiles y Comerciales",
+      "tramo": "carrera",
+      "ciclo": "Área Disciplinar — Obligatorias Comunes del CPO",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "prof-cpc-13", "condicion": "aprobada" },
+        { "materiaId": "prof-cpc-19", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "prof-cpc-13", "condicion": "aprobada" },
+        { "materiaId": "prof-cpc-19", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "prof-cpo-23",
+      "codigo": "23",
+      "nombre": "Derecho de Familia y Sucesiones",
+      "tramo": "carrera",
+      "ciclo": "Área Disciplinar — Obligatorias Comunes del CPO",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 4.5,
+      "cargaHorariaTotal": 81,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "prof-cpc-13", "condicion": "aprobada" },
+        { "materiaId": "prof-cpc-16", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "prof-cpc-13", "condicion": "aprobada" },
+        { "materiaId": "prof-cpc-16", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "prof-cpo-24",
+      "codigo": "24",
+      "nombre": "Finanzas Públicas y Derecho Tributario",
+      "tramo": "carrera",
+      "ciclo": "Área Disciplinar — Obligatorias Comunes del CPO",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "prof-cpc-15", "condicion": "aprobada" },
+        { "materiaId": "prof-cpc-17", "condicion": "aprobada" },
+        { "materiaId": "prof-cpo-22", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "prof-cpc-15", "condicion": "aprobada" },
+        { "materiaId": "prof-cpc-17", "condicion": "aprobada" },
+        { "materiaId": "prof-cpo-22", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "prof-cpo-25",
+      "codigo": "25",
+      "nombre": "Derecho Internacional Privado",
+      "tramo": "carrera",
+      "ciclo": "Área Disciplinar — Obligatorias Comunes del CPO",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "prof-cpc-19", "condicion": "aprobada" },
+        { "materiaId": "prof-cpo-23", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "prof-cpc-19", "condicion": "aprobada" },
+        { "materiaId": "prof-cpo-23", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "prof-cpo-amb-cons",
+      "codigo": "CPO-AMB",
+      "nombre": "Derecho Ambiental y de los Consumidores y Usuarios (4 puntos)",
+      "tramo": "carrera",
+      "ciclo": "Área Disciplinar — Puntos Específicos del CPO (Res. 2380/07)",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "creditos": 4,
+      "esObligatoria": true,
+      "descripcion": "4 puntos en cursos que aborden temas de derecho ambiental y del derecho de los consumidores y usuarios de bienes y servicios.",
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado"
+        }
+      ]
+    },
+    {
+      "id": "prof-cpo-const-prof",
+      "codigo": "CPO-DCP",
+      "nombre": "Derecho Constitucional Profundizado (4 puntos)",
+      "tramo": "carrera",
+      "ciclo": "Área Disciplinar — Puntos Específicos del CPO (Res. 2380/07)",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "prof-cpc-17", "condicion": "aprobada" },
+        { "materiaId": "prof-cpo-21", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "prof-cpc-17", "condicion": "aprobada" },
+        { "materiaId": "prof-cpo-21", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "prof-cpo-integracion",
+      "codigo": "CPO-DI",
+      "nombre": "Derecho de la Integración (4 puntos)",
+      "tramo": "carrera",
+      "ciclo": "Área Disciplinar — Puntos Específicos del CPO (Res. 2380/07)",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área Disciplinar — Obligatorias Comunes del CPO",
+          "condicion": "aprobada",
+          "label": "5 obligatorias comunes del CPO aprobadas"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área Disciplinar — Obligatorias Comunes del CPO",
+          "condicion": "aprobada",
+          "label": "5 obligatorias comunes del CPO aprobadas"
+        }
+      ]
+    },
+    {
+      "id": "prof-cpo-cs-soc",
+      "codigo": "CPO-SOC",
+      "nombre": "Departamento de Ciencias Sociales (4 puntos)",
+      "tramo": "carrera",
+      "ciclo": "Área Disciplinar — Puntos Específicos del CPO (Res. 2380/07)",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "M - B - C",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado"
+        }
+      ]
+    },
+    {
+      "id": "prof-cpo-filosofia",
+      "codigo": "CPO-FIL",
+      "nombre": "Departamento de Filosofía del Derecho (4 puntos)",
+      "tramo": "carrera",
+      "ciclo": "Área Disciplinar — Puntos Específicos del CPO (Res. 2380/07)",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "M - B - C",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "creditos": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado"
+        }
+      ]
+    },
+    {
+      "id": "prof-cpo-procesal",
+      "codigo": "CPO-PROC",
+      "nombre": "Departamento de Derecho Procesal (6 puntos)",
+      "tramo": "carrera",
+      "ciclo": "Área Disciplinar — Puntos Específicos del CPO (Res. 2380/07)",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "M - B - C",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 81,
+      "creditos": 6,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado"
+        }
+      ]
+    },
+    {
+      "id": "prof-ped-01",
+      "codigo": "PED-01",
+      "nombre": "Filosofía",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Docente (Asignaturas Pedagógicas)",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "descripcion": "6 horas-cátedra semanales (15 semanas = 90 hs-cátedra). Sin correlativas pedagógicas previas. Acreditable como optativa para el CPO.",
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado (requisito de ingreso)"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área Disciplinar — Obligatorias Comunes del CPO",
+          "condicion": "regular",
+          "label": "5 obligatorias comunes del CPO (aprobadas o en curso)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado"
+        }
+      ]
+    },
+    {
+      "id": "prof-ped-02",
+      "codigo": "PED-02",
+      "nombre": "Epistemología y Metodología de la Investigación",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Docente (Asignaturas Pedagógicas)",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "descripcion": "6 horas-cátedra semanales (90 hs-cátedra). Sin correlativas pedagógicas previas. Acreditable como optativa para el CPO.",
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado (requisito de ingreso)"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área Disciplinar — Obligatorias Comunes del CPO",
+          "condicion": "regular",
+          "label": "5 obligatorias comunes del CPO (aprobadas o en curso)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado"
+        }
+      ]
+    },
+    {
+      "id": "prof-ped-03",
+      "codigo": "PED-03",
+      "nombre": "Psicología Educacional",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Docente (Asignaturas Pedagógicas)",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "descripcion": "6 horas-cátedra semanales (90 hs-cátedra). Sin correlativas pedagógicas previas.",
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado (requisito de ingreso)"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área Disciplinar — Obligatorias Comunes del CPO",
+          "condicion": "regular",
+          "label": "5 obligatorias comunes del CPO (aprobadas o en curso)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado"
+        }
+      ]
+    },
+    {
+      "id": "prof-ped-04",
+      "codigo": "PED-04",
+      "nombre": "Teoría y Política Educacional",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Docente (Asignaturas Pedagógicas)",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "descripcion": "6 horas-cátedra semanales (90 hs-cátedra). Sin correlativas pedagógicas previas.",
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado (requisito de ingreso)"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área Disciplinar — Obligatorias Comunes del CPO",
+          "condicion": "regular",
+          "label": "5 obligatorias comunes del CPO (aprobadas o en curso)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área Disciplinar — Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado"
+        }
+      ]
+    },
+    {
+      "id": "prof-ped-05",
+      "codigo": "PED-05",
+      "nombre": "Aspectos Organizativos y Administrativos de la Educación Argentina",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Docente (Asignaturas Pedagógicas)",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "prof-ped-04", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "prof-ped-04", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "prof-ped-06",
+      "codigo": "PED-06",
+      "nombre": "Didáctica General",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Docente (Asignaturas Pedagógicas)",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "prof-ped-01", "condicion": "aprobada" },
+        { "materiaId": "prof-ped-03", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "prof-ped-01", "condicion": "aprobada" },
+        { "materiaId": "prof-ped-03", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "prof-ped-07",
+      "codigo": "PED-07",
+      "nombre": "Didáctica Especial",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Docente (Asignaturas Pedagógicas)",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "prof-ped-04", "condicion": "aprobada" },
+        { "materiaId": "prof-ped-06", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "prof-ped-04", "condicion": "aprobada" },
+        { "materiaId": "prof-ped-06", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "prof-ped-08",
+      "codigo": "PED-08",
+      "nombre": "Observación y Prácticas de la Enseñanza",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Docente (Asignaturas Pedagógicas)",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "prof-ped-06", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "prof-ped-06", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "prof-ped-09",
+      "codigo": "PED-09",
+      "nombre": "Residencia Docente",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Docente (Asignaturas Pedagógicas)",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "prof-ped-08", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "prof-ped-08", "condicion": "aprobada" }
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "otrosRequisitos": [
+      {
+        "id": "prof-acreditacion-cpo",
+        "tipo": "otro",
+        "nombre": "Acreditación recíproca con Abogacía",
+        "descripcion": "Filosofía y Epistemología y Metodología de la Investigación son acreditables como optativas del CPO. Los alumnos de Plan 809/85 (Res. CD 4687/07) acreditan las asignaturas y puntos del CPO con cualquier curso obligatorio u optativo del CPO."
+      },
+      {
+        "id": "prof-residencia",
+        "tipo": "practica",
+        "nombre": "Observación y Prácticas + Residencia Docente",
+        "descripcion": "Instancias obligatorias en escuelas medias y nivel superior universitario/no universitario (180 hs-cátedra totales entre ambas asignaturas)."
+      }
+    ]
+  }
+}

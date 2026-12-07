@@ -1,0 +1,712 @@
+{
+  "schemaVersion": 1,
+  "id": "fd-traductor-publico-2008",
+  "facultad": "Facultad de Derecho",
+  "facultadSigla": "FD",
+  "carrera": "Traductor Público",
+  "planNombre": "Plan 2008 (Res. CS 3835/08 y T.O. 4961/12)",
+  "anioPlan": 2008,
+  "esEjemplo": false,
+  "fuenteOficial": "Res. (CS) Nº 3835/08, T.O. Res. (CS) Nº 4961/12 y Cuadro de Correlatividades UBA Derecho",
+  "ultimaActualizacion": "2026-12-07",
+  "notasPlan": "Duración teórica: 5 años (1 año CBC + 4 años en Facultad; 2616 horas totales: CBC 384 hs + Específicas 1608 hs + Jurídicas 624 hs). Idiomas regulares: Alemán, Francés, Inglés, Italiano y Portugués (y otros idiomas oficiales bajo régimen libre). Para cursar las 22 asignaturas específicas en Facultad se requiere tener aprobado el CBC completo y los Exámenes de Suficiencia (escrito de español y escrito y oral de lengua extranjera, plazo de 1 año y medio desde inscripción en Facultad).",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "aprobada",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "trad-cbc-01",
+      "codigo": "1",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "trad-cbc-02",
+      "codigo": "2",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "trad-cbc-03",
+      "codigo": "3",
+      "nombre": "Semiología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "trad-cbc-04",
+      "codigo": "4",
+      "nombre": "Principios Generales de Derecho Privado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "descripcion": "Reemplaza a Principios Generales del Derecho Latinoamericano (Res. CS 4961/12).",
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "trad-cbc-05",
+      "codigo": "5",
+      "nombre": "Sociología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "trad-cbc-06",
+      "codigo": "6",
+      "nombre": "Principios de Derechos Humanos y Derecho Constitucional",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "trad-esp-07",
+      "codigo": "7",
+      "nombre": "Lengua I: Gramática",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Traductorado",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 4.5,
+      "cargaHorariaTotal": 144,
+      "esObligatoria": true,
+      "descripcion": "Requiere CBC aprobado y Examen de Suficiencia de español y lengua extranjera.",
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "trad-esp-08",
+      "codigo": "8",
+      "nombre": "Traducción I: Historia de la traducción y traducción técnica",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Traductorado",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 4.5,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "descripcion": "Requiere CBC aprobado y Examen de Suficiencia de español y lengua extranjera.",
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "trad-esp-09",
+      "codigo": "9",
+      "nombre": "Derecho I (en lengua extranjera)",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Traductorado",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "esObligatoria": true,
+      "descripcion": "Requiere CBC aprobado y Examen de Suficiencia de español y lengua extranjera.",
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "trad-esp-10",
+      "codigo": "10",
+      "nombre": "Fonología de la lengua extranjera I",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Traductorado",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "esObligatoria": true,
+      "descripcion": "Requiere CBC aprobado y Examen de Suficiencia de español y lengua extranjera.",
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "trad-esp-11",
+      "codigo": "11",
+      "nombre": "Lengua II: Lingüística",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Traductorado",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 4.5,
+      "cargaHorariaTotal": 144,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "trad-esp-07", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "trad-esp-07", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "trad-esp-12",
+      "codigo": "12",
+      "nombre": "Traducción II: Técnicas de traducción, traducción jurídica básica",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Traductorado",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 4.5,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "trad-esp-08", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "trad-esp-08", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "trad-esp-13",
+      "codigo": "13",
+      "nombre": "Derecho II (en lengua extranjera)",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Traductorado",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "trad-esp-09", "condicion": "aprobada" },
+        { "materiaId": "trad-jur-31", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "trad-esp-09", "condicion": "aprobada" },
+        { "materiaId": "trad-jur-31", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "trad-esp-14",
+      "codigo": "14",
+      "nombre": "Fonología de la lengua extranjera II",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Traductorado",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "trad-esp-10", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "trad-esp-10", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "trad-esp-15",
+      "codigo": "15",
+      "nombre": "Lengua y Derecho I",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Traductorado",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 4.5,
+      "cargaHorariaTotal": 144,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "trad-esp-11", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "trad-esp-11", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "trad-esp-16",
+      "codigo": "16",
+      "nombre": "Traducción III: Traducción jurídica",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Traductorado",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 4.5,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "trad-esp-12", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "trad-esp-12", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "trad-esp-17",
+      "codigo": "17",
+      "nombre": "Interpretación I",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Traductorado",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 4.5,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "trad-esp-11", "condicion": "aprobada" },
+        { "materiaId": "trad-esp-14", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "trad-esp-11", "condicion": "aprobada" },
+        { "materiaId": "trad-esp-14", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "trad-esp-18",
+      "codigo": "18",
+      "nombre": "Lengua y Derecho II",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Traductorado",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 4.5,
+      "cargaHorariaTotal": 144,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "trad-esp-15", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "trad-esp-15", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "trad-esp-19",
+      "codigo": "19",
+      "nombre": "Traducción IV: Traducción jurídica y económico empresarial",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Traductorado",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 4.5,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "trad-esp-16", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "trad-esp-16", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "trad-esp-20",
+      "codigo": "20",
+      "nombre": "Interpretación II",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Traductorado",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "trad-esp-17", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "trad-esp-17", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "trad-esp-21",
+      "codigo": "21",
+      "nombre": "Contabilidad, Economía y Finanzas I (en español)",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Traductorado",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "esObligatoria": true,
+      "descripcion": "Requiere CBC aprobado y Examen de Suficiencia de español y lengua extranjera.",
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "trad-esp-22",
+      "codigo": "22",
+      "nombre": "Contabilidad, Economía y Finanzas II (en lengua extranjera)",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Traductorado",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "trad-esp-07", "condicion": "aprobada" },
+        { "materiaId": "trad-esp-21", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "trad-esp-07", "condicion": "aprobada" },
+        { "materiaId": "trad-esp-21", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "trad-esp-23",
+      "codigo": "23",
+      "nombre": "Régimen Legal de la Traducción y del Traductor Público",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Traductorado",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "trad-jur-37", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "trad-jur-37", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "trad-esp-24",
+      "codigo": "24",
+      "nombre": "Lengua española I",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Traductorado",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "esObligatoria": true,
+      "descripcion": "Requiere CBC aprobado y Examen de Suficiencia de español y lengua extranjera.",
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "trad-esp-25",
+      "codigo": "25",
+      "nombre": "Lengua española II",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Traductorado",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "trad-esp-24", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "trad-esp-24", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "trad-esp-26",
+      "codigo": "26",
+      "nombre": "Estudios lingüísticos contrastivos",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Traductorado",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "trad-esp-07", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "trad-esp-07", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "trad-esp-27",
+      "codigo": "27",
+      "nombre": "Traducción Inversa",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Traductorado",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 4.5,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "trad-esp-19", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "trad-esp-19", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "trad-esp-28",
+      "codigo": "28",
+      "nombre": "Taller de traducción e interpretación consecutiva",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Traductorado",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 4.5,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "trad-esp-19", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "trad-esp-19", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "trad-jur-29",
+      "codigo": "29",
+      "nombre": "Elementos de Derecho Civil (parte general)",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Jurídicas (comunes a Abogacía)",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "trad-jur-30",
+      "codigo": "30",
+      "nombre": "Elementos de Derecho Constitucional",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Jurídicas (comunes a Abogacía)",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "trad-jur-31",
+      "codigo": "31",
+      "nombre": "Obligaciones Civiles y Comerciales",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Jurídicas (comunes a Abogacía)",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "trad-jur-29", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "trad-jur-29", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "trad-jur-32",
+      "codigo": "32",
+      "nombre": "Elementos de Derecho Comercial",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Jurídicas (comunes a Abogacía)",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 4.5,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "trad-jur-29", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "trad-jur-29", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "trad-jur-33",
+      "codigo": "33",
+      "nombre": "Elementos de Derechos Reales",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Jurídicas (comunes a Abogacía)",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "trad-jur-31", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "trad-jur-31", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "trad-jur-34",
+      "codigo": "34",
+      "nombre": "Contratos Civiles y Comerciales",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Jurídicas (comunes a Abogacía)",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "trad-jur-31", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "trad-jur-31", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "trad-jur-35",
+      "codigo": "35",
+      "nombre": "Derecho de Familia y Sucesiones",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Jurídicas (comunes a Abogacía)",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 4.5,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "trad-jur-33", "condicion": "aprobada" },
+        { "materiaId": "trad-jur-34", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "trad-jur-33", "condicion": "aprobada" },
+        { "materiaId": "trad-jur-34", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "trad-jur-36",
+      "codigo": "36",
+      "nombre": "Sociedades Civiles y Comerciales",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Jurídicas (comunes a Abogacía)",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "trad-jur-32", "condicion": "aprobada" },
+        { "materiaId": "trad-jur-34", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "trad-jur-32", "condicion": "aprobada" },
+        { "materiaId": "trad-jur-34", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "trad-jur-37",
+      "codigo": "37",
+      "nombre": "Elementos de Derecho Procesal Civil y Comercial",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Jurídicas (comunes a Abogacía)",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "trad-jur-31", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "trad-jur-31", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "trad-jur-38",
+      "codigo": "38",
+      "nombre": "Elementos de Derecho Penal y de Procesal Penal",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Jurídicas (comunes a Abogacía)",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "idiomas": [
+      {
+        "id": "trad-suficiencia-extranjera",
+        "idioma": "Lengua Extranjera elegida (Alemán, Francés, Inglés, Italiano, Portugués u otro idioma oficial)",
+        "nivelExigido": "Examen de suficiencia escrito y oral de ingreso",
+        "descripcion": "Obligatorio previo al cursado de las 22 asignaturas específicas de Traductorado (plazo máximo 1 año y medio desde inscripción en Facultad)."
+      },
+      {
+        "id": "trad-suficiencia-espanol",
+        "idioma": "Lengua Española",
+        "nivelExigido": "Examen de suficiencia escrito de ingreso",
+        "descripcion": "Obligatorio previo al cursado de las asignaturas específicas de Traductorado."
+      }
+    ]
+  }
+}

@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 1,
+  "id": "ffyl-artes-plan-1986",
+  "facultad": "Facultad de Filosofía y Letras",
+  "facultadSigla": "FFyL",
+  "carrera": "Artes — Licenciatura y Profesorado (Plan 1986 — Cohortes anteriores)",
+  "planNombre": "Plan 1986 (Res. CS 122/86)",
+  "anioPlan": 1986,
+  "esEjemplo": false,
+  "fuenteOficial": "Res. (CSP) N° 122/86 — Plan de Estudios de Artes (Cohortes anteriores), FFyL UBA",
+  "ultimaActualizacion": "2026-12-07",
+  "notasPlan": "Plan histórico (Res. CS 122/86) para cohortes anteriores / transición. Consta de CBC (6 materias; la resolución remite al CBC sin listar materias específicas), Ciclo de Grado (9 materias, incluyendo el Seminario de Metodología de la Investigación) y Ciclo de Orientación en 3 opciones: Artes Plásticas (13 materias), Música (12 materias) o Artes Combinadas (12 materias), más 2 idiomas (Latino y Sajón, 3 niveles c/u). Para el título de Profesor/a de Enseñanza Secundaria, Normal y Especial en Artes se requiere aprobar el Ciclo de Grado, el Seminario del Ciclo de Grado, los idiomas, Didáctica General y Didáctica Especial y Prácticas de la Enseñanza. La resolución no detalla tabla de correlatividades.",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "art86-cbc-01",
+      "codigo": "CBC-01",
+      "nombre": "Asignatura del CBC 1",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "art86-cbc-02",
+      "codigo": "CBC-02",
+      "nombre": "Asignatura del CBC 2",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "art86-cbc-03",
+      "codigo": "CBC-03",
+      "nombre": "Asignatura del CBC 3",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "art86-cbc-04",
+      "codigo": "CBC-04",
+      "nombre": "Asignatura del CBC 4",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "art86-cbc-05",
+      "codigo": "CBC-05",
+      "nombre": "Asignatura del CBC 5",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "art86-cbc-06",
+      "codigo": "CBC-06",
+      "nombre": "Asignatura del CBC 6",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "art86-gra-01",
+      "codigo": "AR86-01",
+      "nombre": "Introducción al Lenguaje de las Artes Plásticas",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado (9 materias)",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "art86-gra-02",
+      "codigo": "AR86-02",
+      "nombre": "Introducción al Lenguaje Musical",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado (9 materias)",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "art86-gra-03",
+      "codigo": "AR86-03",
+      "nombre": "Introducción a los Lenguajes de las Artes Combinadas",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado (9 materias)",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "art86-gra-04",
+      "codigo": "AR86-04",
+      "nombre": "Estética",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado (9 materias)",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "art86-gra-05",
+      "codigo": "AR86-05",
+      "nombre": "Teoría y Medios de Comunicación",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado (9 materias)",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "art86-gra-06",
+      "codigo": "AR86-06",
+      "nombre": "Psicología del Arte",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado (9 materias)",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "art86-gra-07",
+      "codigo": "AR86-07",
+      "nombre": "Sociología y Antropología del Arte",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado (9 materias)",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "art86-gra-08",
+      "codigo": "AR86-08",
+      "nombre": "Historia Social General",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado (9 materias)",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "art86-gra-09",
+      "codigo": "AR86-09",
+      "nombre": "Seminario de Metodología de la Investigación",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado (9 materias)",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "art86-ori-01",
+      "codigo": "ORI-01",
+      "nombre": "Materia de Orientación 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación (Plásticas 13 / Música 12 / Combinadas 12)",
+      "esObligatoria": true,
+      "opciones": [
+        "Artes Plásticas: Historia de las Artes Plásticas I (Antigua)",
+        "Música: Acústica",
+        "Artes Combinadas: Análisis de Películas y Críticas Cinematográficas"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "art86-ori-02",
+      "codigo": "ORI-02",
+      "nombre": "Materia de Orientación 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación (Plásticas 13 / Música 12 / Combinadas 12)",
+      "esObligatoria": true,
+      "opciones": [
+        "Artes Plásticas: Historia de las Artes Plásticas II (Medieval)",
+        "Música: Morfología",
+        "Artes Combinadas: Estética del Cine y Teorías Cinematográficas"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "art86-ori-03",
+      "codigo": "ORI-03",
+      "nombre": "Materia de Orientación 3",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación (Plásticas 13 / Música 12 / Combinadas 12)",
+      "esObligatoria": true,
+      "opciones": [
+        "Artes Plásticas: Historia de las Artes Plásticas III (Renacimiento)",
+        "Música: Psicología Auditiva",
+        "Artes Combinadas: Historia del Cine Universal"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "art86-ori-04",
+      "codigo": "ORI-04",
+      "nombre": "Materia de Orientación 4",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación (Plásticas 13 / Música 12 / Combinadas 12)",
+      "esObligatoria": true,
+      "opciones": [
+        "Artes Plásticas: Historia de las Artes Plásticas IV (Barroco)",
+        "Música: Evolución de los Estilos I (Oriente, Grecia, Edad Media)",
+        "Artes Combinadas: Historia del Cine Latinoamericano y Argentino"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "art86-ori-05",
+      "codigo": "ORI-05",
+      "nombre": "Materia de Orientación 5",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación (Plásticas 13 / Música 12 / Combinadas 12)",
+      "esObligatoria": true,
+      "opciones": [
+        "Artes Plásticas: Historia de las Artes Plásticas V (Siglo XIX)",
+        "Música: Evolución de los Estilos II (Renacimiento y Barroco)",
+        "Artes Combinadas: Análisis y Crítica del Hecho Teatral"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "art86-ori-06",
+      "codigo": "ORI-06",
+      "nombre": "Materia de Orientación 6",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación (Plásticas 13 / Música 12 / Combinadas 12)",
+      "esObligatoria": true,
+      "opciones": [
+        "Artes Plásticas: Historia de las Artes Plásticas VI (Siglo XX)",
+        "Música: Evolución de los Estilos III (Clasicismo y Romanticismo)",
+        "Artes Combinadas: Estética y Teorías Teatrales"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "art86-ori-07",
+      "codigo": "ORI-07",
+      "nombre": "Materia de Orientación 7",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación (Plásticas 13 / Música 12 / Combinadas 12)",
+      "esObligatoria": true,
+      "opciones": [
+        "Artes Plásticas: Historia del Arte Precolombino",
+        "Música: Evolución de los Estilos IV (Impresionismo y Siglo XX)",
+        "Artes Combinadas: Historia del Teatro Universal"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "art86-ori-08",
+      "codigo": "ORI-08",
+      "nombre": "Materia de Orientación 8",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación (Plásticas 13 / Música 12 / Combinadas 12)",
+      "esObligatoria": true,
+      "opciones": [
+        "Artes Plásticas: Historia del Arte Argentino I",
+        "Música: Música Latinoamericana y Argentina",
+        "Artes Combinadas: Historia del Teatro Latinoamericano y Argentino"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "art86-ori-09",
+      "codigo": "ORI-09",
+      "nombre": "Materia de Orientación 9",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación (Plásticas 13 / Música 12 / Combinadas 12)",
+      "esObligatoria": true,
+      "opciones": [
+        "Artes Plásticas: Historia del Arte Argentino II",
+        "Música: Introducción a una Antropología de la Música",
+        "Artes Combinadas: Teoría General del Movimiento"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "art86-ori-10",
+      "codigo": "ORI-10",
+      "nombre": "Materia de Orientación 10",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación (Plásticas 13 / Música 12 / Combinadas 12)",
+      "esObligatoria": true,
+      "opciones": [
+        "Artes Plásticas: Historia del Arte Americano I",
+        "Música: Estética Musical",
+        "Artes Combinadas: Teoría General de la Danza"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "art86-ori-11",
+      "codigo": "ORI-11",
+      "nombre": "Materia de Orientación 11",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación (Plásticas 13 / Música 12 / Combinadas 12)",
+      "esObligatoria": true,
+      "opciones": [
+        "Artes Plásticas: Historia del Arte Americano II",
+        "Música: Taller Musical I",
+        "Artes Combinadas: La Literatura de las Artes Combinadas I"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "art86-ori-12",
+      "codigo": "ORI-12",
+      "nombre": "Materia de Orientación 12",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación (Plásticas 13 / Música 12 / Combinadas 12)",
+      "esObligatoria": true,
+      "opciones": [
+        "Artes Plásticas: Teoría e Historia de la Historiografía de las Artes Plásticas",
+        "Música: Taller Musical II",
+        "Artes Combinadas: La Literatura de las Artes Combinadas II"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "art86-ori-13",
+      "codigo": "ORI-13",
+      "nombre": "Materia de Orientación 13 (Solo Artes Plásticas)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación (Plásticas 13 / Música 12 / Combinadas 12)",
+      "esObligatoria": false,
+      "descripcion": "Solo requerida para la orientación Artes Plásticas (Práctica de Taller). No corresponde en Música ni en Artes Combinadas.",
+      "opciones": [
+        "Artes Plásticas: Práctica de Taller"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    }
+  ],
+  "requisitosComplementarios": {
+    "seminarios": {
+      "requeridosCantidad": 1,
+      "descripcion": "Seminario de Metodología de la Investigación (incluido como espacio AR86-09 del Ciclo de Grado)."
+    },
+    "idiomas": [
+      {
+        "id": "art86-idioma-latino",
+        "idioma": "Idioma Latino (Italiano o Francés)",
+        "nivelExigido": "3 niveles aprobados",
+        "descripcion": "Aprobación de los 3 niveles de un idioma moderno latino."
+      },
+      {
+        "id": "art86-idioma-sajon",
+        "idioma": "Idioma Sajón (Inglés o Alemán)",
+        "nivelExigido": "3 niveles aprobados",
+        "descripcion": "Aprobación de los 3 niveles de un idioma moderno sajón."
+      }
+    ],
+    "otrosRequisitos": [
+      {
+        "id": "art86-profesorado",
+        "tipo": "otro",
+        "nombre": "Opción Profesorado (Res. CS 122/86)",
+        "descripcion": "Requiere Ciclo de Grado completo + Seminario del Ciclo de Grado + Idiomas + Didáctica General + Didáctica Especial y Prácticas de la Enseñanza."
+      }
+    ]
+  }
+}

@@ -1,0 +1,449 @@
+{
+  "schemaVersion": 1,
+  "id": "ffyl-letras-licenciatura-1985",
+  "facultad": "Facultad de Filosofía y Letras",
+  "facultadSigla": "FFyL",
+  "carrera": "Licenciatura en Letras",
+  "planNombre": "Plan 1985",
+  "anioPlan": 1985,
+  "esEjemplo": false,
+  "fuenteOficial": "Res. CS N° 928/85 y modificatorias (Res. CS N° 2248/88, 2487/92, 3999/93 y 4752/93) — FFyL UBA",
+  "ultimaActualizacion": "2026-12-07",
+  "notasPlan": "Plan de 1985 vigente (codificación 0500 a 0599). Estructura general: CBC (6 materias; las resoluciones oficiales no detallan el listado específico del CBC), Ciclo de Grado (9 obligatorias cuatrimestrales) y Ciclo de Orientación con 3 orientaciones: Letras Modernas o Lingüística (2 electivas previas + 4 básicas de área + 7 de elección libre = 13 espacios) y Letras Clásicas (13 obligatorias —incluyendo 4 cursos anuales de Latín, 4 de Griego, Filología Latina anual, Filología Griega anual, Historia de la Filosofía Antigua, un 2° curso de Lit. Española e Historia de la Lengua— + 4 optativas que incluyen 2 seminarios obligatorios del Dpto. de Clásicas según Res. CS 2487/92 y Latín V / Griego V según Res. CS 4752/93). No incluye tabla de correlatividades en el texto de las resoluciones; un nivel de idioma debe aprobarse durante el Ciclo de Grado.",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "letl-cbc-01",
+      "codigo": "CBC-01",
+      "nombre": "Asignatura del CBC 1",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "descripcion": "Espacio del Ciclo Básico Común (las resoluciones del Plan 1985 no detallan el listado nominado del CBC).",
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "letl-cbc-02",
+      "codigo": "CBC-02",
+      "nombre": "Asignatura del CBC 2",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "letl-cbc-03",
+      "codigo": "CBC-03",
+      "nombre": "Asignatura del CBC 3",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "letl-cbc-04",
+      "codigo": "CBC-04",
+      "nombre": "Asignatura del CBC 4",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "letl-cbc-05",
+      "codigo": "CBC-05",
+      "nombre": "Asignatura del CBC 5",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "letl-cbc-06",
+      "codigo": "CBC-06",
+      "nombre": "Asignatura del CBC 6",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "letl-gra-07",
+      "codigo": "LE-07",
+      "nombre": "Teoría y Análisis Literario",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado (9 obligatorias)",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "letl-gra-08",
+      "codigo": "LE-08",
+      "nombre": "Gramática",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado (9 obligatorias)",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "letl-gra-09",
+      "codigo": "LE-09",
+      "nombre": "Lingüística",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado (9 obligatorias)",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "letl-gra-10",
+      "codigo": "LE-10",
+      "nombre": "Literatura Argentina (a elección)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado (9 obligatorias)",
+      "esObligatoria": true,
+      "descripcion": "Elegir un curso de Literatura Argentina.",
+      "opciones": [
+        "Literatura Argentina I",
+        "Literatura Argentina II"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "letl-gra-11",
+      "codigo": "LE-11",
+      "nombre": "Literatura Latinoamericana (a elección)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado (9 obligatorias)",
+      "esObligatoria": true,
+      "descripcion": "Elegir un curso de Literatura Latinoamericana.",
+      "opciones": [
+        "Literatura Latinoamericana I",
+        "Literatura Latinoamericana II"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "letl-gra-12",
+      "codigo": "LE-12",
+      "nombre": "Literatura Española (a elección)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado (9 obligatorias)",
+      "esObligatoria": true,
+      "descripcion": "Elegir un curso de Literatura Española.",
+      "opciones": [
+        "Literatura Española I",
+        "Literatura Española II",
+        "Literatura Española III"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "letl-gra-13",
+      "codigo": "LE-13",
+      "nombre": "Literatura Extranjera (a elección)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado (9 obligatorias)",
+      "esObligatoria": true,
+      "descripcion": "Elegir un curso de Literatura Extranjera.",
+      "opciones": [
+        "Literatura Alemana",
+        "Literatura Inglesa",
+        "Literatura Italiana",
+        "Literatura Francesa",
+        "Literatura Brasileña y Portuguesa",
+        "Literatura Norteamericana"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "letl-gra-14",
+      "codigo": "LE-14",
+      "nombre": "Lenguas Clásicas — Curso I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado (9 obligatorias)",
+      "esObligatoria": true,
+      "descripcion": "Primer curso cuatrimestral de Lenguas Clásicas (denominación unificada por Res. CS 2248/88).",
+      "opciones": [
+        "Lengua y Cultura Latina I",
+        "Lengua y Cultura Griega I"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "letl-gra-15",
+      "codigo": "LE-15",
+      "nombre": "Lenguas Clásicas — Curso II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado (9 obligatorias)",
+      "esObligatoria": true,
+      "descripcion": "Segundo curso cuatrimestral de Lenguas Clásicas (puede continuarse la misma lengua o cursar el nivel I de la otra).",
+      "opciones": [
+        "Lengua y Cultura Latina II",
+        "Lengua y Cultura Griega I",
+        "Lengua y Cultura Griega II",
+        "Lengua y Cultura Latina I"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "letl-ori-16",
+      "codigo": "LE-16",
+      "nombre": "Electiva Previa de Orientación 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación — Electivas de Orientación",
+      "esObligatoria": false,
+      "descripcion": "Para Letras Modernas y Lingüística: cursar 2 materias previas antes de la elección definitiva (al menos 1 relacionada con el área de 4 básicas; en el área Lit. Latinoamericana y Argentina debe cursarse una de cada una). En Letras Clásicas este espacio integra el bloque de obligatorias de Clásicas.",
+      "opciones": [
+        "Un segundo curso de Teoría Literaria",
+        "Un segundo curso de Literatura Latinoamericana",
+        "Un segundo curso de Literatura Argentina",
+        "Un segundo curso de Literatura Extranjera",
+        "Literatura del Siglo XX",
+        "Literatura del Siglo XIX",
+        "Fonología y Morfología",
+        "Sintaxis",
+        "Semántica y Pragmática",
+        "Lingüística Interdisciplinaria"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "letl-ori-17",
+      "codigo": "LE-17",
+      "nombre": "Electiva Previa de Orientación 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación — Electivas de Orientación",
+      "esObligatoria": false,
+      "descripcion": "Segunda electiva previa a la elección definitiva (Letras Modernas / Lingüística) o materia del bloque de Letras Clásicas.",
+      "opciones": [
+        "Un segundo curso de Teoría Literaria",
+        "Un segundo curso de Literatura Latinoamericana",
+        "Un segundo curso de Literatura Argentina",
+        "Un segundo curso de Literatura Extranjera",
+        "Literatura del Siglo XX",
+        "Literatura del Siglo XIX",
+        "Fonología y Morfología",
+        "Sintaxis",
+        "Semántica y Pragmática",
+        "Lingüística Interdisciplinaria"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "letl-bas-18",
+      "codigo": "LE-18",
+      "nombre": "Materia Básica de Orientación 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación — Tramo de Materias Básicas",
+      "esObligatoria": false,
+      "descripcion": "4 básicas según orientación/área elegida (Letras Modernas: Teoría Literaria, Lit. Española, Lit. Latinoamericana y Argentina, o Literaturas Extranjeras; Lingüística: Sociolingüística y Etnolingüística, Psicolingüística y Neurolingüística, o Lingüística Formal; Letras Clásicas: cursos de Latín/Griego, Filologías, Hist. Fil. Antigua, 2° curso Lit. Española, Hist. de la Lengua).",
+      "opciones": [
+        "Teoría Literaria II o III (Área Teoría Literaria)",
+        "Un tercer curso de Literatura Española (Área Lit. Española)",
+        "Un tercer curso de Literatura Argentina (Área Lit. Lat. y Arg.)",
+        "Literatura Alemana / Inglesa / Italiana / Francesa / Brasileña y Portuguesa / Norteamericana / Siglo XIX / Siglo XX / Europea Medieval (Área Lit. Extranjeras)",
+        "Sociolingüística (Área Sociolingüística y Etnolingüística)",
+        "Psicolingüística I: Adquisición (Área Psicolingüística y Neurolingüística)",
+        "Lingüística Chomskyana (Área Lingüística Formal)",
+        "Lengua y Cultura Latina / Griega (Orientación Letras Clásicas)"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "letl-bas-19",
+      "codigo": "LE-19",
+      "nombre": "Materia Básica de Orientación 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación — Tramo de Materias Básicas",
+      "esObligatoria": false,
+      "opciones": [
+        "Seminario de Teoría Literaria (Área Teoría Literaria)",
+        "Historia de la Lengua (Área Lit. Española)",
+        "Un tercer curso de Literatura Latinoamericana (Área Lit. Lat. y Arg.)",
+        "Segunda materia básica de Literaturas Extranjeras (Área Lit. Extranjeras)",
+        "Etnolingüística (Área Sociolingüística y Etnolingüística)",
+        "Psicolingüística II: Producción y Percepción (Área Psicolingüística y Neurolingüística)",
+        "Modelos formales no transformacionales (Área Lingüística Formal)",
+        "Filología Latina / Filología Griega (anual, Orientación Letras Clásicas)"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "letl-bas-20",
+      "codigo": "LE-20",
+      "nombre": "Materia Básica de Orientación 3",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación — Tramo de Materias Básicas",
+      "esObligatoria": false,
+      "opciones": [
+        "Materia de Orientación en Lingüística (Área Teoría Literaria)",
+        "Seminario de Literatura Española (Área Lit. Española)",
+        "Seminario de Literatura Latinoamericana o de Literatura Argentina (Área Lit. Lat. y Arg.)",
+        "Tercera materia básica de Literaturas Extranjeras (Área Lit. Extranjeras)",
+        "Antropología Sistemática III (Área Sociolingüística y Etnolingüística)",
+        "Neurología o Neurofisiología de Psicol. (Área Psicolingüística y Neurolingüística)",
+        "Teoría Léxica (Área Lingüística Formal)",
+        "Historia de la Filosofía Antigua (Orientación Letras Clásicas)"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "letl-bas-21",
+      "codigo": "LE-21",
+      "nombre": "Materia Básica de Orientación 4",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación — Tramo de Materias Básicas",
+      "esObligatoria": false,
+      "opciones": [
+        "Filosofía / Epistemología / Lógica / Estética / Historia del Arte / Materias habilitadas Dpto. Artes (Área Teoría Literaria)",
+        "Historia de España (Área Lit. Española)",
+        "Pensamiento Argentino y Latinoamericano / Historia de América / Historia Argentina (Área Lit. Lat. y Arg.)",
+        "Cuarta materia básica de Literaturas Extranjeras (Área Lit. Extranjeras)",
+        "Gramática Textual (Área Sociolingüística y Etnolingüística)",
+        "Neurolingüística (Área Psicolingüística y Neurolingüística)",
+        "Lógica (Área Lingüística Formal)",
+        "Segundo curso de Literatura Española / Historia de la Lengua (Orientación Letras Clásicas)"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "letl-lib-22",
+      "codigo": "LE-22",
+      "nombre": "Elección Libre / Optativa 1 (Seminario / Materia)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación — Elección Libre (y Seminarios)",
+      "esObligatoria": false,
+      "descripcion": "Res. CS 3999/93: en Letras Modernas y Lingüística se eligen 7 espacios (pueden incluir hasta 4 seminarios; en modern/lingüística se exigen al menos 2 seminarios). Excluye explícitamente del Dpto. de Artes: Intro. al Lenguaje de las Artes Combinadas, La Literatura en las Artes Combinadas I y II; y del Dpto. de Cs. Antropológicas: Elementos de Lingüística y Semiótica.",
+      "opciones": [
+        "Literatura Europea Medieval",
+        "Literatura Europea del Renacimiento",
+        "Literaturas Eslavas",
+        "Problemas de Literatura Latinoamericana",
+        "Análisis de los Lenguajes de los Medios Masivos de Comunicación",
+        "Problemas de Literatura Argentina",
+        "Dialectología Hispanoamericana",
+        "Lingüística Diacrónica",
+        "Sociología del Lenguaje",
+        "Epigrafía / Papirología / Paleografía / Sánscrito / Latín Posclásico / Latín V / Griego V (Clásicas)",
+        "Seminario del Departamento de Letras (u otro Dpto. FFyL autorizado)"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "letl-lib-23",
+      "codigo": "LE-23",
+      "nombre": "Elección Libre / Optativa 2 (Seminario / Materia)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación — Elección Libre (y Seminarios)",
+      "esObligatoria": false,
+      "descripcion": "Segundo espacio de elección libre (puede destinarse al segundo seminario requerido).",
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "letl-lib-24",
+      "codigo": "LE-24",
+      "nombre": "Elección Libre / Optativa 3",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación — Elección Libre (y Seminarios)",
+      "esObligatoria": false,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "letl-lib-25",
+      "codigo": "LE-25",
+      "nombre": "Elección Libre / Optativa 4",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación — Elección Libre (y Seminarios)",
+      "esObligatoria": false,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "letl-lib-26",
+      "codigo": "LE-26",
+      "nombre": "Elección Libre / Optativa 5",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación — Elección Libre (y Seminarios)",
+      "esObligatoria": false,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "letl-lib-27",
+      "codigo": "LE-27",
+      "nombre": "Elección Libre / Optativa 6",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación — Elección Libre (y Seminarios)",
+      "esObligatoria": false,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "letl-lib-28",
+      "codigo": "LE-28",
+      "nombre": "Elección Libre / Optativa 7",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación — Elección Libre (y Seminarios)",
+      "esObligatoria": false,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 13,
+      "descripcion": "Letras Modernas y Lingüística: 2 electivas previas + 4 básicas de área + 7 de elección libre (Res. CS 3999/93). Letras Clásicas: 13 obligatorias + 4 optativas (incluye Latín V y Griego V por Res. CS 4752/93)."
+    },
+    "seminarios": {
+      "requeridosCantidad": 2,
+      "descripcion": "Mínimo 2 seminarios: en Letras Modernas con trabajo monográfico final (al menos 1 del área elegida); en Lingüística al menos 1 centrado en trabajo de campo; en Letras Clásicas 2 seminarios obligatorios del Dpto. de Lenguas y Literaturas Clásicas (Res. CS 2487/92). Pueden incluirse dentro del tramo de elección libre/optativas (hasta 4 en Modernas/Lingüística)."
+    },
+    "idiomas": [
+      {
+        "id": "let-idioma-latino",
+        "idioma": "Idioma Latino (Italiano o Francés)",
+        "nivelExigido": "3 niveles aprobados",
+        "descripcion": "Aprobación de los 3 niveles de un idioma moderno latino; uno de los dos idiomas debe aprobarse dentro del Ciclo de Grado."
+      },
+      {
+        "id": "let-idioma-sajon",
+        "idioma": "Idioma Sajón (Inglés o Alemán)",
+        "nivelExigido": "3 niveles aprobados",
+        "descripcion": "Aprobación de los 3 niveles de un idioma moderno sajón."
+      }
+    ]
+  }
+}

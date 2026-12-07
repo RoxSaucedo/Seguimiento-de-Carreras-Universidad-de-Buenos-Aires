@@ -1,0 +1,731 @@
+{
+  "schemaVersion": 1,
+  "id": "ffyl-geografia-profesorado-2020",
+  "facultad": "Facultad de Filosofía y Letras",
+  "facultadSigla": "FFyL",
+  "carrera": "Profesorado de Enseñanza Media y Superior en Geografía",
+  "planNombre": "Plan 2020 (ACS-2020-248)",
+  "anioPlan": 2020,
+  "esEjemplo": false,
+  "fuenteOficial": "ACS-2020-248-UBA-SG",
+  "ultimaActualizacion": "2026-12-07",
+  "notasPlan": "Duración estimada: 6 años (3280 horas reloj totales). Incluye 1 seminario obligatorio de Prácticas Socioeducativas Territorializadas (PST, Res. CD 3155) fuera del Área para la Enseñanza y acreditación de Idioma Anglosajón e Idioma Latino (niveles 1 a 3).",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "gep-cbc-01",
+      "codigo": "CBC-01",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "gep-cbc-02",
+      "codigo": "CBC-02",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "gep-cbc-03",
+      "codigo": "CBC-03",
+      "nombre": "Economía",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "gep-cbc-04",
+      "codigo": "CBC-04",
+      "nombre": "Electiva (Antropología o Sociología)",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "opciones": ["Antropología", "Sociología"],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "gep-cbc-05",
+      "codigo": "CBC-05",
+      "nombre": "Psicología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "gep-cbc-06",
+      "codigo": "CBC-06",
+      "nombre": "Semiología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "gep-cfg-07",
+      "codigo": "CFG-07",
+      "nombre": "Introducción a la Geografía",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 7,
+      "cargaHorariaTotal": 112,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "gep-cfg-08",
+      "codigo": "CFG-08",
+      "nombre": "Historia Social General",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "gep-cfg-09",
+      "codigo": "CFG-09",
+      "nombre": "Cartografía",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "gep-cfg-10",
+      "codigo": "CFG-10",
+      "nombre": "Geografía Física",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 7,
+      "cargaHorariaTotal": 112,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "gep-cfg-11",
+      "codigo": "CFG-11",
+      "nombre": "Ecología y Biogeografía",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 7,
+      "cargaHorariaTotal": 112,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "gep-cfg-12",
+      "codigo": "CFG-12",
+      "nombre": "Geografía Económica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "gep-cfg-13",
+      "codigo": "CFG-13",
+      "nombre": "Geografía Social",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "gep-cfg-14",
+      "codigo": "CFG-14",
+      "nombre": "Metodología de la Investigación",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 7,
+      "cargaHorariaTotal": 112,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "gep-cfe-15",
+      "codigo": "CFE-15",
+      "nombre": "Climatología",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "gep-cfg-09", "condicion": "regular" },
+        { "materiaId": "gep-cfg-10", "condicion": "regular" },
+        { "materiaId": "gep-cfg-11", "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 1,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gep-cfg-09", "gep-cfg-10", "gep-cfg-11"],
+          "label": "Otra materia del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "gep-cfg-09", "condicion": "aprobada" },
+        { "materiaId": "gep-cfg-10", "condicion": "aprobada" },
+        { "materiaId": "gep-cfg-11", "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 1,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gep-cfg-09", "gep-cfg-10", "gep-cfg-11"],
+          "label": "Otra materia aprobada del CFG"
+        }
+      ]
+    },
+    {
+      "id": "gep-cfe-16",
+      "codigo": "CFE-16",
+      "nombre": "Geomorfología II (climática)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "gep-cfe-15", "condicion": "regular" }],
+      "correlativasFinal": [{ "materiaId": "gep-cfe-15", "condicion": "aprobada" }]
+    },
+    {
+      "id": "gep-cfe-17",
+      "codigo": "CFE-17",
+      "nombre": "Materia del Área Natural (Electiva)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "opciones": [
+        "Geomorfología I",
+        "Hidrografía",
+        "Geografía Física Argentina",
+        "Geografía Ambiental"
+      ],
+      "correlativasCursar": [
+        { "materiaId": "gep-cfg-09", "condicion": "regular" },
+        { "tipo": "anyOf", "opciones": ["gep-cfg-10", "gep-cfg-11"], "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gep-cfg-09", "gep-cfg-10", "gep-cfg-11"],
+          "label": "Otras 2 materias del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "gep-cfg-09", "condicion": "aprobada" },
+        { "tipo": "anyOf", "opciones": ["gep-cfg-10", "gep-cfg-11"], "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gep-cfg-09", "gep-cfg-10", "gep-cfg-11"],
+          "label": "Otras 2 materias aprobadas del CFG"
+        }
+      ]
+    },
+    {
+      "id": "gep-cfe-18",
+      "codigo": "CFE-18",
+      "nombre": "Geografía Social Latinoamericana",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "gep-cfg-09", "condicion": "regular" },
+        { "tipo": "anyOf", "opciones": ["gep-cfg-10", "gep-cfg-11"], "condicion": "regular" },
+        { "materiaId": "gep-cfg-13", "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 1,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gep-cfg-09", "gep-cfg-10", "gep-cfg-11", "gep-cfg-13"],
+          "label": "Otra materia del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "gep-cfg-09", "condicion": "aprobada" },
+        { "tipo": "anyOf", "opciones": ["gep-cfg-10", "gep-cfg-11"], "condicion": "aprobada" },
+        { "materiaId": "gep-cfg-13", "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 1,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gep-cfg-09", "gep-cfg-10", "gep-cfg-11", "gep-cfg-13"],
+          "label": "Otra materia aprobada del CFG"
+        }
+      ]
+    },
+    {
+      "id": "gep-cfe-19",
+      "codigo": "CFE-19",
+      "nombre": "Geografía Social Argentina",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "gep-cfg-09", "condicion": "regular" },
+        { "tipo": "anyOf", "opciones": ["gep-cfg-10", "gep-cfg-11"], "condicion": "regular" },
+        { "materiaId": "gep-cfg-13", "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 1,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gep-cfg-09", "gep-cfg-10", "gep-cfg-11", "gep-cfg-13"],
+          "label": "Otra materia del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "gep-cfg-09", "condicion": "aprobada" },
+        { "tipo": "anyOf", "opciones": ["gep-cfg-10", "gep-cfg-11"], "condicion": "aprobada" },
+        { "materiaId": "gep-cfg-13", "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 1,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gep-cfg-09", "gep-cfg-10", "gep-cfg-11", "gep-cfg-13"],
+          "label": "Otra materia aprobada del CFG"
+        }
+      ]
+    },
+    {
+      "id": "gep-cfe-20",
+      "codigo": "CFE-20",
+      "nombre": "Materia del Área Humanístico-Social (Electiva)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "opciones": [
+        "Geografía Económica Argentina",
+        "Geografía Urbana",
+        "Geografía Política",
+        "Geografía de los Sistemas de Producción",
+        "Geografía Histórica",
+        "Geografía de las Actividades Extractivas e Industriales",
+        "Geografía de la Población",
+        "Geografía Rural"
+      ],
+      "correlativasCursar": [
+        { "materiaId": "gep-cfg-09", "condicion": "regular" },
+        { "tipo": "anyOf", "opciones": ["gep-cfg-10", "gep-cfg-11"], "condicion": "regular" },
+        { "materiaId": "gep-cfg-13", "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 1,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gep-cfg-09", "gep-cfg-10", "gep-cfg-11", "gep-cfg-13"],
+          "label": "Otra materia del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "gep-cfg-09", "condicion": "aprobada" },
+        { "tipo": "anyOf", "opciones": ["gep-cfg-10", "gep-cfg-11"], "condicion": "aprobada" },
+        { "materiaId": "gep-cfg-13", "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 1,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gep-cfg-09", "gep-cfg-10", "gep-cfg-11", "gep-cfg-13"],
+          "label": "Otra materia aprobada del CFG"
+        }
+      ]
+    },
+    {
+      "id": "gep-cfe-21",
+      "codigo": "CFE-21",
+      "nombre": "Materia o Seminario del Área Humanístico-Social o Natural 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE)",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "descripcion": "Recordá acreditar al menos 1 seminario PST obligatorio fuera del Área para la Enseñanza.",
+      "correlativasCursar": [
+        { "materiaId": "gep-cfg-09", "condicion": "regular" },
+        { "tipo": "anyOf", "opciones": ["gep-cfg-10", "gep-cfg-11"], "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gep-cfg-09", "gep-cfg-10", "gep-cfg-11"],
+          "label": "Otras 2 materias del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "gep-cfg-09", "condicion": "aprobada" },
+        { "tipo": "anyOf", "opciones": ["gep-cfg-10", "gep-cfg-11"], "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gep-cfg-09", "gep-cfg-10", "gep-cfg-11"],
+          "label": "Otras 2 materias aprobadas del CFG"
+        }
+      ]
+    },
+    {
+      "id": "gep-cfe-22",
+      "codigo": "CFE-22",
+      "nombre": "Materia o Seminario del Área Humanístico-Social o Natural 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE)",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "gep-cfg-09", "condicion": "regular" },
+        { "tipo": "anyOf", "opciones": ["gep-cfg-10", "gep-cfg-11"], "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gep-cfg-09", "gep-cfg-10", "gep-cfg-11"],
+          "label": "Otras 2 materias del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "gep-cfg-09", "condicion": "aprobada" },
+        { "tipo": "anyOf", "opciones": ["gep-cfg-10", "gep-cfg-11"], "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gep-cfg-09", "gep-cfg-10", "gep-cfg-11"],
+          "label": "Otras 2 materias aprobadas del CFG"
+        }
+      ]
+    },
+    {
+      "id": "gep-cfe-23",
+      "codigo": "CFE-23",
+      "nombre": "Materia del Área Instrumental (Electiva)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "opciones": [
+        "Sensores Remotos (análisis visual)",
+        "Sistemas de Información Geográfica (SIG)",
+        "Métodos Cuantitativos en Geografía",
+        "Teledetección y Procesamiento Digital de Imágenes",
+        "Cartografía Temática"
+      ],
+      "correlativasCursar": [
+        { "materiaId": "gep-cfg-09", "condicion": "regular" },
+        { "tipo": "anyOf", "opciones": ["gep-cfg-10", "gep-cfg-11"], "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gep-cfg-09", "gep-cfg-10", "gep-cfg-11"],
+          "label": "Otras 2 materias del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "gep-cfg-09", "condicion": "aprobada" },
+        { "tipo": "anyOf", "opciones": ["gep-cfg-10", "gep-cfg-11"], "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gep-cfg-09", "gep-cfg-10", "gep-cfg-11"],
+          "label": "Otras 2 materias aprobadas del CFG"
+        }
+      ]
+    },
+    {
+      "id": "gep-cfe-24",
+      "codigo": "CFE-24",
+      "nombre": "Problemas Territoriales I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE)",
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 128,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "gep-cfg-09", "condicion": "regular" },
+        { "tipo": "anyOf", "opciones": ["gep-cfg-10", "gep-cfg-11"], "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gep-cfg-09", "gep-cfg-10", "gep-cfg-11"],
+          "label": "Otras 2 materias del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "gep-cfg-09", "condicion": "aprobada" },
+        { "tipo": "anyOf", "opciones": ["gep-cfg-10", "gep-cfg-11"], "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gep-cfg-09", "gep-cfg-10", "gep-cfg-11"],
+          "label": "Otras 2 materias aprobadas del CFG"
+        }
+      ]
+    },
+    {
+      "id": "gep-cfe-25",
+      "codigo": "CFE-25",
+      "nombre": "Problemas Territoriales II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE)",
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 128,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "gep-cfg-09", "condicion": "regular" },
+        { "tipo": "anyOf", "opciones": ["gep-cfg-10", "gep-cfg-11"], "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gep-cfg-09", "gep-cfg-10", "gep-cfg-11"],
+          "label": "Otras 2 materias del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "gep-cfg-09", "condicion": "aprobada" },
+        { "tipo": "anyOf", "opciones": ["gep-cfg-10", "gep-cfg-11"], "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gep-cfg-09", "gep-cfg-10", "gep-cfg-11"],
+          "label": "Otras 2 materias aprobadas del CFG"
+        }
+      ]
+    },
+    {
+      "id": "gep-cfe-26",
+      "codigo": "CFE-26",
+      "nombre": "Didáctica I o Didáctica II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE) — Área para la Enseñanza",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "opciones": ["Didáctica I", "Didáctica II"],
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "ciclo": "Ciclo de Formación General (CFG)", "condicion": "aprobada", "label": "CFG completo aprobado" },
+        { "tipo": "cantidadMinima", "cantidad": 4, "condicion": "regular", "tramo": "carrera", "excludeIds": ["gep-cfg-07","gep-cfg-08","gep-cfg-09","gep-cfg-10","gep-cfg-11","gep-cfg-12","gep-cfg-13","gep-cfg-14"], "label": "4 materias del CFE" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "ciclo": "Ciclo de Formación General (CFG)", "condicion": "aprobada", "label": "CFG completo aprobado" },
+        { "tipo": "cantidadMinima", "cantidad": 4, "condicion": "aprobada", "tramo": "carrera", "excludeIds": ["gep-cfg-07","gep-cfg-08","gep-cfg-09","gep-cfg-10","gep-cfg-11","gep-cfg-12","gep-cfg-13","gep-cfg-14"], "label": "4 materias aprobadas del CFE" }
+      ]
+    },
+    {
+      "id": "gep-cfe-27",
+      "codigo": "CFE-27",
+      "nombre": "Seminario de Investigación de Prácticas Docentes en Geografía",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE) — Área para la Enseñanza",
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "ciclo": "Ciclo de Formación General (CFG)", "condicion": "aprobada", "label": "CFG completo aprobado" },
+        { "tipo": "anyOf", "opciones": ["gep-cfe-24", "gep-cfe-25"], "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "ciclo": "Ciclo de Formación General (CFG)", "condicion": "aprobada", "label": "CFG completo aprobado" },
+        { "tipo": "anyOf", "opciones": ["gep-cfe-24", "gep-cfe-25"], "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "gep-cfe-28",
+      "codigo": "CFE-28",
+      "nombre": "Didáctica Especial y Prácticas de la Enseñanza",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE) — Área para la Enseñanza",
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 256,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "gep-cfe-26", "condicion": "regular" },
+        { "materiaId": "gep-cfe-24", "condicion": "regular" },
+        { "materiaId": "gep-cfe-25", "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 4,
+          "condicion": "regular",
+          "tramo": "carrera",
+          "excludeIds": ["gep-cfg-07","gep-cfg-08","gep-cfg-09","gep-cfg-10","gep-cfg-11","gep-cfg-12","gep-cfg-13","gep-cfg-14","gep-cfe-26","gep-cfe-24","gep-cfe-25"],
+          "label": "Otras 4 materias del CFE"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "gep-cfe-26", "condicion": "aprobada" },
+        { "materiaId": "gep-cfe-24", "condicion": "aprobada" },
+        { "materiaId": "gep-cfe-25", "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 4,
+          "condicion": "aprobada",
+          "tramo": "carrera",
+          "excludeIds": ["gep-cfg-07","gep-cfg-08","gep-cfg-09","gep-cfg-10","gep-cfg-11","gep-cfg-12","gep-cfg-13","gep-cfg-14","gep-cfe-26","gep-cfe-24","gep-cfe-25"],
+          "label": "Otras 4 materias aprobadas del CFE"
+        }
+      ]
+    },
+    {
+      "id": "gep-cfe-29",
+      "codigo": "CFE-29",
+      "nombre": "Electiva Ciencias de la Educación 1 (Institucional / Sociología / Formación Docente)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE) — Área para la Enseñanza",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "opciones": [
+        "Análisis Institucional de la Escuela y los Grupos de Aprendizaje",
+        "Sociología de la Educación",
+        "Problemática de la Formación Docente II"
+      ],
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "ciclo": "Ciclo de Formación General (CFG)", "condicion": "aprobada", "label": "CFG completo aprobado" },
+        { "tipo": "cantidadMinima", "cantidad": 4, "condicion": "regular", "tramo": "carrera", "excludeIds": ["gep-cfg-07","gep-cfg-08","gep-cfg-09","gep-cfg-10","gep-cfg-11","gep-cfg-12","gep-cfg-13","gep-cfg-14"], "label": "4 materias del CFE" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "ciclo": "Ciclo de Formación General (CFG)", "condicion": "aprobada", "label": "CFG completo aprobado" },
+        { "tipo": "cantidadMinima", "cantidad": 4, "condicion": "aprobada", "tramo": "carrera", "excludeIds": ["gep-cfg-07","gep-cfg-08","gep-cfg-09","gep-cfg-10","gep-cfg-11","gep-cfg-12","gep-cfg-13","gep-cfg-14"], "label": "4 materias aprobadas del CFE" }
+      ]
+    },
+    {
+      "id": "gep-cfe-30",
+      "codigo": "CFE-30",
+      "nombre": "Electiva Ciencias de la Educación 2 (Historia / Política / Pedagogía)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE) — Área para la Enseñanza",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "opciones": [
+        "Historia de la Educación Argentina",
+        "Historia de la Educación Latinoamericana",
+        "Política Educacional",
+        "Problemas Pedagógicos Contemporáneos"
+      ],
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "ciclo": "Ciclo de Formación General (CFG)", "condicion": "aprobada", "label": "CFG completo aprobado" },
+        { "tipo": "cantidadMinima", "cantidad": 4, "condicion": "regular", "tramo": "carrera", "excludeIds": ["gep-cfg-07","gep-cfg-08","gep-cfg-09","gep-cfg-10","gep-cfg-11","gep-cfg-12","gep-cfg-13","gep-cfg-14"], "label": "4 materias del CFE" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "ciclo": "Ciclo de Formación General (CFG)", "condicion": "aprobada", "label": "CFG completo aprobado" },
+        { "tipo": "cantidadMinima", "cantidad": 4, "condicion": "aprobada", "tramo": "carrera", "excludeIds": ["gep-cfg-07","gep-cfg-08","gep-cfg-09","gep-cfg-10","gep-cfg-11","gep-cfg-12","gep-cfg-13","gep-cfg-14"], "label": "4 materias aprobadas del CFE" }
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 8,
+      "descripcion": "1 CBC electiva, 5 electivas/seminarios disciplinares en el CFE (Natural, Hum-Soc e Instrumental) y 3 electivas pedagógicas del Área para la Enseñanza."
+    },
+    "seminarios": {
+      "requeridosCantidad": 1,
+      "descripcion": "Al menos 1 seminario PST (Res. CD 3155/2016) fuera del Área para la Enseñanza, además del Seminario de Investigación de Prácticas Docentes en Geografía."
+    },
+    "idiomas": [
+      {
+        "id": "gep-idioma-anglo",
+        "idioma": "Idioma Anglosajón (Inglés o Alemán)",
+        "nivelExigido": "Niveles 1, 2 y 3 (192 hs totales)",
+        "descripcion": "Nivel 2 requiere Nivel 1; Nivel 3 requiere Nivel 2."
+      },
+      {
+        "id": "gep-idioma-latino",
+        "idioma": "Idioma Latino (Francés, Italiano o Portugués)",
+        "nivelExigido": "Niveles 1, 2 y 3 (192 hs totales)",
+        "descripcion": "Nivel 2 requiere Nivel 1; Nivel 3 requiere Nivel 2."
+      }
+    ],
+    "otrosRequisitos": [
+      {
+        "id": "gep-pst",
+        "tipo": "practica",
+        "nombre": "Seminario PST obligatorio (Res. CD 3155)",
+        "descripcion": "Prácticas Socioeducativas Territorializadas fuera del Área para la Enseñanza."
+      }
+    ]
+  }
+}

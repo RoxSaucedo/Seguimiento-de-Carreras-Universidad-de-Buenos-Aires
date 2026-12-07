@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 1,
+  "planes": [
+    {
+      "id": "ffyl-historia-licenciatura-1985",
+      "facultad": "Facultad de Filosofía y Letras",
+      "facultadSigla": "FFyL",
+      "carrera": "Licenciatura en Historia",
+      "planNombre": "Plan 1985",
+      "archivo": "ffyl-historia-licenciatura-1985.json",
+      "esEjemplo": false,
+      "resumen": "31 asignaturas (CBC, Ciclo de Grado y Ciclo de Orientación con 4 seminarios), 2 idiomas (3 niveles) y Tesis de Licenciatura."
+    },
+    {
+      "id": "ffyl-historia-profesorado-1985",
+      "facultad": "Facultad de Filosofía y Letras",
+      "facultadSigla": "FFyL",
+      "carrera": "Profesorado en Enseñanza Media y Superior en Historia",
+      "planNombre": "Plan 1985",
+      "archivo": "ffyl-historia-profesorado-1985.json",
+      "esEjemplo": false,
+      "resumen": "30 asignaturas (CBC, Ciclo de Grado, Ciclo de Orientación con 2 seminarios y Didácticas) y 2 idiomas (3 niveles)."
+    },
+    {
+      "id": "ffyl-filosofia-profesorado-2024",
+      "facultad": "Facultad de Filosofía y Letras",
+      "facultadSigla": "FFyL",
+      "carrera": "Profesorado en Filosofía",
+      "planNombre": "Plan 2017 (Modif. 2024)",
+      "archivo": "ffyl-filosofia-profesorado-2024.json",
+      "esEjemplo": false,
+      "resumen": "RESCS-2024-1827-UBA-REC. 33 espacios curriculares (CBC, CFG, CFE con Didácticas, seminarios y PST) y 2 idiomas (3 niveles)."
+    },
+    {
+      "id": "ffyl-filosofia-licenciatura-2024",
+      "facultad": "Facultad de Filosofía y Letras",
+      "facultadSigla": "FFyL",
+      "carrera": "Licenciatura en Filosofía (y Bachiller Universitario)",
+      "planNombre": "Plan 2017 (Modif. 2024)",
+      "archivo": "ffyl-filosofia-licenciatura-2024.json",
+      "esEjemplo": false,
+      "resumen": "RESCS-2024-1508-UBA-REC. 30 espacios curriculares (CBC, CFG, CFO con seminarios y PST), 2 idiomas, Bachiller intermedio y Tesis."
+    },
+    {
+      "id": "ffyl-geografia-profesorado-2020",
+      "facultad": "Facultad de Filosofía y Letras",
+      "facultadSigla": "FFyL",
+      "carrera": "Profesorado de Enseñanza Media y Superior en Geografía",
+      "planNombre": "Plan 2020 (ACS-2020-248)",
+      "archivo": "ffyl-geografia-profesorado-2020.json",
+      "esEjemplo": false,
+      "resumen": "ACS-2020-248-UBA-SG. 30 espacios curriculares (CBC, CFG y CFE con Área para la Enseñanza), seminario PST y 2 idiomas."
+    },
+    {
+      "id": "ffyl-geografia-licenciatura-2020",
+      "facultad": "Facultad de Filosofía y Letras",
+      "facultadSigla": "FFyL",
+      "carrera": "Licenciatura en Geografía",
+      "planNombre": "Plan 2020 (ACS-2020-270)",
+      "archivo": "ffyl-geografia-licenciatura-2020.json",
+      "esEjemplo": false,
+      "resumen": "ACS-2020-270-UBA-SG. 29 espacios curriculares (CBC, CFG y CFO con orientaciones Natural / Hum.-Soc.), Ciclo de Graduación, PST e idiomas."
+    },
+    {
+      "id": "ffyl-cs-educacion-profesorado-2016",
+      "facultad": "Facultad de Filosofía y Letras",
+      "facultadSigla": "FFyL",
+      "carrera": "Profesorado de Enseñanza Media y Superior en Ciencias de la Educación",
+      "planNombre": "Plan 2016 (Res. CS 6197/16)",
+      "archivo": "ffyl-cs-educacion-profesorado-2016.json",
+      "esEjemplo": false,
+      "resumen": "Res. CS N° 6197/16. 33 espacios curriculares (CBC, CFG de 18 obligatorias y CFE con Residencia anual) y 2 idiomas."
+    },
+    {
+      "id": "ffyl-cs-educacion-licenciatura-2016",
+      "facultad": "Facultad de Filosofía y Letras",
+      "facultadSigla": "FFyL",
+      "carrera": "Licenciatura en Ciencias de la Educación",
+      "planNombre": "Plan 2016 (Res. CS 6198/16)",
+      "archivo": "ffyl-cs-educacion-licenciatura-2016.json",
+      "esEjemplo": false,
+      "resumen": "Res. CS N° 6198/16. 35 espacios curriculares (CBC, CFG de 18 obligatorias y CFO con 7 orientaciones, Proyectos II y III) y 2 idiomas."
+    },
+    {
+      "id": "ffyl-letras-licenciatura-1985",
+      "facultad": "Facultad de Filosofía y Letras",
+      "facultadSigla": "FFyL",
+      "carrera": "Licenciatura en Letras",
+      "planNombre": "Plan 1985",
+      "archivo": "ffyl-letras-licenciatura-1985.json",
+      "esEjemplo": false,
+      "resumen": "Res. CS 928/85 y modifs. (2248/88, 2487/92, 3999/93, 4752/93). 28 espacios (CBC, Ciclo de Grado y Orientación Modernas/Lingüística/Clásicas), 2 seminarios y 2 idiomas."
+    },
+    {
+      "id": "ffyl-letras-profesorado-1985",
+      "facultad": "Facultad de Filosofía y Letras",
+      "facultadSigla": "FFyL",
+      "carrera": "Profesorado en Enseñanza Secundaria, Normal y Especial en Letras",
+      "planNombre": "Plan 1985",
+      "archivo": "ffyl-letras-profesorado-1985.json",
+      "esEjemplo": false,
+      "resumen": "Res. CS 928/85 y modifs. Plan de Letras completo más Didáctica General y Didáctica Especial y Prácticas de la Enseñanza (30 espacios) y 2 idiomas."
+    },
+    {
+      "id": "ffyl-artes-licenciatura-2024",
+      "facultad": "Facultad de Filosofía y Letras",
+      "facultadSigla": "FFyL",
+      "carrera": "Licenciatura en Artes",
+      "planNombre": "Plan 2019 (T.O. 2024)",
+      "archivo": "ffyl-artes-licenciatura-2024.json",
+      "esEjemplo": false,
+      "resumen": "RESCS-2024-1507-UBA-REC. 30 espacios (CBC, Ciclo Troncal y Ciclo Orientado en 6 orientaciones con Epistemología y Seminario PST), 2 idiomas y Bachiller intermedio."
+    },
+    {
+      "id": "ffyl-artes-bachillerato-2024",
+      "facultad": "Facultad de Filosofía y Letras",
+      "facultadSigla": "FFyL",
+      "carrera": "Bachillerato Universitario en Artes",
+      "planNombre": "Plan 2019 (T.O. 2024)",
+      "archivo": "ffyl-artes-bachillerato-2024.json",
+      "esEjemplo": false,
+      "resumen": "RESCS-2024-1507-UBA-REC. Título intermedio de pre-grado (1632 hs): 6 CBC, 4 Introductorias del Ciclo Troncal y 9 asignaturas del Troncal/Orientado."
+    },
+    {
+      "id": "ffyl-artes-profesorado-2024",
+      "facultad": "Facultad de Filosofía y Letras",
+      "facultadSigla": "FFyL",
+      "carrera": "Profesorado en Enseñanza Secundaria y Superior en Artes",
+      "planNombre": "Plan 2019 (RESCS-2024)",
+      "archivo": "ffyl-artes-profesorado-2024.json",
+      "esEjemplo": false,
+      "resumen": "32 espacios curriculares (CBC, Ciclo Troncal, Ciclo Orientado y tramo Docente con 16054, Didácticas anuales y Residencia) y 2 idiomas (3 niveles)."
+    },
+    {
+      "id": "ffyl-tupyga-2024",
+      "facultad": "Facultad de Filosofía y Letras",
+      "facultadSigla": "FFyL",
+      "carrera": "Tecnicatura Universitaria en Producción y Gestión de las Artes (TUPyGA)",
+      "planNombre": "Plan 2024",
+      "archivo": "ffyl-tupyga-2024.json",
+      "esEjemplo": false,
+      "resumen": "Pre-grado de 2 años (1408 hs, vigencia 2° cuat. 2025). 15 espacios (CFG/CBC, CFF, CTE con Seminario PST 16010 y Talleres de Prácticas Profesionalizantes I y II)."
+    },
+    {
+      "id": "ffyl-artes-plan-1986",
+      "facultad": "Facultad de Filosofía y Letras",
+      "facultadSigla": "FFyL",
+      "carrera": "Artes — Licenciatura y Profesorado (Plan 1986 — Cohortes anteriores)",
+      "planNombre": "Plan 1986 (Res. CS 122/86)",
+      "archivo": "ffyl-artes-plan-1986.json",
+      "esEjemplo": false,
+      "resumen": "Res. CS 122/86 (cohortes anteriores). CBC, 9 materias de Ciclo de Grado y Ciclo de Orientación (Plásticas 13 / Música 12 / Combinadas 12) + 2 idiomas."
+    },
+    {
+      "id": "ffyl-antropologia-lic-sociocultural-2023",
+      "facultad": "Facultad de Filosofía y Letras",
+      "facultadSigla": "FFyL",
+      "carrera": "Licenciatura en Ciencias Antropológicas — Orientación Antropología Sociocultural",
+      "planNombre": "Plan 2023 (RESCS-2023-1297)",
+      "archivo": "ffyl-antropologia-lic-sociocultural-2023.json",
+      "esEjemplo": false,
+      "resumen": "RESCS-2023-1297. 29 espacios (CBC, CFG de 9 obligatorias y CFO Sociocultural con Metodología anual, áreas temáticas, PST y Sem. de Investigación), idiomas y Tesis."
+    },
+    {
+      "id": "ffyl-antropologia-lic-arqueologia-2023",
+      "facultad": "Facultad de Filosofía y Letras",
+      "facultadSigla": "FFyL",
+      "carrera": "Licenciatura en Ciencias Antropológicas — Orientación Arqueología",
+      "planNombre": "Plan 2023 (RESCS-2023-1297)",
+      "archivo": "ffyl-antropologia-lic-arqueologia-2023.json",
+      "esEjemplo": false,
+      "resumen": "RESCS-2023-1297. 30 espacios (CBC, CFG de 9 obligatorias y CFO Arqueología con PST y Seminario de Investigación anual), idiomas y Tesis."
+    },
+    {
+      "id": "ffyl-antropologia-profesorado-2023",
+      "facultad": "Facultad de Filosofía y Letras",
+      "facultadSigla": "FFyL",
+      "carrera": "Profesorado de Enseñanza Secundaria y Superior en Ciencias Antropológicas",
+      "planNombre": "Plan 2023 (RESCS-2023-1298)",
+      "archivo": "ffyl-antropologia-profesorado-2023.json",
+      "esEjemplo": false,
+      "resumen": "RESCS-2023-1298. 31 espacios (CBC, CFG de 19 espacios con 5 electivas y PST, CFE con ESI, Didácticas anuales y Experiencias Situadas) y 2 idiomas."
+    },
+    {
+      "id": "ffyl-antropologia-plan-1985",
+      "facultad": "Facultad de Filosofía y Letras",
+      "facultadSigla": "FFyL",
+      "carrera": "Ciencias Antropológicas — Licenciatura y Profesorado (Plan 1985 — Transición)",
+      "planNombre": "Plan 1985 (Res. CS 79/85 y modifs.)",
+      "archivo": "ffyl-antropologia-plan-1985.json",
+      "esEjemplo": false,
+      "resumen": "Res. CS 79/85 y modifs. (699/85, 1543/87, 1590/91, D 1077/17). CBC, 11 básicas y 12 espacios de orientación (Sociocultural / Arqueológica), idiomas y Tesis."
+    },
+    {
+      "id": "ffyl-bibliotecologia-diplomatura-1999",
+      "facultad": "Facultad de Filosofía y Letras",
+      "facultadSigla": "FFyL",
+      "carrera": "Diplomado en Bibliotecología (Ciclo de Capacitación Profesional)",
+      "planNombre": "Plan 1999 (Res. CS 3127/99)",
+      "archivo": "ffyl-bibliotecologia-diplomatura-1999.json",
+      "esEjemplo": false,
+      "resumen": "Res. CS 3127/99 y 5311/01. Título intermedio: 6 CBC (simultáneas con FPB), 9 obligatorias y 2 optativas FPB, Pasantías (150 hs) e Inglés (3 niveles)."
+    },
+    {
+      "id": "ffyl-bibliotecologia-licenciatura-1999",
+      "facultad": "Facultad de Filosofía y Letras",
+      "facultadSigla": "FFyL",
+      "carrera": "Licenciatura en Bibliotecología y Ciencia de la Información",
+      "planNombre": "Plan 1999 (Res. CS 3127/99)",
+      "archivo": "ffyl-bibliotecologia-licenciatura-1999.json",
+      "esEjemplo": false,
+      "resumen": "Res. CS 3127/99 y 5311/01. 27 espacios (CCP completo + CFE con 6 orientaciones, 2 electivas y Pasantía/Trabajo de campo de 150 hs), Inglés e Idioma Latino (3 niveles)."
+    },
+    {
+      "id": "ffyl-bibliotecologia-profesorado-1999",
+      "facultad": "Facultad de Filosofía y Letras",
+      "facultadSigla": "FFyL",
+      "carrera": "Profesorado de Enseñanza Media y Superior en Bibliotecología y Ciencia de la Información",
+      "planNombre": "Plan 1999 (Res. CS 3127/99)",
+      "archivo": "ffyl-bibliotecologia-profesorado-1999.json",
+      "esEjemplo": false,
+      "resumen": "Res. CS 3127/99. 27 espacios (CCP completo + 2 obligatorias CFE, 5 materias a elegir una por orientación y Didácticas de Cs. de la Educación) + 2 idiomas (3 niveles)."
+    },
+    {
+      "id": "ffyl-edicion-1997",
+      "facultad": "Facultad de Filosofía y Letras",
+      "facultadSigla": "FFyL",
+      "carrera": "Edición (Título: Editor)",
+      "planNombre": "Plan 1997 (Res. CS 5294/97)",
+      "archivo": "ffyl-edicion-1997.json",
+      "esEjemplo": false,
+      "resumen": "Res. CS 5294/97 y 640/06. 18 materias (2 CBC + 16 de Grado con Seminario Obligatorio), Pasantía o Tesina (192 hs, total 1776 hs), Inglés (3 niveles) y 1 nivel de otro idioma."
+    },
+    {
+      "id": "fd-abogacia-2023",
+      "facultad": "Facultad de Derecho",
+      "facultadSigla": "FD",
+      "carrera": "Abogacía",
+      "planNombre": "Plan 2004 — T.O. 2023 (Res. CS 818/23 y 216/25)",
+      "archivo": "fd-abogacia-2023.json",
+      "esEjemplo": false,
+      "resumen": "RESCS-2023-818 y 216/25. CBC (6 materias, 384 hs), CPC (14 materias, 891 hs) y CPO (1390 hs con 5 obligatorias, orientaciones, Práctica Profesional e Idioma). Títulos intermedios de Bachiller y Procurador."
+    },
+    {
+      "id": "fd-profesorado-cs-juridicas-2004",
+      "facultad": "Facultad de Derecho",
+      "facultadSigla": "FD",
+      "carrera": "Profesorado para la Enseñanza Media y Superior en Ciencias Jurídicas",
+      "planNombre": "Plan 2004 (Res. CS 3344/04, 2380/07 y 4687/07)",
+      "archivo": "fd-profesorado-cs-juridicas-2004.json",
+      "esEjemplo": false,
+      "resumen": "Res. CS 3344/04 y 2380/07. Área disciplinar (CBC, CPC, 5 obligatorias y 26 puntos del CPO) más trayecto docente de 9 asignaturas pedagógicas (810 hs-cátedra)."
+    },
+    {
+      "id": "fd-traductor-publico-2008",
+      "facultad": "Facultad de Derecho",
+      "facultadSigla": "FD",
+      "carrera": "Traductor Público",
+      "planNombre": "Plan 2008 (Res. CS 3835/08 y T.O. 4961/12)",
+      "archivo": "fd-traductor-publico-2008.json",
+      "esEjemplo": false,
+      "resumen": "Res. CS 3835/08 y T.O. 4961/12. 38 materias (6 CBC, 22 específicas y 10 jurídicas = 2616 hs totales) más Exámenes de Suficiencia de español y lengua extranjera."
+    },
+    {
+      "id": "fd-caligrafo-publico-2015",
+      "facultad": "Facultad de Derecho",
+      "facultadSigla": "FD",
+      "carrera": "Calígrafo Público",
+      "planNombre": "Plan 2015 (Cuadro de Correlatividades 2017)",
+      "archivo": "fd-caligrafo-publico-2015.json",
+      "esEjemplo": false,
+      "resumen": "Plan 2015 y Correlatividades 2017. 28 materias (3 CBC y 25 de Facultad: 14 cuatrimestrales y 11 anuales, 3 años estimados en Facultad)."
+    }
+  ]
+}

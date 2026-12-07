@@ -1,0 +1,571 @@
+{
+  "schemaVersion": 1,
+  "id": "ffyl-antropologia-lic-arqueologia-2023",
+  "facultad": "Facultad de Filosofía y Letras",
+  "facultadSigla": "FFyL",
+  "carrera": "Licenciatura en Ciencias Antropológicas — Orientación Arqueología",
+  "planNombre": "Plan 2023 (RESCS-2023-1297)",
+  "anioPlan": 2023,
+  "esEjemplo": false,
+  "fuenteOficial": "RESCS-2023-1297-E-UBA-REC / ACS-2023-327-UBA-SG#REC — FFyL UBA",
+  "ultimaActualizacion": "2026-12-07",
+  "notasPlan": "Duración teórica: 6 años (3200 horas reloj totales, incluye 160 hs de trabajo de tesis). Estructura: CBC (6 materias, 384 hs), Ciclo de Formación General / CFG (9 obligatorias, 864 hs), Ciclo de Formación Orientada / CFO — Orientación Arqueología (15 espacios curriculares + 160 hs de tesis = 1568 hs) e Idiomas (Sajón y Latino, 3 niveles c/u, 384 hs; uno de los idiomas puede acreditarse con lengua originaria institucional o 3 niveles de Griego o Latín).",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "antla-cbc-01",
+      "codigo": "CBC-01",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "antla-cbc-02",
+      "codigo": "CBC-02",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "antla-cbc-03",
+      "codigo": "CBC-03",
+      "nombre": "Antropología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "antla-cbc-04",
+      "codigo": "CBC-04",
+      "nombre": "Filosofía",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "antla-cbc-05",
+      "codigo": "CBC-05",
+      "nombre": "Electiva 1 (CBC)",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "opciones": [
+        "Semiología",
+        "Economía",
+        "Sociología",
+        "Psicología"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "antla-cbc-06",
+      "codigo": "CBC-06",
+      "nombre": "Electiva 2 (CBC)",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "opciones": [
+        "Semiología",
+        "Economía",
+        "Sociología",
+        "Psicología"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "antla-cfg-07",
+      "codigo": "CFG-07",
+      "nombre": "Epistemología de las Ciencias Sociales",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }]
+    },
+    {
+      "id": "antla-cfg-08",
+      "codigo": "CFG-08",
+      "nombre": "Historia y Teoría de la Antropología I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }]
+    },
+    {
+      "id": "antla-cfg-09",
+      "codigo": "CFG-09",
+      "nombre": "Historia y Teoría de la Antropología II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }]
+    },
+    {
+      "id": "antla-cfg-10",
+      "codigo": "CFG-10",
+      "nombre": "Problemas de Antropología Social y Política",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }]
+    },
+    {
+      "id": "antla-cfg-11",
+      "codigo": "CFG-11",
+      "nombre": "Problemas de Antropología Económica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }]
+    },
+    {
+      "id": "antla-cfg-12",
+      "codigo": "CFG-12",
+      "nombre": "Problemas de Antropología Simbólica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }]
+    },
+    {
+      "id": "antla-cfg-13",
+      "codigo": "CFG-13",
+      "nombre": "Antropología Biológica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 3,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }]
+    },
+    {
+      "id": "antla-cfg-14",
+      "codigo": "CFG-14",
+      "nombre": "Introducción a la Arqueología",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 3,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }]
+    },
+    {
+      "id": "antla-cfg-15",
+      "codigo": "CFG-15",
+      "nombre": "Arqueología, Legislación y Comunidad",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 3,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }]
+    },
+    {
+      "id": "antla-cfo-16",
+      "codigo": "CFO-16",
+      "nombre": "Arqueología de África, Eurasia y Oceanía",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO) — Arqueología",
+      "anioSugerido": 3,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "antla-cfg-14", "condicion": "regular" },
+        { "tipo": "cantidadMinima", "cantidad": 4, "condicion": "regular", "ciclo": "Ciclo de Formación General (CFG)", "excludeIds": ["antla-cfg-14"], "label": "Otras 4 materias del CFG cursadas" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "antla-cfg-14", "condicion": "aprobada" },
+        { "tipo": "cantidadMinima", "cantidad": 4, "condicion": "aprobada", "ciclo": "Ciclo de Formación General (CFG)", "excludeIds": ["antla-cfg-14"], "label": "Otras 4 materias del CFG aprobadas" }
+      ]
+    },
+    {
+      "id": "antla-cfo-17",
+      "codigo": "CFO-17",
+      "nombre": "Arqueología Americana y Argentina I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO) — Arqueología",
+      "anioSugerido": 3,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "antla-cfg-14", "condicion": "regular" },
+        { "tipo": "cantidadMinima", "cantidad": 4, "condicion": "regular", "ciclo": "Ciclo de Formación General (CFG)", "excludeIds": ["antla-cfg-14"], "label": "Otras 4 materias del CFG cursadas" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "antla-cfg-14", "condicion": "aprobada" },
+        { "tipo": "cantidadMinima", "cantidad": 4, "condicion": "aprobada", "ciclo": "Ciclo de Formación General (CFG)", "excludeIds": ["antla-cfg-14"], "label": "Otras 4 materias del CFG aprobadas" }
+      ]
+    },
+    {
+      "id": "antla-cfo-18",
+      "codigo": "CFO-18",
+      "nombre": "Arqueología Americana y Argentina II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO) — Arqueología",
+      "anioSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "antla-cfg-14", "condicion": "regular" },
+        { "tipo": "cantidadMinima", "cantidad": 4, "condicion": "regular", "ciclo": "Ciclo de Formación General (CFG)", "excludeIds": ["antla-cfg-14"], "label": "Otras 4 materias del CFG cursadas" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "antla-cfg-14", "condicion": "aprobada" },
+        { "tipo": "cantidadMinima", "cantidad": 4, "condicion": "aprobada", "ciclo": "Ciclo de Formación General (CFG)", "excludeIds": ["antla-cfg-14"], "label": "Otras 4 materias del CFG aprobadas" }
+      ]
+    },
+    {
+      "id": "antla-cfo-19",
+      "codigo": "CFO-19",
+      "nombre": "Arqueología Argentina",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO) — Arqueología",
+      "anioSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "antla-cfg-14", "condicion": "regular" },
+        { "tipo": "cantidadMinima", "cantidad": 4, "condicion": "regular", "ciclo": "Ciclo de Formación General (CFG)", "excludeIds": ["antla-cfg-14"], "label": "Otras 4 materias del CFG cursadas" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "antla-cfg-14", "condicion": "aprobada" },
+        { "tipo": "cantidadMinima", "cantidad": 4, "condicion": "aprobada", "ciclo": "Ciclo de Formación General (CFG)", "excludeIds": ["antla-cfg-14"], "label": "Otras 4 materias del CFG aprobadas" }
+      ]
+    },
+    {
+      "id": "antla-cfo-20",
+      "codigo": "CFO-20",
+      "nombre": "Materiales Arqueológicos y sus Tecnologías",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO) — Arqueología",
+      "anioSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "antla-cfg-14", "condicion": "regular" },
+        { "tipo": "cantidadMinima", "cantidad": 4, "condicion": "regular", "ciclo": "Ciclo de Formación General (CFG)", "excludeIds": ["antla-cfg-14"], "label": "Otras 4 materias del CFG cursadas" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "antla-cfg-14", "condicion": "aprobada" },
+        { "tipo": "cantidadMinima", "cantidad": 4, "condicion": "aprobada", "ciclo": "Ciclo de Formación General (CFG)", "excludeIds": ["antla-cfg-14"], "label": "Otras 4 materias del CFG aprobadas" }
+      ]
+    },
+    {
+      "id": "antla-cfo-21",
+      "codigo": "CFO-21",
+      "nombre": "Geología para Arqueólogos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO) — Arqueología",
+      "anioSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "antla-cfg-14", "condicion": "regular" },
+        { "tipo": "cantidadMinima", "cantidad": 4, "condicion": "regular", "ciclo": "Ciclo de Formación General (CFG)", "excludeIds": ["antla-cfg-14"], "label": "Otras 4 materias del CFG cursadas" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "antla-cfg-14", "condicion": "aprobada" },
+        { "tipo": "cantidadMinima", "cantidad": 4, "condicion": "aprobada", "ciclo": "Ciclo de Formación General (CFG)", "excludeIds": ["antla-cfg-14"], "label": "Otras 4 materias del CFG aprobadas" }
+      ]
+    },
+    {
+      "id": "antla-cfo-22",
+      "codigo": "CFO-22",
+      "nombre": "Teorías Arqueológicas Contemporáneas",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO) — Arqueología",
+      "anioSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "antla-cfg-14", "condicion": "regular" },
+        { "tipo": "cantidadMinima", "cantidad": 4, "condicion": "regular", "ciclo": "Ciclo de Formación General (CFG)", "excludeIds": ["antla-cfg-14"], "label": "Otras 4 materias del CFG cursadas" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "antla-cfg-14", "condicion": "aprobada" },
+        { "tipo": "cantidadMinima", "cantidad": 4, "condicion": "aprobada", "ciclo": "Ciclo de Formación General (CFG)", "excludeIds": ["antla-cfg-14"], "label": "Otras 4 materias del CFG aprobadas" }
+      ]
+    },
+    {
+      "id": "antla-cfo-23",
+      "codigo": "CFO-23",
+      "nombre": "Modelos y Métodos de Análisis en Arqueología",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO) — Arqueología",
+      "anioSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "antla-cfg-14", "condicion": "regular" },
+        { "tipo": "cantidadMinima", "cantidad": 4, "condicion": "regular", "ciclo": "Ciclo de Formación General (CFG)", "excludeIds": ["antla-cfg-14"], "label": "Otras 4 materias del CFG cursadas" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "antla-cfg-14", "condicion": "aprobada" },
+        { "tipo": "cantidadMinima", "cantidad": 4, "condicion": "aprobada", "ciclo": "Ciclo de Formación General (CFG)", "excludeIds": ["antla-cfg-14"], "label": "Otras 4 materias del CFG aprobadas" }
+      ]
+    },
+    {
+      "id": "antla-cfo-24",
+      "codigo": "CFO-24",
+      "nombre": "Metodología y Técnicas de la Investigación Arqueológica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO) — Arqueología",
+      "anioSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "antla-cfg-14", "condicion": "regular" },
+        { "tipo": "cantidadMinima", "cantidad": 4, "condicion": "regular", "ciclo": "Ciclo de Formación General (CFG)", "excludeIds": ["antla-cfg-14"], "label": "Otras 4 materias del CFG cursadas" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "antla-cfg-14", "condicion": "aprobada" },
+        { "tipo": "cantidadMinima", "cantidad": 4, "condicion": "aprobada", "ciclo": "Ciclo de Formación General (CFG)", "excludeIds": ["antla-cfg-14"], "label": "Otras 4 materias del CFG aprobadas" }
+      ]
+    },
+    {
+      "id": "antla-cfo-25",
+      "codigo": "CFO-25",
+      "nombre": "Métodos Cuantitativos en Arqueología",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO) — Arqueología",
+      "anioSugerido": 5,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "antla-cfg-14", "condicion": "regular" },
+        { "materiaId": "antla-cfo-24", "condicion": "regular" },
+        { "tipo": "cantidadMinima", "cantidad": 3, "condicion": "regular", "ciclo": "Ciclo de Formación General (CFG)", "excludeIds": ["antla-cfg-14"], "label": "Otras 3 materias del CFG cursadas" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "antla-cfg-14", "condicion": "aprobada" },
+        { "materiaId": "antla-cfo-24", "condicion": "aprobada" },
+        { "tipo": "cantidadMinima", "cantidad": 3, "condicion": "aprobada", "ciclo": "Ciclo de Formación General (CFG)", "excludeIds": ["antla-cfg-14"], "label": "Otras 3 materias del CFG aprobadas" }
+      ]
+    },
+    {
+      "id": "antla-cfo-26",
+      "codigo": "CFO-26",
+      "nombre": "Asignatura Orientación Arqueología 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO) — Arqueología",
+      "anioSugerido": 5,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "opciones": [
+        "Ejercicio Profesional de la Arqueología",
+        "Materiales Biológicos en Arqueología",
+        "Arqueología de Tiempos Modernos",
+        "Estudios Interdisciplinarios en Arqueología"
+      ],
+      "correlativasCursar": [
+        { "materiaId": "antla-cfo-25", "condicion": "regular" },
+        { "materiaId": "antla-cfo-20", "condicion": "regular" },
+        { "tipo": "cantidadMinima", "cantidad": 8, "condicion": "regular", "tramo": "carrera", "excludeIds": ["antla-cfo-25", "antla-cfo-20", "antla-cfo-29"], "label": "Otras 8 materias cursadas entre CFG y CFO" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "antla-cfo-25", "condicion": "aprobada" },
+        { "materiaId": "antla-cfo-20", "condicion": "aprobada" },
+        { "tipo": "cantidadMinima", "cantidad": 8, "condicion": "aprobada", "tramo": "carrera", "excludeIds": ["antla-cfo-25", "antla-cfo-20", "antla-cfo-29"], "label": "Otras 8 materias aprobadas entre CFG y CFO" }
+      ]
+    },
+    {
+      "id": "antla-cfo-27",
+      "codigo": "CFO-27",
+      "nombre": "Asignatura Orientación Arqueología 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO) — Arqueología",
+      "anioSugerido": 5,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "opciones": [
+        "Ejercicio Profesional de la Arqueología",
+        "Materiales Biológicos en Arqueología",
+        "Arqueología de Tiempos Modernos",
+        "Estudios Interdisciplinarios en Arqueología"
+      ],
+      "correlativasCursar": [
+        { "materiaId": "antla-cfo-25", "condicion": "regular" },
+        { "materiaId": "antla-cfo-20", "condicion": "regular" },
+        { "tipo": "cantidadMinima", "cantidad": 8, "condicion": "regular", "tramo": "carrera", "excludeIds": ["antla-cfo-25", "antla-cfo-20", "antla-cfo-29"], "label": "Otras 8 materias cursadas entre CFG y CFO" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "antla-cfo-25", "condicion": "aprobada" },
+        { "materiaId": "antla-cfo-20", "condicion": "aprobada" },
+        { "tipo": "cantidadMinima", "cantidad": 8, "condicion": "aprobada", "tramo": "carrera", "excludeIds": ["antla-cfo-25", "antla-cfo-20", "antla-cfo-29"], "label": "Otras 8 materias aprobadas entre CFG y CFO" }
+      ]
+    },
+    {
+      "id": "antla-cfo-28",
+      "codigo": "CFO-28",
+      "nombre": "Seminario Orientación Arqueología",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO) — Arqueología",
+      "anioSugerido": 5,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "antla-cfo-25", "condicion": "regular" },
+        { "materiaId": "antla-cfo-20", "condicion": "regular" },
+        { "tipo": "cantidadMinima", "cantidad": 8, "condicion": "regular", "tramo": "carrera", "excludeIds": ["antla-cfo-25", "antla-cfo-20", "antla-cfo-29"], "label": "Otras 8 materias cursadas entre CFG y CFO" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "antla-cfo-25", "condicion": "aprobada" },
+        { "materiaId": "antla-cfo-20", "condicion": "aprobada" },
+        { "tipo": "cantidadMinima", "cantidad": 8, "condicion": "aprobada", "tramo": "carrera", "excludeIds": ["antla-cfo-25", "antla-cfo-20", "antla-cfo-29"], "label": "Otras 8 materias aprobadas entre CFG y CFO" }
+      ]
+    },
+    {
+      "id": "antla-cfo-29",
+      "codigo": "CFO-29",
+      "nombre": "Seminario PST (Prácticas Socioeducativas Territorializadas)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO) — Arqueología",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "descripcion": "Requisito de graduación: aprobar al menos 1 Seminario PST.",
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }]
+    },
+    {
+      "id": "antla-cfo-30",
+      "codigo": "CFO-30",
+      "nombre": "Seminario de Investigación en Arqueología, Trabajo de Campo y Laboratorio (Anual)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO) — Arqueología",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 128,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "antla-cfo-24", "condicion": "regular" },
+        { "materiaId": "antla-cfo-22", "condicion": "regular" },
+        { "materiaId": "antla-cfo-19", "condicion": "regular" },
+        { "tipo": "cantidadMinima", "cantidad": 7, "condicion": "regular", "tramo": "carrera", "excludeIds": ["antla-cfo-24", "antla-cfo-22", "antla-cfo-19", "antla-cfo-29"], "label": "Otras 7 materias cursadas entre CFG y CFO" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "antla-cfo-24", "condicion": "aprobada" },
+        { "materiaId": "antla-cfo-22", "condicion": "aprobada" },
+        { "materiaId": "antla-cfo-19", "condicion": "aprobada" },
+        { "tipo": "cantidadMinima", "cantidad": 7, "condicion": "aprobada", "tramo": "carrera", "excludeIds": ["antla-cfo-24", "antla-cfo-22", "antla-cfo-19", "antla-cfo-29"], "label": "Otras 7 materias aprobadas entre CFG y CFO" }
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 2,
+      "descripcion": "2 asignaturas electivas de la Orientación Arqueología (CFO-26 y CFO-27)."
+    },
+    "seminarios": {
+      "requeridosCantidad": 3,
+      "descripcion": "Seminario Orientación Arqueología (64 hs), Seminario PST (64 hs) y Seminario de Investigación en Arqueología, Trabajo de Campo y Laboratorio anual (128 hs)."
+    },
+    "idiomas": [
+      {
+        "id": "antla-idioma-sajon",
+        "idioma": "Idioma Sajón",
+        "nivelExigido": "Elemental, Medio y Superior (192 hs)",
+        "descripcion": "Uno de los dos idiomas puede acreditarse mediante lengua originaria con certificación institucional (según disponga el CD) o 3 niveles de Griego o Latín."
+      },
+      {
+        "id": "antla-idioma-latino",
+        "idioma": "Idioma Latino",
+        "nivelExigido": "Elemental, Medio y Superior (192 hs)",
+        "descripcion": "Tres niveles aprobados (Elemental, Medio y Superior)."
+      }
+    ],
+    "otrosRequisitos": [
+      {
+        "id": "antla-tesis",
+        "tipo": "tesis",
+        "nombre": "Tesis de Licenciatura",
+        "descripcion": "Aprobación de la Tesis de Licenciatura (160 hs asignadas en el CFO).",
+        "valorObjetivo": 160,
+        "unidad": "hs"
+      },
+      {
+        "id": "antla-pst",
+        "tipo": "practica",
+        "nombre": "Seminario de Prácticas Socioeducativas Territorializadas (PST)",
+        "descripcion": "Aprobación obligatoria de un (1) Seminario PST (CFO-29)."
+      }
+    ]
+  }
+}

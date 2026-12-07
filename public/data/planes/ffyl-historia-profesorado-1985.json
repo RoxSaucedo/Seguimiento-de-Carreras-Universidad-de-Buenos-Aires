@@ -1,0 +1,435 @@
+{
+  "schemaVersion": 1,
+  "id": "ffyl-historia-profesorado-1985",
+  "facultad": "Facultad de Filosofía y Letras",
+  "facultadSigla": "FFyL",
+  "carrera": "Profesorado en Enseñanza Media y Superior en Historia",
+  "planNombre": "Plan 1985",
+  "anioPlan": 1985,
+  "esEjemplo": false,
+  "fuenteOficial": "Plan de Estudios oficial — Carrera de Historia (Plan 1985), FFyL UBA",
+  "ultimaActualizacion": "2026-12-07",
+  "notasPlan": "Plan de 30 asignaturas (6 del CBC, 17 del Ciclo de Grado, 3 electivas y 2 seminarios del Ciclo de Orientación, Didáctica General y Didáctica Especial y Prácticas de la Enseñanza) más 2 idiomas (3 niveles c/u). El documento oficial no detalla régimen de correlatividades.",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "hip-cbc-01",
+      "codigo": "CBC-01",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "hip-cbc-02",
+      "codigo": "CBC-02",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "hip-cbc-03",
+      "codigo": "CBC-03",
+      "nombre": "Sociología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "hip-cbc-04",
+      "codigo": "CBC-04",
+      "nombre": "Economía",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "hip-cbc-05",
+      "codigo": "CBC-05",
+      "nombre": "Antropología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "hip-cbc-06",
+      "codigo": "CBC-06",
+      "nombre": "Semiología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "hip-gra-07",
+      "codigo": "HI-07",
+      "nombre": "Historia Social General",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado — Materias Generales",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "hip-gra-08",
+      "codigo": "HI-08",
+      "nombre": "Electiva General Histórica 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado — Materias Generales",
+      "esObligatoria": false,
+      "opciones": [
+        "Historia Social de la Ciencia y de la Técnica",
+        "Historia de los Sistemas Económicos",
+        "Historia de los Sistemas Políticos",
+        "Historia de la Colonización y Descolonización"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "hip-gra-09",
+      "codigo": "HI-09",
+      "nombre": "Electiva General Histórica 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado — Materias Generales",
+      "esObligatoria": false,
+      "opciones": [
+        "Historia Social de la Ciencia y de la Técnica",
+        "Historia de los Sistemas Económicos",
+        "Historia de los Sistemas Políticos",
+        "Historia de la Colonización y Descolonización"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "hip-gra-10",
+      "codigo": "HI-10",
+      "nombre": "Electiva General Interdisciplinaria 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado — Materias Generales",
+      "esObligatoria": false,
+      "opciones": [
+        "Economía (para Historiadores)",
+        "Sociología (para Historiadores)",
+        "Antropología Sistemática I (Organización Social y Política)",
+        "Geografía Histórica"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "hip-gra-11",
+      "codigo": "HI-11",
+      "nombre": "Electiva General Interdisciplinaria 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado — Materias Generales",
+      "esObligatoria": false,
+      "opciones": [
+        "Economía (para Historiadores)",
+        "Sociología (para Historiadores)",
+        "Antropología Sistemática I (Organización Social y Política)",
+        "Geografía Histórica"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "hip-esp-12",
+      "codigo": "HI-12",
+      "nombre": "Historia Antigua I (Oriente)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado — Específicas Obligatorias",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "hip-esp-13",
+      "codigo": "HI-13",
+      "nombre": "Historia Antigua II (Clásica)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado — Específicas Obligatorias",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "hip-esp-14",
+      "codigo": "HI-14",
+      "nombre": "Historia Medieval",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado — Específicas Obligatorias",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "hip-esp-15",
+      "codigo": "HI-15",
+      "nombre": "Historia Moderna",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado — Específicas Obligatorias",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "hip-esp-16",
+      "codigo": "HI-16",
+      "nombre": "Historia Contemporánea",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado — Específicas Obligatorias",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "hip-esp-17",
+      "codigo": "HI-17",
+      "nombre": "Historia de América I (de los orígenes hasta la conquista)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado — Específicas Obligatorias",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "hip-esp-18",
+      "codigo": "HI-18",
+      "nombre": "Historia de América II (Colonial)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado — Específicas Obligatorias",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "hip-esp-19",
+      "codigo": "HI-19",
+      "nombre": "Historia de América III (Independiente)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado — Específicas Obligatorias",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "hip-esp-20",
+      "codigo": "HI-20",
+      "nombre": "Historia Argentina I (1776 - 1862)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado — Específicas Obligatorias",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "hip-esp-21",
+      "codigo": "HI-21",
+      "nombre": "Historia Argentina II (1862 - 1916)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado — Específicas Obligatorias",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "hip-esp-22",
+      "codigo": "HI-22",
+      "nombre": "Historia Argentina III (1916 hasta la fecha)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado — Específicas Obligatorias",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "hip-esp-23",
+      "codigo": "HI-23",
+      "nombre": "Teoría e Historia de la Historiografía",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado — Específicas Obligatorias",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "hip-ori-24",
+      "codigo": "HI-24",
+      "nombre": "Materia Electiva de Orientación 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación y Formación Docente",
+      "esObligatoria": false,
+      "opciones": [
+        "Historia de España",
+        "Historia de los Estados Unidos de Norteamérica",
+        "Historia de Rusia",
+        "Problemas Latinoamericanos Contemporáneos",
+        "Demografía Histórica",
+        "Métodos Cuantitativos y Computación Aplicada a la Historia",
+        "Historia de Asia y África Contemporánea",
+        "Elementos de Prehistoria y Arqueología Americana",
+        "Problemas de Historia Americana",
+        "Problemas de Historia Argentina",
+        "Problemas de Historiografía",
+        "Problemas Mundiales Contemporáneos",
+        "Materias de otros Departamentos de FFyL o de otras Facultades de la UBA"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "hip-ori-25",
+      "codigo": "HI-25",
+      "nombre": "Materia Electiva de Orientación 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación y Formación Docente",
+      "esObligatoria": false,
+      "opciones": [
+        "Historia de España",
+        "Historia de los Estados Unidos de Norteamérica",
+        "Historia de Rusia",
+        "Problemas Latinoamericanos Contemporáneos",
+        "Demografía Histórica",
+        "Métodos Cuantitativos y Computación Aplicada a la Historia",
+        "Historia de Asia y África Contemporánea",
+        "Elementos de Prehistoria y Arqueología Americana",
+        "Problemas de Historia Americana",
+        "Problemas de Historia Argentina",
+        "Problemas de Historiografía",
+        "Problemas Mundiales Contemporáneos",
+        "Materias de otros Departamentos de FFyL o de otras Facultades de la UBA"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "hip-ori-26",
+      "codigo": "HI-26",
+      "nombre": "Materia Electiva de Orientación 3",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación y Formación Docente",
+      "esObligatoria": false,
+      "opciones": [
+        "Historia de España",
+        "Historia de los Estados Unidos de Norteamérica",
+        "Historia de Rusia",
+        "Problemas Latinoamericanos Contemporáneos",
+        "Demografía Histórica",
+        "Métodos Cuantitativos y Computación Aplicada a la Historia",
+        "Historia de Asia y África Contemporánea",
+        "Elementos de Prehistoria y Arqueología Americana",
+        "Problemas de Historia Americana",
+        "Problemas de Historia Argentina",
+        "Problemas de Historiografía",
+        "Problemas Mundiales Contemporáneos",
+        "Materias de otros Departamentos de FFyL o de otras Facultades de la UBA"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "hip-sem-27",
+      "codigo": "HI-27",
+      "nombre": "Seminario 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación y Formación Docente",
+      "esObligatoria": false,
+      "descripcion": "En el Profesorado se cursan 2 seminarios (2 Temáticos, 2 de Investigación, o 1 Temático + 1 de Investigación).",
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "hip-sem-28",
+      "codigo": "HI-28",
+      "nombre": "Seminario 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación y Formación Docente",
+      "esObligatoria": false,
+      "descripcion": "Segundo seminario requerido para el Profesorado.",
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "hip-doc-29",
+      "codigo": "HI-29",
+      "nombre": "Didáctica General",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación y Formación Docente",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "hip-doc-30",
+      "codigo": "HI-30",
+      "nombre": "Didáctica Especial y Prácticas de la Enseñanza",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Orientación y Formación Docente",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 7,
+      "descripcion": "2 Electivas de Historia Temática General, 2 Electivas Auxiliares y 3 Electivas del Ciclo de Orientación.",
+      "sugeridas": [
+        { "id": "hip-opt-espana", "nombre": "Historia de España" },
+        { "id": "hip-opt-eeuu", "nombre": "Historia de los Estados Unidos de Norteamérica" },
+        { "id": "hip-opt-rusia", "nombre": "Historia de Rusia" },
+        { "id": "hip-opt-latam", "nombre": "Problemas Latinoamericanos Contemporáneos" },
+        { "id": "hip-opt-demografia", "nombre": "Demografía Histórica" },
+        { "id": "hip-opt-cuanti", "nombre": "Métodos Cuantitativos y Computación Aplicada a la Historia" },
+        { "id": "hip-opt-asia-africa", "nombre": "Historia de Asia y África Contemporánea" },
+        { "id": "hip-opt-prehistoria", "nombre": "Elementos de Prehistoria y Arqueología Americana" },
+        { "id": "hip-opt-prob-amer", "nombre": "Problemas de Historia Americana" },
+        { "id": "hip-opt-prob-arg", "nombre": "Problemas de Historia Argentina" },
+        { "id": "hip-opt-prob-hist", "nombre": "Problemas de Historiografía" },
+        { "id": "hip-opt-prob-mund", "nombre": "Problemas Mundiales Contemporáneos" }
+      ]
+    },
+    "seminarios": {
+      "requeridosCantidad": 2,
+      "descripcion": "Combinaciones admitidas: 2 Temáticos, 2 de Investigación, o 1 Temático + 1 de Investigación."
+    },
+    "idiomas": [
+      {
+        "id": "hip-idioma-sajon",
+        "idioma": "Idioma Sajón",
+        "nivelExigido": "3 niveles aprobados",
+        "descripcion": "Acreditación de Nivel I, II y III."
+      },
+      {
+        "id": "hip-idioma-latino",
+        "idioma": "Idioma Latino",
+        "nivelExigido": "3 niveles aprobados",
+        "descripcion": "Acreditación de Nivel I, II y III."
+      }
+    ],
+    "otrosRequisitos": []
+  }
+}

@@ -1,0 +1,506 @@
+{
+  "schemaVersion": 1,
+  "id": "ffyl-bibliotecologia-profesorado-1999",
+  "facultad": "Facultad de Filosofía y Letras",
+  "facultadSigla": "FFyL",
+  "carrera": "Profesorado de Enseñanza Media y Superior en Bibliotecología y Ciencia de la Información",
+  "planNombre": "Plan 1999 (Res. CS 3127/99)",
+  "anioPlan": 1999,
+  "esEjemplo": false,
+  "fuenteOficial": "Res. (CS) Nº 3127/99 y Res. (CS) Nº 5311/01 — FFyL UBA",
+  "ultimaActualizacion": "2026-12-07",
+  "notasPlan": "Consta del Ciclo de Capacitación Profesional completo (6 materias del CBC cursables simultáneamente con el Tramo de Formación Profesional Básica de 9 obligatorias y 2 optativas, Pasantías de 150 hs y 3 niveles de inglés) más el Ciclo de Formación Profesional Especializada para el Profesorado: 2 obligatorias comunes (Métodos de investigación y Elaboración de proyectos de investigación), 5 materias a elegir (una por cada orientación), 2 asignaturas pedagógicas del Departamento de Ciencias de la Educación (Didáctica general y Didáctica especial y práctica de la enseñanza) y 3 niveles de Idioma Latino (Portugués, Francés o Italiano).",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "bibp-cbc-01",
+      "codigo": "CBC-01",
+      "nombre": "Introducción al pensamiento científico",
+      "tramo": "cbc",
+      "ciclo": "Tramo de Formación General (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Se puede cursar simultáneamente con las asignaturas del Tramo de Formación Profesional Básica."
+    },
+    {
+      "id": "bibp-cbc-02",
+      "codigo": "CBC-02",
+      "nombre": "Introducción al conocimiento de la sociedad y el estado",
+      "tramo": "cbc",
+      "ciclo": "Tramo de Formación General (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Se puede cursar simultáneamente con las asignaturas del Tramo de Formación Profesional Básica."
+    },
+    {
+      "id": "bibp-cbc-03",
+      "codigo": "CBC-03",
+      "nombre": "Economía",
+      "tramo": "cbc",
+      "ciclo": "Tramo de Formación General (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Se puede cursar simultáneamente con las asignaturas del Tramo de Formación Profesional Básica."
+    },
+    {
+      "id": "bibp-cbc-04",
+      "codigo": "CBC-04",
+      "nombre": "Filosofía",
+      "tramo": "cbc",
+      "ciclo": "Tramo de Formación General (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Se puede cursar simultáneamente con las asignaturas del Tramo de Formación Profesional Básica."
+    },
+    {
+      "id": "bibp-cbc-05",
+      "codigo": "CBC-05",
+      "nombre": "Sociología",
+      "tramo": "cbc",
+      "ciclo": "Tramo de Formación General (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Se puede cursar simultáneamente con las asignaturas del Tramo de Formación Profesional Básica."
+    },
+    {
+      "id": "bibp-cbc-06",
+      "codigo": "CBC-06",
+      "nombre": "Semiología",
+      "tramo": "cbc",
+      "ciclo": "Tramo de Formación General (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Se puede cursar simultáneamente con las asignaturas del Tramo de Formación Profesional Básica."
+    },
+    {
+      "id": "bibp-fpb-01",
+      "codigo": "FPB-01",
+      "nombre": "Fundamentos de la bibliotecología y la ciencia de la información",
+      "tramo": "carrera",
+      "ciclo": "Tramo de Formación Profesional Básica",
+      "anioSugerido": 2,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Área 1: Fundamentación teórica y social. Cursable en simultáneo con el CBC (Anexo I, Res. CS 3127/99)."
+    },
+    {
+      "id": "bibp-fpb-02",
+      "codigo": "FPB-02",
+      "nombre": "Principios de catalogación",
+      "tramo": "carrera",
+      "ciclo": "Tramo de Formación Profesional Básica",
+      "anioSugerido": 2,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Área 2: Procesamiento de la información. Cursable en simultáneo con el CBC."
+    },
+    {
+      "id": "bibp-fpb-03",
+      "codigo": "FPB-03",
+      "nombre": "Clasificación del conocimiento",
+      "tramo": "carrera",
+      "ciclo": "Tramo de Formación Profesional Básica",
+      "anioSugerido": 2,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Área 2: Procesamiento de la información. Cursable en simultáneo con el CBC."
+    },
+    {
+      "id": "bibp-fpb-04",
+      "codigo": "FPB-04",
+      "nombre": "Fuentes de información generales",
+      "tramo": "carrera",
+      "ciclo": "Tramo de Formación Profesional Básica",
+      "anioSugerido": 2,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Área 3: Recursos y servicios de información. Cursable en simultáneo con el CBC."
+    },
+    {
+      "id": "bibp-fpb-05",
+      "codigo": "FPB-05",
+      "nombre": "Servicio de referencia e información",
+      "tramo": "carrera",
+      "ciclo": "Tramo de Formación Profesional Básica",
+      "anioSugerido": 2,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Área 3: Recursos y servicios de información. Cursable en simultáneo con el CBC."
+    },
+    {
+      "id": "bibp-fpb-06",
+      "codigo": "FPB-06",
+      "nombre": "Automatización en unidades de información",
+      "tramo": "carrera",
+      "ciclo": "Tramo de Formación Profesional Básica",
+      "anioSugerido": 2,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Área 4: Tecnología de la información. Cursable en simultáneo con el CBC."
+    },
+    {
+      "id": "bibp-fpb-07",
+      "codigo": "FPB-07",
+      "nombre": "Recursos de información en redes globales",
+      "tramo": "carrera",
+      "ciclo": "Tramo de Formación Profesional Básica",
+      "anioSugerido": 2,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Área 4: Tecnología de la información. Cursable en simultáneo con el CBC."
+    },
+    {
+      "id": "bibp-fpb-08",
+      "codigo": "FPB-08",
+      "nombre": "Administración de unidades de información",
+      "tramo": "carrera",
+      "ciclo": "Tramo de Formación Profesional Básica",
+      "anioSugerido": 2,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Área 5: Gestión de unidades de información. Cursable en simultáneo con el CBC."
+    },
+    {
+      "id": "bibp-fpb-09",
+      "codigo": "FPB-09",
+      "nombre": "Búsqueda y utilización de la información",
+      "tramo": "carrera",
+      "ciclo": "Tramo de Formación Profesional Básica",
+      "anioSugerido": 2,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Área 6: Metodología de investigación. Cursable en simultáneo con el CBC."
+    },
+    {
+      "id": "bibp-fpb-opt-1",
+      "codigo": "FPB-OPT-1",
+      "nombre": "Optativa 1 (Formación Profesional Básica)",
+      "tramo": "carrera",
+      "ciclo": "Tramo de Formación Profesional Básica — Optativas",
+      "anioSugerido": 2,
+      "esObligatoria": false,
+      "opciones": [
+        "Historia del libro y de las bibliotecas (Área 1)",
+        "Principios de archivología (Área 1)",
+        "Fundamentos de la preservación y la conservación en bibliotecas y archivos (Área 1)",
+        "Desarrollo profesional de la bibliotecología y la ciencia de la información (Área 1)",
+        "Marketing de servicios y productos de información (Área 5)",
+        "Formulación de proyectos de información (Área 5)"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Elegir 1 de las 6 asignaturas optativas del Tramo de Formación Profesional Básica."
+    },
+    {
+      "id": "bibp-fpb-opt-2",
+      "codigo": "FPB-OPT-2",
+      "nombre": "Optativa 2 (Formación Profesional Básica)",
+      "tramo": "carrera",
+      "ciclo": "Tramo de Formación Profesional Básica — Optativas",
+      "anioSugerido": 2,
+      "esObligatoria": false,
+      "opciones": [
+        "Historia del libro y de las bibliotecas (Área 1)",
+        "Principios de archivología (Área 1)",
+        "Fundamentos de la preservación y la conservación en bibliotecas y archivos (Área 1)",
+        "Desarrollo profesional de la bibliotecología y la ciencia de la información (Área 1)",
+        "Marketing de servicios y productos de información (Área 5)",
+        "Formulación de proyectos de información (Área 5)"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Elegir 1 segunda asignatura optativa del Tramo de Formación Profesional Básica."
+    },
+    {
+      "id": "bibp-prac-1",
+      "codigo": "PRAC-1",
+      "nombre": "Pasantías en unidades de información (150 horas)",
+      "tramo": "carrera",
+      "ciclo": "Práctica Profesional (Ciclo de Capacitación Profesional)",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 150,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "bibp-fpb-01", "condicion": "aprobada" },
+        { "materiaId": "bibp-fpb-02", "condicion": "aprobada" },
+        { "materiaId": "bibp-fpb-03", "condicion": "aprobada" },
+        { "materiaId": "bibp-fpb-04", "condicion": "aprobada" },
+        { "materiaId": "bibp-fpb-05", "condicion": "aprobada" },
+        { "materiaId": "bibp-fpb-06", "condicion": "aprobada" },
+        { "materiaId": "bibp-fpb-07", "condicion": "aprobada" },
+        { "materiaId": "bibp-fpb-08", "condicion": "aprobada" },
+        { "materiaId": "bibp-fpb-09", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "bibp-fpb-01", "condicion": "aprobada" },
+        { "materiaId": "bibp-fpb-02", "condicion": "aprobada" },
+        { "materiaId": "bibp-fpb-03", "condicion": "aprobada" },
+        { "materiaId": "bibp-fpb-04", "condicion": "aprobada" },
+        { "materiaId": "bibp-fpb-05", "condicion": "aprobada" },
+        { "materiaId": "bibp-fpb-06", "condicion": "aprobada" },
+        { "materiaId": "bibp-fpb-07", "condicion": "aprobada" },
+        { "materiaId": "bibp-fpb-08", "condicion": "aprobada" },
+        { "materiaId": "bibp-fpb-09", "condicion": "aprobada" }
+      ],
+      "descripcion": "Práctica profesional de 150 horas reloj del Ciclo de Capacitación Profesional. Exige aprobar las 9 materias obligatorias del FPB y 3 niveles de inglés (Res. CS Nº 5311/01, Art. 8°)."
+    },
+    {
+      "id": "bibp-fpe-01",
+      "codigo": "FPE-01",
+      "nombre": "Métodos de investigación en bibliotecología y ciencia de la información",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional Especializada — Comunes",
+      "anioSugerido": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación General (CBC)", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica", "condicion": "aprobada", "label": "9 obligatorias de FPB aprobadas" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica — Optativas", "condicion": "aprobada", "label": "2 optativas de FPB aprobadas" },
+        { "materiaId": "bibp-prac-1", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación General (CBC)", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica", "condicion": "aprobada", "label": "9 obligatorias de FPB aprobadas" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica — Optativas", "condicion": "aprobada", "label": "2 optativas de FPB aprobadas" },
+        { "materiaId": "bibp-prac-1", "condicion": "aprobada" }
+      ],
+      "descripcion": "Obligatoria común del Ciclo de Formación Profesional Especializada. Requiere tener aprobado el Ciclo de Capacitación Profesional completo."
+    },
+    {
+      "id": "bibp-fpe-02",
+      "codigo": "FPE-02",
+      "nombre": "Elaboración de proyectos de investigación en bibliotecología y ciencia de la información",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional Especializada — Comunes",
+      "anioSugerido": 4,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación General (CBC)", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica", "condicion": "aprobada", "label": "9 obligatorias de FPB aprobadas" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica — Optativas", "condicion": "aprobada", "label": "2 optativas de FPB aprobadas" },
+        { "materiaId": "bibp-prac-1", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación General (CBC)", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica", "condicion": "aprobada", "label": "9 obligatorias de FPB aprobadas" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica — Optativas", "condicion": "aprobada", "label": "2 optativas de FPB aprobadas" },
+        { "materiaId": "bibp-prac-1", "condicion": "aprobada" }
+      ],
+      "descripcion": "Obligatoria común del Ciclo de Formación Profesional Especializada. Requiere tener aprobado el Ciclo de Capacitación Profesional completo."
+    },
+    {
+      "id": "bibp-ori-01",
+      "codigo": "ORI-01",
+      "nombre": "Materia a elegir — Orientación 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional Especializada — Electivas de Orientación",
+      "anioSugerido": 4,
+      "esObligatoria": false,
+      "opciones": [
+        "Procesamiento de la Información: Servicios catalográficos / Indización y condensación / Organización de los materiales no impresos / Servicios técnicos en unidades de información",
+        "Recursos y Servicios: Fuentes en humanidades y ciencias sociales / Fuentes en ciencia y técnica / Estudio y formación de usuarios / Desarrollo de la colección",
+        "Tecnología de la Información: Gestión de bases de datos / Sistemas de recuperación / Sistemas y redes / Gestión de tecnología de la información",
+        "Gestión de Unidades de Información: Planificación estratégica / Evaluación / Administración de recursos humanos / Gestión e integración administrativa",
+        "Archivología: Organización de archivos y colecciones de manuscritos / Archivos públicos y privados / Archivos de imagen y sonido / Técnicas historiográficas",
+        "Preservación y Conservación: Protección y cuidado del material / Organización y planificación de programas / Gestión de actividades / Tratamiento de la conservación"
+      ],
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación General (CBC)", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica", "condicion": "aprobada", "label": "9 obligatorias de FPB aprobadas" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica — Optativas", "condicion": "aprobada", "label": "2 optativas de FPB aprobadas" },
+        { "materiaId": "bibp-prac-1", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación General (CBC)", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica", "condicion": "aprobada", "label": "9 obligatorias de FPB aprobadas" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica — Optativas", "condicion": "aprobada", "label": "2 optativas de FPB aprobadas" },
+        { "materiaId": "bibp-prac-1", "condicion": "aprobada" }
+      ],
+      "descripcion": "El Profesorado exige aprobar 5 materias a elegir, una por cada orientación (Anexo I, Res. CS 3127/99)."
+    },
+    {
+      "id": "bibp-ori-02",
+      "codigo": "ORI-02",
+      "nombre": "Materia a elegir — Orientación 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional Especializada — Electivas de Orientación",
+      "anioSugerido": 4,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación General (CBC)", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica", "condicion": "aprobada", "label": "9 obligatorias de FPB aprobadas" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica — Optativas", "condicion": "aprobada", "label": "2 optativas de FPB aprobadas" },
+        { "materiaId": "bibp-prac-1", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación General (CBC)", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica", "condicion": "aprobada", "label": "9 obligatorias de FPB aprobadas" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica — Optativas", "condicion": "aprobada", "label": "2 optativas de FPB aprobadas" },
+        { "materiaId": "bibp-prac-1", "condicion": "aprobada" }
+      ],
+      "descripcion": "Segunda de las 5 materias a elegir, correspondiente a una orientación distinta a las ya cursadas."
+    },
+    {
+      "id": "bibp-ori-03",
+      "codigo": "ORI-03",
+      "nombre": "Materia a elegir — Orientación 3",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional Especializada — Electivas de Orientación",
+      "anioSugerido": 4,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación General (CBC)", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica", "condicion": "aprobada", "label": "9 obligatorias de FPB aprobadas" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica — Optativas", "condicion": "aprobada", "label": "2 optativas de FPB aprobadas" },
+        { "materiaId": "bibp-prac-1", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación General (CBC)", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica", "condicion": "aprobada", "label": "9 obligatorias de FPB aprobadas" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica — Optativas", "condicion": "aprobada", "label": "2 optativas de FPB aprobadas" },
+        { "materiaId": "bibp-prac-1", "condicion": "aprobada" }
+      ],
+      "descripcion": "Tercera de las 5 materias a elegir, correspondiente a otra orientación."
+    },
+    {
+      "id": "bibp-ori-04",
+      "codigo": "ORI-04",
+      "nombre": "Materia a elegir — Orientación 4",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional Especializada — Electivas de Orientación",
+      "anioSugerido": 5,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación General (CBC)", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica", "condicion": "aprobada", "label": "9 obligatorias de FPB aprobadas" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica — Optativas", "condicion": "aprobada", "label": "2 optativas de FPB aprobadas" },
+        { "materiaId": "bibp-prac-1", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación General (CBC)", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica", "condicion": "aprobada", "label": "9 obligatorias de FPB aprobadas" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica — Optativas", "condicion": "aprobada", "label": "2 optativas de FPB aprobadas" },
+        { "materiaId": "bibp-prac-1", "condicion": "aprobada" }
+      ],
+      "descripcion": "Cuarta de las 5 materias a elegir, correspondiente a otra orientación."
+    },
+    {
+      "id": "bibp-ori-05",
+      "codigo": "ORI-05",
+      "nombre": "Materia a elegir — Orientación 5",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional Especializada — Electivas de Orientación",
+      "anioSugerido": 5,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación General (CBC)", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica", "condicion": "aprobada", "label": "9 obligatorias de FPB aprobadas" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica — Optativas", "condicion": "aprobada", "label": "2 optativas de FPB aprobadas" },
+        { "materiaId": "bibp-prac-1", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación General (CBC)", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica", "condicion": "aprobada", "label": "9 obligatorias de FPB aprobadas" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica — Optativas", "condicion": "aprobada", "label": "2 optativas de FPB aprobadas" },
+        { "materiaId": "bibp-prac-1", "condicion": "aprobada" }
+      ],
+      "descripcion": "Quinta de las 5 materias a elegir, una por cada orientación."
+    },
+    {
+      "id": "bibp-edu-01",
+      "codigo": "EDU-01",
+      "nombre": "Didáctica general",
+      "tramo": "carrera",
+      "ciclo": "Formación Pedagógica (Depto. de Ciencias de la Educación)",
+      "anioSugerido": 5,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación General (CBC)", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica", "condicion": "aprobada", "label": "9 obligatorias de FPB aprobadas" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica — Optativas", "condicion": "aprobada", "label": "2 optativas de FPB aprobadas" },
+        { "materiaId": "bibp-prac-1", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación General (CBC)", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica", "condicion": "aprobada", "label": "9 obligatorias de FPB aprobadas" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica — Optativas", "condicion": "aprobada", "label": "2 optativas de FPB aprobadas" },
+        { "materiaId": "bibp-prac-1", "condicion": "aprobada" }
+      ],
+      "descripcion": "Asignatura correspondiente al Departamento de Ciencias de la Educación."
+    },
+    {
+      "id": "bibp-edu-02",
+      "codigo": "EDU-02",
+      "nombre": "Didáctica especial y práctica de la enseñanza",
+      "tramo": "carrera",
+      "ciclo": "Formación Pedagógica (Depto. de Ciencias de la Educación)",
+      "anioSugerido": 5,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación General (CBC)", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica", "condicion": "aprobada", "label": "9 obligatorias de FPB aprobadas" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica — Optativas", "condicion": "aprobada", "label": "2 optativas de FPB aprobadas" },
+        { "materiaId": "bibp-prac-1", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación General (CBC)", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica", "condicion": "aprobada", "label": "9 obligatorias de FPB aprobadas" },
+        { "tipo": "tramoCompleto", "ciclo": "Tramo de Formación Profesional Básica — Optativas", "condicion": "aprobada", "label": "2 optativas de FPB aprobadas" },
+        { "materiaId": "bibp-prac-1", "condicion": "aprobada" }
+      ],
+      "descripcion": "Asignatura correspondiente al Departamento de Ciencias de la Educación."
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 7,
+      "descripcion": "Incluye 2 materias optativas del Tramo de Formación Profesional Básica y 5 materias a elegir (una por orientación) en el Ciclo de Formación Profesional Especializada."
+    },
+    "idiomas": [
+      {
+        "id": "bibp-idioma-ingles",
+        "idioma": "Inglés",
+        "nivelExigido": "3 niveles aprobados",
+        "descripcion": "Requisito del Ciclo de Capacitación Profesional (exigido antes de las Pasantías del CCP según Res. CS Nº 5311/01, Art. 8°)."
+      },
+      {
+        "id": "bibp-idioma-latino",
+        "idioma": "Idioma Latino (Portugués, Francés o Italiano)",
+        "nivelExigido": "3 niveles aprobados",
+        "descripcion": "Requisito del Ciclo de Formación Profesional Especializada: 3 niveles aprobados de Portugués, Francés o Italiano."
+      }
+    ],
+    "otrosRequisitos": [
+      {
+        "id": "bibp-titulo-intermedio",
+        "tipo": "otro",
+        "nombre": "Título intermedio: Diplomado en Bibliotecología",
+        "descripcion": "Se obtiene al completar las 6 materias del CBC, las 9 obligatorias y 2 optativas del FPB, las Pasantías en unidades de información (150 hs) y los 3 niveles de inglés."
+      }
+    ]
+  }
+}

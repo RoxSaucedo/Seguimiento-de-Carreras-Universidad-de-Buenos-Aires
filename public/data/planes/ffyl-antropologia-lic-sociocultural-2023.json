@@ -1,0 +1,493 @@
+{
+  "schemaVersion": 1,
+  "id": "ffyl-antropologia-lic-sociocultural-2023",
+  "facultad": "Facultad de Filosofía y Letras",
+  "facultadSigla": "FFyL",
+  "carrera": "Licenciatura en Ciencias Antropológicas — Orientación Antropología Sociocultural",
+  "planNombre": "Plan 2023 (RESCS-2023-1297)",
+  "anioPlan": 2023,
+  "esEjemplo": false,
+  "fuenteOficial": "RESCS-2023-1297-E-UBA-REC / ACS-2023-327-UBA-SG#REC — FFyL UBA",
+  "ultimaActualizacion": "2026-12-07",
+  "notasPlan": "Duración teórica: 6 años (3200 horas reloj totales, incluye 160 hs de trabajo de tesis). Estructura: CBC (6 materias, 384 hs), Ciclo de Formación General / CFG (9 obligatorias, 864 hs), Ciclo de Formación Orientada / CFO — Orientación Antropología Sociocultural (14 espacios curriculares + 160 hs de tesis = 1568 hs) e Idiomas (Sajón y Latino, 3 niveles c/u, 384 hs; uno de los idiomas puede acreditarse con lengua originaria institucional o 3 niveles de Griego o Latín). Las 2 electivas del Área (#24 y #25) deben pertenecer a la misma área temática salvo autorización de trayecto especial.",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "antls-cbc-01",
+      "codigo": "CBC-01",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "antls-cbc-02",
+      "codigo": "CBC-02",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "antls-cbc-03",
+      "codigo": "CBC-03",
+      "nombre": "Antropología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "antls-cbc-04",
+      "codigo": "CBC-04",
+      "nombre": "Filosofía",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "antls-cbc-05",
+      "codigo": "CBC-05",
+      "nombre": "Electiva 1 (CBC)",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "opciones": [
+        "Semiología",
+        "Economía",
+        "Sociología",
+        "Psicología"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "antls-cbc-06",
+      "codigo": "CBC-06",
+      "nombre": "Electiva 2 (CBC)",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "opciones": [
+        "Semiología",
+        "Economía",
+        "Sociología",
+        "Psicología"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "antls-cfg-07",
+      "codigo": "CFG-07",
+      "nombre": "Epistemología de las Ciencias Sociales",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }]
+    },
+    {
+      "id": "antls-cfg-08",
+      "codigo": "CFG-08",
+      "nombre": "Historia y Teoría de la Antropología I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }]
+    },
+    {
+      "id": "antls-cfg-09",
+      "codigo": "CFG-09",
+      "nombre": "Historia y Teoría de la Antropología II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }]
+    },
+    {
+      "id": "antls-cfg-10",
+      "codigo": "CFG-10",
+      "nombre": "Problemas de Antropología Social y Política",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }]
+    },
+    {
+      "id": "antls-cfg-11",
+      "codigo": "CFG-11",
+      "nombre": "Problemas de Antropología Económica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }]
+    },
+    {
+      "id": "antls-cfg-12",
+      "codigo": "CFG-12",
+      "nombre": "Problemas de Antropología Simbólica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }]
+    },
+    {
+      "id": "antls-cfg-13",
+      "codigo": "CFG-13",
+      "nombre": "Antropología Biológica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 3,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }]
+    },
+    {
+      "id": "antls-cfg-14",
+      "codigo": "CFG-14",
+      "nombre": "Introducción a la Arqueología",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 3,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }]
+    },
+    {
+      "id": "antls-cfg-15",
+      "codigo": "CFG-15",
+      "nombre": "Arqueología, Legislación y Comunidad",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 3,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }]
+    },
+    {
+      "id": "antls-cfo-16",
+      "codigo": "CFO-16",
+      "nombre": "Sociedades, Culturas y Estados en América Prehispánica y Colonial",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO) — Sociocultural",
+      "anioSugerido": 3,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "cantidadMinima", "cantidad": 5, "condicion": "regular", "ciclo": "Ciclo de Formación General (CFG)", "label": "5 materias cursadas del CFG" }],
+      "correlativasFinal": [{ "tipo": "cantidadMinima", "cantidad": 5, "condicion": "aprobada", "ciclo": "Ciclo de Formación General (CFG)", "label": "5 materias aprobadas del CFG" }]
+    },
+    {
+      "id": "antls-cfo-17",
+      "codigo": "CFO-17",
+      "nombre": "Pueblos Indígenas Americanos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO) — Sociocultural",
+      "anioSugerido": 3,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "cantidadMinima", "cantidad": 5, "condicion": "regular", "ciclo": "Ciclo de Formación General (CFG)", "label": "5 materias cursadas del CFG" }],
+      "correlativasFinal": [{ "tipo": "cantidadMinima", "cantidad": 5, "condicion": "aprobada", "ciclo": "Ciclo de Formación General (CFG)", "label": "5 materias aprobadas del CFG" }]
+    },
+    {
+      "id": "antls-cfo-18",
+      "codigo": "CFO-18",
+      "nombre": "Procesos Culturales, Folklore y Prácticas Subalternas",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO) — Sociocultural",
+      "anioSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "cantidadMinima", "cantidad": 5, "condicion": "regular", "ciclo": "Ciclo de Formación General (CFG)", "label": "5 materias cursadas del CFG" }],
+      "correlativasFinal": [{ "tipo": "cantidadMinima", "cantidad": 5, "condicion": "aprobada", "ciclo": "Ciclo de Formación General (CFG)", "label": "5 materias aprobadas del CFG" }]
+    },
+    {
+      "id": "antls-cfo-19",
+      "codigo": "CFO-19",
+      "nombre": "Antropología Lingüística",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO) — Sociocultural",
+      "anioSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "cantidadMinima", "cantidad": 5, "condicion": "regular", "ciclo": "Ciclo de Formación General (CFG)", "label": "5 materias cursadas del CFG" }],
+      "correlativasFinal": [{ "tipo": "cantidadMinima", "cantidad": 5, "condicion": "aprobada", "ciclo": "Ciclo de Formación General (CFG)", "label": "5 materias aprobadas del CFG" }]
+    },
+    {
+      "id": "antls-cfo-20",
+      "codigo": "CFO-20",
+      "nombre": "Teoría Social",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO) — Sociocultural",
+      "anioSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "cantidadMinima", "cantidad": 5, "condicion": "regular", "ciclo": "Ciclo de Formación General (CFG)", "label": "5 materias cursadas del CFG" }],
+      "correlativasFinal": [{ "tipo": "cantidadMinima", "cantidad": 5, "condicion": "aprobada", "ciclo": "Ciclo de Formación General (CFG)", "label": "5 materias aprobadas del CFG" }]
+    },
+    {
+      "id": "antls-cfo-21",
+      "codigo": "CFO-21",
+      "nombre": "Teorías de la Subjetividad",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO) — Sociocultural",
+      "anioSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "cantidadMinima", "cantidad": 5, "condicion": "regular", "ciclo": "Ciclo de Formación General (CFG)", "label": "5 materias cursadas del CFG" }],
+      "correlativasFinal": [{ "tipo": "cantidadMinima", "cantidad": 5, "condicion": "aprobada", "ciclo": "Ciclo de Formación General (CFG)", "label": "5 materias aprobadas del CFG" }]
+    },
+    {
+      "id": "antls-cfo-22",
+      "codigo": "CFO-22",
+      "nombre": "Metodología e Investigación Antropológica (Anual)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO) — Sociocultural",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 192,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "cantidadMinima", "cantidad": 10, "condicion": "regular", "tramo": "carrera", "excludeIds": ["antls-cfo-28"], "label": "10 materias cursadas entre CFG y CFO" }],
+      "correlativasFinal": [{ "tipo": "cantidadMinima", "cantidad": 10, "condicion": "aprobada", "tramo": "carrera", "excludeIds": ["antls-cfo-28"], "label": "10 materias aprobadas entre CFG y CFO" }]
+    },
+    {
+      "id": "antls-cfo-23",
+      "codigo": "CFO-23",
+      "nombre": "Electiva Metodológica / Profesional",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO) — Sociocultural",
+      "anioSugerido": 5,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "opciones": [
+        "Enfoque Cuantitativo de Investigación en Antropología Sociocultural",
+        "Ejercicio Profesional de la Antropología Sociocultural"
+      ],
+      "correlativasCursar": [{ "tipo": "cantidadMinima", "cantidad": 10, "condicion": "regular", "tramo": "carrera", "excludeIds": ["antls-cfo-28"], "label": "10 materias cursadas entre CFG y CFO" }],
+      "correlativasFinal": [{ "tipo": "cantidadMinima", "cantidad": 10, "condicion": "aprobada", "tramo": "carrera", "excludeIds": ["antls-cfo-28"], "label": "10 materias aprobadas entre CFG y CFO" }]
+    },
+    {
+      "id": "antls-cfo-24",
+      "codigo": "CFO-24",
+      "nombre": "Asignatura Electiva del Área 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO) — Sociocultural",
+      "anioSugerido": 5,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "descripcion": "Las dos materias electivas del Área (#24 y #25) deben pertenecer a una misma área temática (salvo autorización de trayecto especial).",
+      "opciones": [
+        "Área Antropología histórica y memoria: Conquistas, Resistencias y Memorias Indígenas",
+        "Área Antropología histórica y memoria: Pueblos Indígenas y Estados",
+        "Área Antropología histórica y memoria: Antropologías Latinoamericanas",
+        "Área Antropología histórica y memoria: América en Contexto",
+        "Área Procesos socioeconómicos: Capitalismo Actual, Trabajo y Trabajadores",
+        "Área Procesos socioeconómicos: Configuraciones Socioambientales y Territoriales en el Espacio Urbano y Rural",
+        "Área Procesos socioeconómicos: Relaciones de Género y Organización Social de los Cuidados",
+        "Área Procesos políticos, instituciones y prácticas: Antropología del Estado y las Políticas Públicas",
+        "Área Procesos políticos, instituciones y prácticas: Sujetos Sociales y Políticos en Perspectiva Antropológica",
+        "Área Procesos políticos, instituciones y prácticas: Abordajes Antropológicos de la Salud y las Biociencias",
+        "Área Procesos políticos, instituciones y prácticas: Antropología y Educación",
+        "Área Procesos culturales, ideología y poder: Dinámicas Contemporáneas del Campo de la Cultura",
+        "Área Procesos culturales, ideología y poder: Discurso, Imagen y Alteridad",
+        "Área Procesos culturales, ideología y poder: Religiones, Mitos y Rituales en la Modernidad"
+      ],
+      "correlativasCursar": [{ "tipo": "cantidadMinima", "cantidad": 10, "condicion": "regular", "tramo": "carrera", "excludeIds": ["antls-cfo-28"], "label": "10 materias cursadas entre CFG y CFO" }],
+      "correlativasFinal": [{ "tipo": "cantidadMinima", "cantidad": 10, "condicion": "aprobada", "tramo": "carrera", "excludeIds": ["antls-cfo-28"], "label": "10 materias aprobadas entre CFG y CFO" }]
+    },
+    {
+      "id": "antls-cfo-25",
+      "codigo": "CFO-25",
+      "nombre": "Asignatura Electiva del Área 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO) — Sociocultural",
+      "anioSugerido": 5,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "descripcion": "Segunda electiva de la misma área temática seleccionada.",
+      "correlativasCursar": [{ "tipo": "cantidadMinima", "cantidad": 10, "condicion": "regular", "tramo": "carrera", "excludeIds": ["antls-cfo-28"], "label": "10 materias cursadas entre CFG y CFO" }],
+      "correlativasFinal": [{ "tipo": "cantidadMinima", "cantidad": 10, "condicion": "aprobada", "tramo": "carrera", "excludeIds": ["antls-cfo-28"], "label": "10 materias aprobadas entre CFG y CFO" }]
+    },
+    {
+      "id": "antls-cfo-26",
+      "codigo": "CFO-26",
+      "nombre": "Asignatura Electiva (Dpto. Cs. Antropológicas / FFyL / UBA)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO) — Sociocultural",
+      "anioSugerido": 5,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [{ "tipo": "cantidadMinima", "cantidad": 10, "condicion": "regular", "tramo": "carrera", "excludeIds": ["antls-cfo-28"], "label": "10 materias cursadas entre CFG y CFO" }],
+      "correlativasFinal": [{ "tipo": "cantidadMinima", "cantidad": 10, "condicion": "aprobada", "tramo": "carrera", "excludeIds": ["antls-cfo-28"], "label": "10 materias aprobadas entre CFG y CFO" }]
+    },
+    {
+      "id": "antls-cfo-27",
+      "codigo": "CFO-27",
+      "nombre": "Seminario Orientación Sociocultural",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO) — Sociocultural",
+      "anioSugerido": 5,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "correlativasCursar": [{ "tipo": "cantidadMinima", "cantidad": 10, "condicion": "regular", "tramo": "carrera", "excludeIds": ["antls-cfo-28"], "label": "10 materias cursadas entre CFG y CFO" }],
+      "correlativasFinal": [{ "tipo": "cantidadMinima", "cantidad": 10, "condicion": "aprobada", "tramo": "carrera", "excludeIds": ["antls-cfo-28"], "label": "10 materias aprobadas entre CFG y CFO" }]
+    },
+    {
+      "id": "antls-cfo-28",
+      "codigo": "CFO-28",
+      "nombre": "Seminario PST (Prácticas Socioeducativas Territorializadas)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO) — Sociocultural",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "descripcion": "Requisito de graduación: aprobar al menos 1 Seminario PST.",
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }]
+    },
+    {
+      "id": "antls-cfo-29",
+      "codigo": "CFO-29",
+      "nombre": "Seminario de Investigación en Antropología Sociocultural (Anual)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO) — Sociocultural",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 128,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "antls-cfo-22", "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 9,
+          "condicion": "regular",
+          "tramo": "carrera",
+          "excludeIds": ["antls-cfo-22", "antls-cfo-28"],
+          "label": "Otras 9 materias cursadas entre CFG y CFO"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "antls-cfo-22", "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 9,
+          "condicion": "aprobada",
+          "tramo": "carrera",
+          "excludeIds": ["antls-cfo-22", "antls-cfo-28"],
+          "label": "Otras 9 materias aprobadas entre CFG y CFO"
+        }
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 4,
+      "descripcion": "1 electiva metodológica/profesional (CFO-23), 2 electivas del Área temática (CFO-24 y CFO-25) y 1 electiva abierta Dpto./FFyL/UBA (CFO-26)."
+    },
+    "seminarios": {
+      "requeridosCantidad": 3,
+      "descripcion": "Seminario Orientación Sociocultural (64 hs), Seminario PST (64 hs) y Seminario de Investigación en Antropología Sociocultural anual (128 hs)."
+    },
+    "idiomas": [
+      {
+        "id": "antls-idioma-sajon",
+        "idioma": "Idioma Sajón",
+        "nivelExigido": "Elemental, Medio y Superior (192 hs)",
+        "descripcion": "Uno de los dos idiomas puede acreditarse mediante lengua originaria con certificación institucional (según disponga el CD) o 3 niveles de Griego o Latín."
+      },
+      {
+        "id": "antls-idioma-latino",
+        "idioma": "Idioma Latino",
+        "nivelExigido": "Elemental, Medio y Superior (192 hs)",
+        "descripcion": "Tres niveles aprobados (Elemental, Medio y Superior)."
+      }
+    ],
+    "otrosRequisitos": [
+      {
+        "id": "antls-tesis",
+        "tipo": "tesis",
+        "nombre": "Tesis de Licenciatura",
+        "descripcion": "Aprobación de la Tesis de Licenciatura (160 hs asignadas en el CFO).",
+        "valorObjetivo": 160,
+        "unidad": "hs"
+      },
+      {
+        "id": "antls-pst",
+        "tipo": "practica",
+        "nombre": "Seminario de Prácticas Socioeducativas Territorializadas (PST)",
+        "descripcion": "Aprobación obligatoria de un (1) Seminario PST (CFO-28)."
+      }
+    ]
+  }
+}

@@ -1,0 +1,947 @@
+{
+  "schemaVersion": 1,
+  "id": "fd-abogacia-2023",
+  "facultad": "Facultad de Derecho",
+  "facultadSigla": "FD",
+  "carrera": "Abogacía",
+  "planNombre": "Plan 2004 — T.O. 2023 (Res. CS 818/23 y 216/25)",
+  "anioPlan": 2023,
+  "esEjemplo": false,
+  "fuenteOficial": "RESCS-2023-818-UBA-REC (Texto Ordenado) y RESCS-2025-216-E-UBA-REC",
+  "ultimaActualizacion": "2026-12-07",
+  "notasPlan": "Texto Ordenado 2023 vigente para ingresantes a Facultad desde 1° cuat. 2024 (Plan 787/18 vigente hasta fin de 2028). Duración teórica: 6 ciclos lectivos (2665 horas reloj totales: CBC 384 hs + CPC 891 hs + CPO 1390 hs). Incluye títulos intermedios de Bachiller Universitario en Derecho (1275 hs) y Procurador (1518 hs). Con 11 de 14 materias del CPC aprobadas se pueden cursar las restantes del CPC sin correlatividades entre sí; con 10 del CPC se pueden cursar las 5 obligatorias comunes del CPO; con 12 del CPC se habilita el CPO según correlativas.",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "aprobada",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "abog-cbc-01",
+      "codigo": "1",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "abog-cbc-02",
+      "codigo": "2",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "abog-cbc-03",
+      "codigo": "3",
+      "nombre": "Principios Generales de Derecho Privado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "abog-cbc-04",
+      "codigo": "4",
+      "nombre": "Principios de Derechos Humanos y Derecho Constitucional",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "abog-cbc-05",
+      "codigo": "5",
+      "nombre": "Ciencia Política",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "abog-cbc-06",
+      "codigo": "6",
+      "nombre": "Sociología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "abog-cpc-07",
+      "codigo": "7",
+      "nombre": "Teoría General del Derecho",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Común (CPC)",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "abog-cpc-08",
+      "codigo": "8",
+      "nombre": "Teoría del Estado",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Común (CPC)",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "abog-cpc-09",
+      "codigo": "9",
+      "nombre": "Derechos Humanos y Garantías",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Común (CPC)",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "abog-cpc-10",
+      "codigo": "10",
+      "nombre": "Elementos de Derecho Constitucional",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Común (CPC)",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "abog-cpc-08", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "abog-cpc-08", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "abog-cpc-11",
+      "codigo": "11",
+      "nombre": "Elementos de Derecho Civil (Parte General)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Común (CPC)",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "abog-cpc-12",
+      "codigo": "12",
+      "nombre": "Obligaciones Civiles y Comerciales",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Común (CPC)",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "abog-cpc-11", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "abog-cpc-11", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "abog-cpc-13",
+      "codigo": "13",
+      "nombre": "Contratos Civiles y Comerciales",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Común (CPC)",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "abog-cpc-12", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "abog-cpc-12", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "abog-cpc-14",
+      "codigo": "14",
+      "nombre": "Elementos de Derecho Procesal Civil y Comercial",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Común (CPC)",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "abog-cpc-12", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "abog-cpc-12", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "abog-cpc-15",
+      "codigo": "15",
+      "nombre": "Elementos de Derecho Penal y de Procesal Penal",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Común (CPC)",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "abog-cpc-07", "condicion": "aprobada" },
+        { "materiaId": "abog-cpc-09", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "abog-cpc-07", "condicion": "aprobada" },
+        { "materiaId": "abog-cpc-09", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "abog-cpc-16",
+      "codigo": "16",
+      "nombre": "Elementos de Derechos Reales",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Común (CPC)",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "abog-cpc-12", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "abog-cpc-12", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "abog-cpc-17",
+      "codigo": "17",
+      "nombre": "Elementos de Derecho Administrativo",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Común (CPC)",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "abog-cpc-09", "condicion": "aprobada" },
+        { "materiaId": "abog-cpc-10", "condicion": "aprobada" },
+        { "materiaId": "abog-cpc-12", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "abog-cpc-09", "condicion": "aprobada" },
+        { "materiaId": "abog-cpc-10", "condicion": "aprobada" },
+        { "materiaId": "abog-cpc-12", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "abog-cpc-18",
+      "codigo": "18",
+      "nombre": "Elementos de Derecho del Trabajo y de la Seguridad Social",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Común (CPC)",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "abog-cpc-10", "condicion": "aprobada" },
+        { "materiaId": "abog-cpc-13", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "abog-cpc-10", "condicion": "aprobada" },
+        { "materiaId": "abog-cpc-13", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "abog-cpc-19",
+      "codigo": "19",
+      "nombre": "Elementos de Derecho Comercial",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Común (CPC)",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 4.5,
+      "cargaHorariaTotal": 81,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "abog-cpc-11", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "abog-cpc-11", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "abog-cpc-20",
+      "codigo": "20",
+      "nombre": "Elementos de Análisis Económico y Financiero",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Común (CPC)",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "abog-cpo-21",
+      "codigo": "21",
+      "nombre": "Derecho Internacional Público",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Orientado (CPO) — Obligatorias Comunes",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 10,
+          "ciclo": "Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "Al menos 10 materias aprobadas del CPC"
+        },
+        { "materiaId": "abog-cpc-09", "condicion": "aprobada" },
+        { "materiaId": "abog-cpc-10", "condicion": "aprobada" },
+        { "materiaId": "abog-cpc-13", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "abog-cpc-09", "condicion": "aprobada" },
+        { "materiaId": "abog-cpc-10", "condicion": "aprobada" },
+        { "materiaId": "abog-cpc-13", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "abog-cpo-22",
+      "codigo": "22",
+      "nombre": "Sociedades Civiles y Comerciales",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Orientado (CPO) — Obligatorias Comunes",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 10,
+          "ciclo": "Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "Al menos 10 materias aprobadas del CPC"
+        },
+        { "materiaId": "abog-cpc-13", "condicion": "aprobada" },
+        { "materiaId": "abog-cpc-19", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "abog-cpc-13", "condicion": "aprobada" },
+        { "materiaId": "abog-cpc-19", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "abog-cpo-23",
+      "codigo": "23",
+      "nombre": "Derecho de Familia y Sucesiones",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Orientado (CPO) — Obligatorias Comunes",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 4.5,
+      "cargaHorariaTotal": 81,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 10,
+          "ciclo": "Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "Al menos 10 materias aprobadas del CPC"
+        },
+        { "materiaId": "abog-cpc-13", "condicion": "aprobada" },
+        { "materiaId": "abog-cpc-16", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "abog-cpc-13", "condicion": "aprobada" },
+        { "materiaId": "abog-cpc-16", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "abog-cpo-24",
+      "codigo": "24",
+      "nombre": "Finanzas Públicas y Derecho Tributario",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Orientado (CPO) — Obligatorias Comunes",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 10,
+          "ciclo": "Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "Al menos 10 materias aprobadas del CPC"
+        },
+        { "materiaId": "abog-cpc-15", "condicion": "aprobada" },
+        { "materiaId": "abog-cpc-17", "condicion": "aprobada" },
+        { "materiaId": "abog-cpo-22", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "abog-cpc-15", "condicion": "aprobada" },
+        { "materiaId": "abog-cpc-17", "condicion": "aprobada" },
+        { "materiaId": "abog-cpo-22", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "abog-cpo-25",
+      "codigo": "25",
+      "nombre": "Derecho Internacional Privado",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Orientado (CPO) — Obligatorias Comunes",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 10,
+          "ciclo": "Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "Al menos 10 materias aprobadas del CPC"
+        },
+        { "materiaId": "abog-cpc-19", "condicion": "aprobada" },
+        { "materiaId": "abog-cpo-23", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "abog-cpc-19", "condicion": "aprobada" },
+        { "materiaId": "abog-cpo-23", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "abog-cpo-const-prof",
+      "codigo": "CPO-DCP",
+      "nombre": "Derecho Constitucional Profundizado",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Orientado (CPO) — Departamentales y Puntos Comunes",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "creditos": 4,
+      "esObligatoria": true,
+      "descripcion": "Obligatoria para todas las orientaciones (incluida Derecho Público). Acredita 4 puntos en el Depto. de Derecho Público.",
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 12,
+          "ciclo": "Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "Al menos 12 materias aprobadas del CPC"
+        },
+        { "materiaId": "abog-cpc-17", "condicion": "aprobada" },
+        { "materiaId": "abog-cpo-21", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "abog-cpc-17", "condicion": "aprobada" },
+        { "materiaId": "abog-cpo-21", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "abog-cpo-rec-nat",
+      "codigo": "CPO-DRN",
+      "nombre": "Derecho de los Recursos Naturales y Protección del Ambiente",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Orientado (CPO) — Departamentales y Puntos Comunes",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "creditos": 4,
+      "esObligatoria": true,
+      "descripcion": "Asignatura departamental común (Depto. de Derecho Económico y Empresarial). Acredita 4 puntos.",
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 12,
+          "ciclo": "Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "Al menos 12 materias aprobadas del CPC"
+        },
+        { "materiaId": "abog-cpo-22", "condicion": "aprobada" },
+        { "materiaId": "abog-cpo-24", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "abog-cpo-22", "condicion": "aprobada" },
+        { "materiaId": "abog-cpo-24", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "abog-cpo-integracion",
+      "codigo": "CPO-DI",
+      "nombre": "Derecho de la Integración",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Orientado (CPO) — Departamentales y Puntos Comunes",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "creditos": 4,
+      "esObligatoria": true,
+      "descripcion": "Asignatura departamental común (Depto. de Derecho Público). Acredita 4 puntos.",
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado"
+        },
+        { "materiaId": "abog-cpo-21", "condicion": "aprobada" },
+        { "materiaId": "abog-cpo-22", "condicion": "aprobada" },
+        { "materiaId": "abog-cpo-23", "condicion": "aprobada" },
+        { "materiaId": "abog-cpo-24", "condicion": "aprobada" },
+        { "materiaId": "abog-cpo-25", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado"
+        },
+        { "materiaId": "abog-cpo-21", "condicion": "aprobada" },
+        { "materiaId": "abog-cpo-22", "condicion": "aprobada" },
+        { "materiaId": "abog-cpo-23", "condicion": "aprobada" },
+        { "materiaId": "abog-cpo-24", "condicion": "aprobada" },
+        { "materiaId": "abog-cpo-25", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "abog-cpo-cs-soc",
+      "codigo": "CPO-SOC",
+      "nombre": "Departamento de Ciencias Sociales (4 puntos)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Orientado (CPO) — Departamentales y Puntos Comunes",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "M - B - C",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "creditos": 4,
+      "esObligatoria": true,
+      "descripcion": "4 puntos en cursos (mensuales, bimestrales o cuatrimestrales) incluyendo al menos 1 curso del área Sociología Jurídica, Historia del Derecho o Economía Política y Economía Argentina.",
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado"
+        }
+      ]
+    },
+    {
+      "id": "abog-cpo-filosofia",
+      "codigo": "CPO-FIL",
+      "nombre": "Departamento de Filosofía del Derecho (4 puntos)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Orientado (CPO) — Departamentales y Puntos Comunes",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "M - B - C",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "creditos": 4,
+      "esObligatoria": true,
+      "descripcion": "4 puntos en cursos (mensuales, bimestrales o cuatrimestrales) del Departamento de Filosofía del Derecho.",
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado"
+        }
+      ]
+    },
+    {
+      "id": "abog-cpo-procesal",
+      "codigo": "CPO-PROC",
+      "nombre": "Departamento de Derecho Procesal y clínica jurídica (6 puntos)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Orientado (CPO) — Departamentales y Puntos Comunes",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "M - B - C",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 81,
+      "creditos": 6,
+      "esObligatoria": true,
+      "descripcion": "6 puntos obligatorios: al menos 2 pts en métodos alternativos de resolución de conflictos, 2 pts en procedimientos de prevención y resolución de la insolvencia y 2 pts en teorías generales del proceso.",
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado"
+        }
+      ]
+    },
+    {
+      "id": "abog-cpo-libre",
+      "codigo": "CPO-LIB",
+      "nombre": "Puntos a elección libre del estudiante (4 puntos)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Orientado (CPO) — Departamentales y Puntos Comunes",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "M - B - C",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 54,
+      "creditos": 4,
+      "esObligatoria": false,
+      "descripcion": "4 puntos distribuidos en al menos 2 Departamentos Académicos distintos (excluyendo Cs. Sociales, Filosofía, Procesal y el Depto. de la orientación elegida, o bien asignaturas de otras facultades UBA bajo Res. CS 841/85).",
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 12,
+          "ciclo": "Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "Al menos 12 materias aprobadas del CPC"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "abog-cpo-ori-principales",
+      "codigo": "CPO-ORI-P",
+      "nombre": "Orientación elegida — Cursos Principales (12 puntos)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Orientado (CPO) — Orientación Elegida (20 pts)",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "M - B - C",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 162,
+      "creditos": 12,
+      "esObligatoria": false,
+      "descripcion": "12 puntos de cursos principales en la orientación elegida. Correlativas según orientación: Público (17 y 21), Privado o Notarial (23 y 25), Penal (15), Empresarial o Tributario (22 y 24), Trabajo y Seg. Social (18).",
+      "opciones": [
+        "1.a Derecho Público — Suborientación Derecho Administrativo: optar 12 pts entre Contratos Administrativos (3), Procedimiento y Recursos Adm. (2), Derecho Procesal Adm. (2), Responsabilidad del Estado (2), Potestad Reglamentaria y Regulación (2) + 1 pt entre Organización Adm. o Las Bases del Derecho Adm.",
+        "1.b Derecho Público — Suborientación Derecho Internacional Público: Las fuentes del derecho internacional (4), Sujetos y Jurisdicciones (4), Derecho internacional de los derechos humanos (4).",
+        "2. Derecho Privado: Derecho del Consumidor (4), Derecho de Daños (4), Derecho Romano (4).",
+        "3. Derecho Penal: Teoría del delito y sistema de la pena (4), Régimen del proceso penal (4) y 1 entre Criminología (4) o Parte especial del derecho penal (4).",
+        "4. Derecho Empresarial: Institutos de Derecho de la Navegación por Agua y por Aire (4 oblig.) + 2 entre Contratación mercantil (4), Títulos de crédito, mercado financiero y de capitales (4), Propiedad industrial, mercado y derecho de la competencia (4).",
+        "5. Derecho del Trabajo y de la Seguridad Social: Teoría General del Derecho del Trabajo (4), Derecho de las Relaciones Individuales de Trabajo (4), Derecho de las Relaciones Colectivas de Trabajo (4).",
+        "6. Derecho Tributario: Teoría general del Derecho tributario (4), Régimen tributario argentino (4), Procedimientos y procesos tributarios (4).",
+        "7. Derecho Notarial, Registral e Inmobiliario: Derecho Notarial (4), Derecho Registral (4), Derecho Inmobiliario (4)."
+      ],
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 12,
+          "ciclo": "Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "Al menos 12 materias aprobadas del CPC"
+        },
+        {
+          "tipo": "anyOf",
+          "opciones": ["abog-cpc-15", "abog-cpc-17", "abog-cpc-18", "abog-cpo-22", "abog-cpo-23"],
+          "condicion": "aprobada",
+          "label": "Correlativa específica según orientación (Penal: 15; Trabajo: 18; Público: 17 y 21; Emp./Trib.: 22 y 24; Priv./Notarial: 23 y 25)"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "abog-cpo-ori-derivados",
+      "codigo": "CPO-ORI-D",
+      "nombre": "Orientación elegida — Cursos Derivados (8 puntos)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Orientado (CPO) — Orientación Elegida (20 pts)",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": "M - B - C",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 108,
+      "creditos": 8,
+      "esObligatoria": false,
+      "descripcion": "8 puntos en cursos derivados de la orientación elegida. Penal: 2 pts obligatorios de introducción al curso principal no elegido + 6 pts libres del Depto. Empresarial: al menos 2 pts vinculados al principal no cursado. Trabajo: Derecho de la Seguridad Social (4 pts oblig.) + 4 pts libres del Depto. Privado: puede combinar con oferta de Derecho Notarial.",
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 12,
+          "ciclo": "Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "Al menos 12 materias aprobadas del CPC"
+        },
+        {
+          "tipo": "anyOf",
+          "opciones": ["abog-cpc-15", "abog-cpc-17", "abog-cpc-18", "abog-cpo-22", "abog-cpo-23"],
+          "condicion": "aprobada",
+          "label": "Correlativa específica según orientación (Penal: 15; Trabajo: 18; Público: 17 y 21; Emp./Trib.: 22 y 24; Priv./Notarial: 23 y 25)"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "abog-cpo-idioma",
+      "codigo": "CPO-ID",
+      "nombre": "Lecto-comprensión en Lengua Extranjera",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Orientado (CPO) — Práctica Profesional e Idioma",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 162,
+      "esObligatoria": true,
+      "opciones": ["Inglés", "Francés", "Portugués"],
+      "descripcion": "Curso cuatrimestral de lecto-comprensión de textos jurídicos (4½ hs teóricas + 4½ hs prácticas por semana). También acreditable mediante examen libre o modalidad a distancia.",
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado"
+        },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 3,
+          "materiaIds": ["abog-cpo-21", "abog-cpo-22", "abog-cpo-23", "abog-cpo-24", "abog-cpo-25"],
+          "condicion": "aprobada",
+          "label": "3 de las 5 asignaturas obligatorias comunes del CPO aprobadas (21 a 25)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado"
+        },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 3,
+          "materiaIds": ["abog-cpo-21", "abog-cpo-22", "abog-cpo-23", "abog-cpo-24", "abog-cpo-25"],
+          "condicion": "aprobada",
+          "label": "3 de las 5 asignaturas obligatorias comunes del CPO aprobadas (21 a 25)"
+        }
+      ]
+    },
+    {
+      "id": "abog-cpo-practico",
+      "codigo": "CPO-PRAC",
+      "nombre": "Departamento de Práctica Profesional (19 puntos)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Orientado (CPO) — Práctica Profesional e Idioma",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 256,
+      "creditos": 19,
+      "esObligatoria": true,
+      "descripcion": "Práctica Profesional anual en Consultorio Jurídico / Comisiones. Exige CPC completo, las 5 obligatorias comunes del CPO (21 a 25) y 20 puntos del CPO (se admite inscripción condicional con al menos 16 puntos).",
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado"
+        },
+        { "materiaId": "abog-cpo-21", "condicion": "aprobada" },
+        { "materiaId": "abog-cpo-22", "condicion": "aprobada" },
+        { "materiaId": "abog-cpo-23", "condicion": "aprobada" },
+        { "materiaId": "abog-cpo-24", "condicion": "aprobada" },
+        { "materiaId": "abog-cpo-25", "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 4,
+          "materiaIds": [
+            "abog-cpo-const-prof",
+            "abog-cpo-rec-nat",
+            "abog-cpo-integracion",
+            "abog-cpo-cs-soc",
+            "abog-cpo-filosofia",
+            "abog-cpo-procesal",
+            "abog-cpo-libre",
+            "abog-cpo-ori-principales",
+            "abog-cpo-ori-derivados"
+          ],
+          "condicion": "aprobada",
+          "label": "20 puntos del CPO aprobados (inscripción condicional desde 16 pts)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Ciclo Profesional Común (CPC)",
+          "condicion": "aprobada",
+          "label": "CPC completo aprobado"
+        },
+        { "materiaId": "abog-cpo-21", "condicion": "aprobada" },
+        { "materiaId": "abog-cpo-22", "condicion": "aprobada" },
+        { "materiaId": "abog-cpo-23", "condicion": "aprobada" },
+        { "materiaId": "abog-cpo-24", "condicion": "aprobada" },
+        { "materiaId": "abog-cpo-25", "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 4,
+          "materiaIds": [
+            "abog-cpo-const-prof",
+            "abog-cpo-rec-nat",
+            "abog-cpo-integracion",
+            "abog-cpo-cs-soc",
+            "abog-cpo-filosofia",
+            "abog-cpo-procesal",
+            "abog-cpo-libre",
+            "abog-cpo-ori-principales",
+            "abog-cpo-ori-derivados"
+          ],
+          "condicion": "aprobada",
+          "label": "20 puntos del CPO aprobados"
+        }
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridosCreditos": 24,
+      "descripcion": "Dentro de los 69 puntos del CPO: 20 puntos en la Orientación elegida (12 principales + 8 derivados) y 4 puntos de libre elección en al menos 2 Departamentos distintos."
+    },
+    "idiomas": [
+      {
+        "id": "abog-idioma-extranjera",
+        "idioma": "Lecto-comprensión en Lengua Extranjera (Inglés, Francés o Portugués)",
+        "nivelExigido": "1 curso cuatrimestral de 162 hs (o examen libre / a distancia)",
+        "descripcion": "Requiere CPC completo aprobado y 3 de las 5 asignaturas obligatorias comunes del CPO (códigos 21 a 25)."
+      }
+    ],
+    "otrosRequisitos": [
+      {
+        "id": "abog-bachiller",
+        "tipo": "otro",
+        "nombre": "Título intermedio: Bachiller Universitario en Derecho",
+        "descripcion": "Se otorga al completar CBC (384 hs) + CPC completo (14 materias, 891 hs) = 1275 horas reloj (3 ciclos lectivos). Res. CS 216/25."
+      },
+      {
+        "id": "abog-procurador",
+        "tipo": "otro",
+        "nombre": "Título intermedio: Procurador",
+        "descripcion": "Bachiller Universitario en Derecho + Derecho de Familia y Sucesiones (81 hs) + Sociedades Civiles y Comerciales (54 hs) + 2 cursos cuatrimestrales (54 hs c/u) en Depto. de Derecho Procesal y Práctica Profesional (al menos 1 sobre Derecho Administrativo) = 1518 horas reloj (3½ ciclos lectivos). Res. CS 216/25."
+      },
+      {
+        "id": "abog-cpo-puntos",
+        "tipo": "creditos",
+        "nombre": "Acreditación total del CPO (69 puntos)",
+        "descripcion": "20 pts orientación + 4 pts libre elección + 4 pts Recursos Naturales + 4 pts Const. Profundizado + 4 pts Integración + 4 pts Cs. Sociales + 4 pts Filosofía del Derecho + 6 pts Procesal + 19 pts Práctica Profesional.",
+        "valorObjetivo": 69,
+        "unidad": "pts"
+      }
+    ]
+  }
+}

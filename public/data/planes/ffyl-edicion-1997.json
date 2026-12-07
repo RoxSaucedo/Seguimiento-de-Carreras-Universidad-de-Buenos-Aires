@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "id": "ffyl-edicion-1997",
+  "facultad": "Facultad de Filosofía y Letras",
+  "facultadSigla": "FFyL",
+  "carrera": "Edición (Título: Editor)",
+  "planNombre": "Plan 1997 (Res. CS 5294/97)",
+  "anioPlan": 1997,
+  "esEjemplo": false,
+  "fuenteOficial": "Res. (CS) Nº 5294/97 y Res. (CS) Nº 640/06 (Reglamento de Pasantías de Práctica Profesional) — FFyL UBA",
+  "ultimaActualizacion": "2026-12-07",
+  "notasPlan": "Duración estimada: 6 cuatrimestres (3 años), con una carga horaria total de 1776 horas (1584 horas de 18 materias + 192 horas de Pasantía o Tesina). El Ciclo Básico Común consta únicamente de 2 materias (96 horas) y puede cursarse en cualquier momento de la carrera. Exige además 3 niveles de inglés y 1 nivel de otro idioma extranjero (francés, alemán, portugués o italiano).",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "ed-cbc-01",
+      "codigo": "CBC-01",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 48,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Las materias del Ciclo Básico Común son sólo dos y pueden cursarse en cualquier momento de la carrera (Res. CS 5294/97, Sec. 4.2)."
+    },
+    {
+      "id": "ed-cbc-02",
+      "codigo": "CBC-02",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 48,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Las materias del Ciclo Básico Común son sólo dos y pueden cursarse en cualquier momento de la carrera (Res. CS 5294/97, Sec. 4.2)."
+    },
+    {
+      "id": "ed-01",
+      "codigo": "ED-01",
+      "nombre": "Teoría de los Medios y de la Cultura",
+      "tramo": "carrera",
+      "ciclo": "Materias de Grado",
+      "anioSugerido": 1,
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ed-02",
+      "codigo": "ED-02",
+      "nombre": "Introducción a la Actividad Editorial",
+      "tramo": "carrera",
+      "ciclo": "Materias de Grado",
+      "anioSugerido": 1,
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ed-03",
+      "codigo": "ED-03",
+      "nombre": "Edición Editorial",
+      "tramo": "carrera",
+      "ciclo": "Materias de Grado",
+      "anioSugerido": 1,
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ed-04",
+      "codigo": "ED-04",
+      "nombre": "Registro y Organización de Materiales Editoriales",
+      "tramo": "carrera",
+      "ciclo": "Materias de Grado",
+      "anioSugerido": 1,
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ed-05",
+      "codigo": "ED-05",
+      "nombre": "Fundamentos de la Producción de Impresos",
+      "tramo": "carrera",
+      "ciclo": "Materias de Grado",
+      "anioSugerido": 1,
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ed-06",
+      "codigo": "ED-06",
+      "nombre": "Informática Aplicada a la Administración Editorial",
+      "tramo": "carrera",
+      "ciclo": "Materias de Grado",
+      "anioSugerido": 2,
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ed-07",
+      "codigo": "ED-07",
+      "nombre": "Informática Aplicada a la Producción Editorial",
+      "tramo": "carrera",
+      "ciclo": "Materias de Grado",
+      "anioSugerido": 2,
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ed-08",
+      "codigo": "ED-08",
+      "nombre": "Marketing Editorial",
+      "tramo": "carrera",
+      "ciclo": "Materias de Grado",
+      "anioSugerido": 2,
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ed-09",
+      "codigo": "ED-09",
+      "nombre": "Administración de la Empresa Editorial",
+      "tramo": "carrera",
+      "ciclo": "Materias de Grado",
+      "anioSugerido": 2,
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ed-10",
+      "codigo": "ED-10",
+      "nombre": "Derechos Editoriales y del Autor",
+      "tramo": "carrera",
+      "ciclo": "Materias de Grado",
+      "anioSugerido": 2,
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ed-11",
+      "codigo": "ED-11",
+      "nombre": "Teoría y Análisis Literario o Semiología",
+      "tramo": "carrera",
+      "ciclo": "Materias de Grado",
+      "anioSugerido": 2,
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "opciones": [
+        "Teoría y Análisis Literario",
+        "Semiología (corresponde a la materia del Ciclo Básico Común)"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Asignatura de opción obligatoria entre Teoría y Análisis Literario o Semiología (materia del CBC)."
+    },
+    {
+      "id": "ed-12",
+      "codigo": "ED-12",
+      "nombre": "Corrección de Estilo",
+      "tramo": "carrera",
+      "ciclo": "Materias de Grado",
+      "anioSugerido": 3,
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ed-13",
+      "codigo": "ED-13",
+      "nombre": "Epistemología y Metodología de la Investigación Social",
+      "tramo": "carrera",
+      "ciclo": "Materias de Grado",
+      "anioSugerido": 3,
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ed-14",
+      "codigo": "ED-14",
+      "nombre": "Fundamentos de Diseño Gráfico para Editores",
+      "tramo": "carrera",
+      "ciclo": "Materias de Grado",
+      "anioSugerido": 3,
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ed-15",
+      "codigo": "ED-15",
+      "nombre": "Edición Electrónica y Multimedia o Edición de Publicaciones Periódicas",
+      "tramo": "carrera",
+      "ciclo": "Materias de Grado",
+      "anioSugerido": 3,
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "opciones": [
+        "Edición Electrónica y Multimedia",
+        "Edición de Publicaciones Periódicas"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Asignatura de opción obligatoria entre Edición Electrónica y Multimedia o Edición de Publicaciones Periódicas."
+    },
+    {
+      "id": "ed-16",
+      "codigo": "ED-16",
+      "nombre": "Seminario Obligatorio",
+      "tramo": "carrera",
+      "ciclo": "Materias de Grado",
+      "anioSugerido": 3,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 48,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Seminario obligatorio cuatrimestral de 48 horas para completar las áreas de formación y actualización técnica."
+    }
+  ],
+  "requisitosComplementarios": {
+    "seminarios": {
+      "requeridosCantidad": 1,
+      "descripcion": "Seminario Obligatorio de 48 horas incluido en las Materias de Grado de la carrera."
+    },
+    "idiomas": [
+      {
+        "id": "ed-idioma-ingles",
+        "idioma": "Inglés",
+        "nivelExigido": "3 niveles aprobados",
+        "descripcion": "Requisito obligatorio de idioma extranjero principal (Res. CS Nº 5294/97, Sec. 4.4)."
+      },
+      {
+        "id": "ed-idioma-optativo",
+        "idioma": "Idioma Optativo (Francés, Alemán, Portugués o Italiano)",
+        "nivelExigido": "1 nivel aprobado",
+        "descripcion": "1 nivel aprobado en alguno de los idiomas optativos (francés, alemán, portugués o italiano)."
+      }
+    ],
+    "otrosRequisitos": [
+      {
+        "id": "ed-pasantia-tesina",
+        "tipo": "practica",
+        "nombre": "Pasantía o Tesina (192 horas)",
+        "valorObjetivo": 192,
+        "unidad": "hs",
+        "descripcion": "Según Res. CS Nº 5294/97 (Sec. 4.5), se completa mediante pasantía en empresa editorial / trabajo de edición (nunca bajo modalidad libre) o elaboración de tesina de 192 hs (total carrera: 1776 hs). El Reglamento de Pasantías (Res. CS Nº 640/06) regula: en Empresas Privadas (Art. 3°: 16 materias incluyendo las de grado de Edición y los 2 idiomas aprobados; 160 hs en máx. 8 semanas) y en Instituciones Públicas u ONG (Art. 12°: 12 materias incluyendo las de grado de Edición y CBC completo aprobado), o Pasantía de Práctica de Edición / Tesina."
+      }
+    ]
+  }
+}

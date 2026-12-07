@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 1,
+  "id": "ffyl-tupyga-2024",
+  "facultad": "Facultad de Filosofía y Letras",
+  "facultadSigla": "FFyL",
+  "carrera": "Tecnicatura Universitaria en Producción y Gestión de las Artes (TUPyGA)",
+  "planNombre": "Plan 2024",
+  "anioPlan": 2024,
+  "esEjemplo": false,
+  "fuenteOficial": "Esquema de Plan TUPyGA (Plan 2024, vigencia 2° cuat. 2025) — FFyL UBA",
+  "ultimaActualizacion": "2026-12-07",
+  "notasPlan": "Carrera de pre-grado. Duración estimada: 2 años / 4 cuatrimestres (1408 horas reloj totales). Estructura: Ciclo de Formación General / CBC (3 asignaturas, 192 hs), Campo de Formación de Fundamento (5 asignaturas, 480 hs), Campo Técnico Específico (5 asignaturas, 512 hs) y Campo de las Prácticas Profesionalizantes (2 talleres, 224 hs). Las electivas orientadas del CFF (códigos 16017–16052) requieren 16005 Estética y 16007 Sociología y Antropología del Arte aprobadas.",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "tupy-cfg-01",
+      "codigo": "CBC70 / CBC55",
+      "nombre": "Trabajo y Sociedad",
+      "tramo": "cbc",
+      "ciclo": "Ciclo de Formación General (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "tupy-cfg-02",
+      "codigo": "CFG-OPT-1",
+      "nombre": "Electiva 1 (Ciclo de Formación General / CBC)",
+      "tramo": "cbc",
+      "ciclo": "Ciclo de Formación General (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "opciones": [
+        "CBC21 / CBC38 — Economía",
+        "CBC22 / CBC37 — Ciencia Política",
+        "CBC14 / CBC33 — Sociología",
+        "CBC16 / CBC31 — Antropología",
+        "CBC42 / CBC67 — Filosofía",
+        "CBC43 / CBC56 — Semiología"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "tupy-cfg-03",
+      "codigo": "CFG-OPT-2",
+      "nombre": "Electiva 2 (Ciclo de Formación General / CBC)",
+      "tramo": "cbc",
+      "ciclo": "Ciclo de Formación General (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "opciones": [
+        "CBC21 / CBC38 — Economía",
+        "CBC22 / CBC37 — Ciencia Política",
+        "CBC14 / CBC33 — Sociología",
+        "CBC16 / CBC31 — Antropología",
+        "CBC42 / CBC67 — Filosofía",
+        "CBC43 / CBC56 — Semiología"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "tupy-cff-16005",
+      "codigo": "16005",
+      "nombre": "Estética",
+      "tramo": "carrera",
+      "ciclo": "Campo de Formación de Fundamento (CFF)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC / CFG completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC / CFG completo aprobado" }]
+    },
+    {
+      "id": "tupy-cff-16007",
+      "codigo": "16007",
+      "nombre": "Sociología y Antropología del Arte",
+      "tramo": "carrera",
+      "ciclo": "Campo de Formación de Fundamento (CFF)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC / CFG completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC / CFG completo aprobado" }]
+    },
+    {
+      "id": "tupy-cff-06",
+      "codigo": "CFF-OPT-1",
+      "nombre": "Electiva Departamento de Artes 1",
+      "tramo": "carrera",
+      "ciclo": "Campo de Formación de Fundamento (CFF)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "descripcion": "Las 4 Introductorias (16001–16004) requieren CFG/CBC aprobado. Las restantes electivas orientadas requieren además Estética (16005) y Sociología y Antropología del Arte (16007) aprobadas.",
+      "opciones": [
+        "16001 — Introducción a las Artes Visuales",
+        "16002 — Introducción a la Música",
+        "16003 — Introducción a las Artes Escénicas",
+        "16004 — Introducción al Cine y las Artes Audiovisuales",
+        "16017 — Historia del Arte Latinoamericano II",
+        "16018 — Historia del Arte Argentino I",
+        "16019 — Historia del Arte Argentino II",
+        "16020 — Estudios Curatoriales y Museología",
+        "16021 — Artes y Culturas Visuales Contemporáneas",
+        "16032 — Música Popular Argentina y Latinoamericana",
+        "16036 — Historia del Teatro II",
+        "16037 — Historia del Teatro Latinoamericano y Argentino",
+        "16042 — Teorías y Estéticas de la Danza",
+        "16043 — Artes Escénicas Contemporáneas y Performatividad",
+        "16044 — Historia del Cine I",
+        "16045 — Historia del Cine II",
+        "16050 — Teoría del Diseño Audiovisual y Medios Digitales",
+        "16051 — Análisis de Films y Crítica Cinematográfica",
+        "16052 — Documental y Nuevas Narrativas Audiovisuales"
+      ],
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC / CFG completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC / CFG completo aprobado" }]
+    },
+    {
+      "id": "tupy-cff-07",
+      "codigo": "CFF-OPT-2",
+      "nombre": "Electiva Departamento de Artes 2",
+      "tramo": "carrera",
+      "ciclo": "Campo de Formación de Fundamento (CFF)",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 3,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "descripcion": "Si no es una Introductoria (16001–16004), requiere Estética (16005) y Sociología y Antropología del Arte (16007) aprobadas.",
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC / CFG completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC / CFG completo aprobado" }]
+    },
+    {
+      "id": "tupy-cff-08",
+      "codigo": "CFF-OPT-3",
+      "nombre": "Electiva Departamento de Artes 3",
+      "tramo": "carrera",
+      "ciclo": "Campo de Formación de Fundamento (CFF)",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "descripcion": "Si no es una Introductoria (16001–16004), requiere Estética (16005) y Sociología y Antropología del Arte (16007) aprobadas.",
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC / CFG completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC / CFG completo aprobado" }]
+    },
+    {
+      "id": "tupy-cte-16010",
+      "codigo": "16010",
+      "nombre": "Seminario de Gestión y Políticas Culturales (PST)",
+      "tramo": "carrera",
+      "ciclo": "Campo Técnico Específico (CTE)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC / CFG completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC / CFG completo aprobado" }]
+    },
+    {
+      "id": "tupy-cte-16057",
+      "codigo": "16057",
+      "nombre": "Economía de la Cultura: Mercado, Industrias, Desarrollo",
+      "tramo": "carrera",
+      "ciclo": "Campo Técnico Específico (CTE)",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 3,
+      "cargaHoraria": 7,
+      "cargaHorariaTotal": 112,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC / CFG completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC / CFG completo aprobado" }]
+    },
+    {
+      "id": "tupy-cte-16058",
+      "codigo": "16058",
+      "nombre": "Curaduría, Programación y Modelos de Gestión",
+      "tramo": "carrera",
+      "ciclo": "Campo Técnico Específico (CTE)",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 3,
+      "cargaHoraria": 7,
+      "cargaHorariaTotal": 112,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC / CFG completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC / CFG completo aprobado" }]
+    },
+    {
+      "id": "tupy-cte-16059",
+      "codigo": "16059",
+      "nombre": "Cultura, Producción y Tecnología",
+      "tramo": "carrera",
+      "ciclo": "Campo Técnico Específico (CTE)",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 4,
+      "cargaHoraria": 7,
+      "cargaHorariaTotal": 112,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC / CFG completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC / CFG completo aprobado" }]
+    },
+    {
+      "id": "tupy-cte-16060",
+      "codigo": "16060",
+      "nombre": "Políticas Públicas, Instituciones y Derechos Culturales",
+      "tramo": "carrera",
+      "ciclo": "Campo Técnico Específico (CTE)",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 4,
+      "cargaHoraria": 7,
+      "cargaHorariaTotal": 112,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC / CFG completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC / CFG completo aprobado" }]
+    },
+    {
+      "id": "tupy-cpp-16061",
+      "codigo": "16061",
+      "nombre": "Taller de Prácticas I",
+      "tramo": "carrera",
+      "ciclo": "Campo de las Prácticas Profesionalizantes (CPP)",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 3,
+      "cargaHoraria": 7,
+      "cargaHorariaTotal": 112,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 1,
+          "condicion": "regular",
+          "materiaIds": [
+            "tupy-cff-16005",
+            "tupy-cff-16007",
+            "tupy-cff-06",
+            "tupy-cff-07",
+            "tupy-cff-08"
+          ],
+          "label": "1 materia regularizada del CFF"
+        },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 1,
+          "condicion": "regular",
+          "materiaIds": [
+            "tupy-cte-16010",
+            "tupy-cte-16057",
+            "tupy-cte-16058",
+            "tupy-cte-16059",
+            "tupy-cte-16060"
+          ],
+          "label": "1 materia regularizada del CTE"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 1,
+          "condicion": "aprobada",
+          "materiaIds": [
+            "tupy-cff-16005",
+            "tupy-cff-16007",
+            "tupy-cff-06",
+            "tupy-cff-07",
+            "tupy-cff-08"
+          ],
+          "label": "1 materia aprobada del CFF"
+        },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 1,
+          "condicion": "aprobada",
+          "materiaIds": [
+            "tupy-cte-16010",
+            "tupy-cte-16057",
+            "tupy-cte-16058",
+            "tupy-cte-16059",
+            "tupy-cte-16060"
+          ],
+          "label": "1 materia aprobada del CTE"
+        }
+      ]
+    },
+    {
+      "id": "tupy-cpp-16062",
+      "codigo": "16062",
+      "nombre": "Taller de Prácticas II",
+      "tramo": "carrera",
+      "ciclo": "Campo de las Prácticas Profesionalizantes (CPP)",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 4,
+      "cargaHoraria": 7,
+      "cargaHorariaTotal": 112,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 1,
+          "condicion": "regular",
+          "materiaIds": [
+            "tupy-cff-16005",
+            "tupy-cff-16007",
+            "tupy-cff-06",
+            "tupy-cff-07",
+            "tupy-cff-08"
+          ],
+          "label": "1 materia regularizada del CFF"
+        },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 1,
+          "condicion": "regular",
+          "materiaIds": [
+            "tupy-cte-16010",
+            "tupy-cte-16057",
+            "tupy-cte-16058",
+            "tupy-cte-16059",
+            "tupy-cte-16060"
+          ],
+          "label": "1 materia regularizada del CTE"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 1,
+          "condicion": "aprobada",
+          "materiaIds": [
+            "tupy-cff-16005",
+            "tupy-cff-16007",
+            "tupy-cff-06",
+            "tupy-cff-07",
+            "tupy-cff-08"
+          ],
+          "label": "1 materia aprobada del CFF"
+        },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 1,
+          "condicion": "aprobada",
+          "materiaIds": [
+            "tupy-cte-16010",
+            "tupy-cte-16057",
+            "tupy-cte-16058",
+            "tupy-cte-16059",
+            "tupy-cte-16060"
+          ],
+          "label": "1 materia aprobada del CTE"
+        }
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 3,
+      "descripcion": "3 electivas del Departamento de Artes dentro del Campo de Formación de Fundamento (entre Introductorias 16001–16004 y materias orientadas)."
+    },
+    "seminarios": {
+      "requeridosCantidad": 1,
+      "descripcion": "Seminario de Gestión y Políticas Culturales (16010, PST obligatorio)."
+    },
+    "otrosRequisitos": [
+      {
+        "id": "tupy-practicas",
+        "tipo": "practica",
+        "nombre": "Prácticas Profesionalizantes (Talleres I y II)",
+        "descripcion": "224 horas reloj distribuidas en Taller de Prácticas I (16061) y Taller de Prácticas II (16062).",
+        "valorObjetivo": 224,
+        "unidad": "hs"
+      }
+    ]
+  }
+}

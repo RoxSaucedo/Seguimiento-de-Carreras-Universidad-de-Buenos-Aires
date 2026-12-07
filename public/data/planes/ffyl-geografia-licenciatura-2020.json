@@ -1,0 +1,761 @@
+{
+  "schemaVersion": 1,
+  "id": "ffyl-geografia-licenciatura-2020",
+  "facultad": "Facultad de Filosofía y Letras",
+  "facultadSigla": "FFyL",
+  "carrera": "Licenciatura en Geografía",
+  "planNombre": "Plan 2020 (ACS-2020-270)",
+  "anioPlan": 2020,
+  "esEjemplo": false,
+  "fuenteOficial": "ACS-2020-270-UBA-SG",
+  "ultimaActualizacion": "2026-12-07",
+  "notasPlan": "Duración estimada: 6 años (2880 horas reloj totales). El CFO cuenta con dos orientaciones troncales sin mención en el título (Natural y Humanístico-Social). En Orientación Natural las 4 materias iniciales son obligatorias; en Humanístico-Social los 15 espacios son electivos/seminarios. Exige Ciclo de Graduación (3 modalidades a elección) y al menos 1 seminario PST.",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "gel-cbc-01",
+      "codigo": "CBC-01",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "gel-cbc-02",
+      "codigo": "CBC-02",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "gel-cbc-03",
+      "codigo": "CBC-03",
+      "nombre": "Economía",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "gel-cbc-04",
+      "codigo": "CBC-04",
+      "nombre": "Antropología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "gel-cbc-05",
+      "codigo": "CBC-05",
+      "nombre": "Sociología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "gel-cbc-06",
+      "codigo": "CBC-06",
+      "nombre": "Semiología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "gel-cfg-07",
+      "codigo": "CFG-07",
+      "nombre": "Introducción a la Geografía",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 7,
+      "cargaHorariaTotal": 112,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "gel-cfg-08",
+      "codigo": "CFG-08",
+      "nombre": "Historia Social General",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "gel-cfg-09",
+      "codigo": "CFG-09",
+      "nombre": "Cartografía",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "gel-cfg-10",
+      "codigo": "CFG-10",
+      "nombre": "Geografía Física",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 7,
+      "cargaHorariaTotal": 112,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "gel-cfg-11",
+      "codigo": "CFG-11",
+      "nombre": "Ecología y Biogeografía",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 7,
+      "cargaHorariaTotal": 112,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "gel-cfg-12",
+      "codigo": "CFG-12",
+      "nombre": "Geografía Económica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "gel-cfg-13",
+      "codigo": "CFG-13",
+      "nombre": "Geografía Social",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "gel-cfg-14",
+      "codigo": "CFG-14",
+      "nombre": "Metodología de la Investigación",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 7,
+      "cargaHorariaTotal": 112,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "gel-cfo-15",
+      "codigo": "CFO-15",
+      "nombre": "Geomorfología I (O. Natural) / Electiva Hum.-Soc. 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "descripcion": "Obligatoria en Orientación Natural. En Orientación Humanístico-Social se reemplaza por una electiva del Área Humanístico-Social.",
+      "correlativasCursar": [
+        { "materiaId": "gel-cfg-09", "condicion": "regular" },
+        { "materiaId": "gel-cfg-10", "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10"],
+          "label": "Otras 2 materias del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "gel-cfg-09", "condicion": "aprobada" },
+        { "materiaId": "gel-cfg-10", "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10"],
+          "label": "Otras 2 materias aprobadas del CFG"
+        }
+      ]
+    },
+    {
+      "id": "gel-cfo-16",
+      "codigo": "CFO-16",
+      "nombre": "Climatología (O. Natural) / Electiva Hum.-Soc. 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "descripcion": "Obligatoria en Orientación Natural (req. Geo. Física + Cartografía + 2 CFG). En Orientación Humanístico-Social se cursa electiva del Área Humanístico-Social.",
+      "correlativasCursar": [
+        { "materiaId": "gel-cfg-09", "condicion": "regular" },
+        { "materiaId": "gel-cfg-10", "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10"],
+          "label": "Otras 2 materias del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "gel-cfg-09", "condicion": "aprobada" },
+        { "materiaId": "gel-cfg-10", "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10"],
+          "label": "Otras 2 materias aprobadas del CFG"
+        }
+      ]
+    },
+    {
+      "id": "gel-cfo-17",
+      "codigo": "CFO-17",
+      "nombre": "Geomorfología II (O. Natural) / Electiva Hum.-Soc. 3",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "descripcion": "Obligatoria en Orientación Natural (req. Climatología + Geo. Física + Cartografía + 1 CFG). En Orientación Hum.-Soc. corresponde a electiva del Área.",
+      "correlativasCursar": [
+        { "materiaId": "gel-cfg-09", "condicion": "regular" },
+        { "materiaId": "gel-cfg-10", "condicion": "regular" },
+        { "materiaId": "gel-cfo-16", "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 1,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10"],
+          "label": "Otra materia del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "gel-cfg-09", "condicion": "aprobada" },
+        { "materiaId": "gel-cfg-10", "condicion": "aprobada" },
+        { "materiaId": "gel-cfo-16", "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 1,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10"],
+          "label": "Otra materia aprobada del CFG"
+        }
+      ]
+    },
+    {
+      "id": "gel-cfo-18",
+      "codigo": "CFO-18",
+      "nombre": "Sensores Remotos: análisis visual (O. Natural) / Electiva Hum.-Soc. 4",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "descripcion": "Obligatoria en Orientación Natural. En Orientación Hum.-Soc. corresponde a electiva del Área Humanístico-Social.",
+      "correlativasCursar": [
+        { "materiaId": "gel-cfg-09", "condicion": "regular" },
+        { "tipo": "anyOf", "opciones": ["gel-cfg-10", "gel-cfg-11"], "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10", "gel-cfg-11"],
+          "label": "Otras 2 materias del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "gel-cfg-09", "condicion": "aprobada" },
+        { "tipo": "anyOf", "opciones": ["gel-cfg-10", "gel-cfg-11"], "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10", "gel-cfg-11"],
+          "label": "Otras 2 materias aprobadas del CFG"
+        }
+      ]
+    },
+    {
+      "id": "gel-cfo-19",
+      "codigo": "CFO-19",
+      "nombre": "Electiva CFO 5 (Natural / Hum.-Soc.)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "gel-cfg-09", "condicion": "regular" },
+        { "tipo": "anyOf", "opciones": ["gel-cfg-10", "gel-cfg-11"], "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10", "gel-cfg-11"],
+          "label": "Otras 2 materias del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "gel-cfg-09", "condicion": "aprobada" },
+        { "tipo": "anyOf", "opciones": ["gel-cfg-10", "gel-cfg-11"], "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10", "gel-cfg-11"],
+          "label": "Otras 2 materias aprobadas del CFG"
+        }
+      ]
+    },
+    {
+      "id": "gel-cfo-20",
+      "codigo": "CFO-20",
+      "nombre": "Electiva CFO 6 (Natural / Hum.-Soc.)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "gel-cfg-09", "condicion": "regular" },
+        { "tipo": "anyOf", "opciones": ["gel-cfg-10", "gel-cfg-11"], "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10", "gel-cfg-11"],
+          "label": "Otras 2 materias del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "gel-cfg-09", "condicion": "aprobada" },
+        { "tipo": "anyOf", "opciones": ["gel-cfg-10", "gel-cfg-11"], "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10", "gel-cfg-11"],
+          "label": "Otras 2 materias aprobadas del CFG"
+        }
+      ]
+    },
+    {
+      "id": "gel-cfo-21",
+      "codigo": "CFO-21",
+      "nombre": "Electiva CFO 7 (Natural / Hum.-Soc.)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "gel-cfg-09", "condicion": "regular" },
+        { "tipo": "anyOf", "opciones": ["gel-cfg-10", "gel-cfg-11"], "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10", "gel-cfg-11"],
+          "label": "Otras 2 materias del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "gel-cfg-09", "condicion": "aprobada" },
+        { "tipo": "anyOf", "opciones": ["gel-cfg-10", "gel-cfg-11"], "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10", "gel-cfg-11"],
+          "label": "Otras 2 materias aprobadas del CFG"
+        }
+      ]
+    },
+    {
+      "id": "gel-cfo-22",
+      "codigo": "CFO-22",
+      "nombre": "Electiva CFO 8 (Área Instrumental / Complementaria)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "gel-cfg-09", "condicion": "regular" },
+        { "tipo": "anyOf", "opciones": ["gel-cfg-10", "gel-cfg-11"], "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10", "gel-cfg-11"],
+          "label": "Otras 2 materias del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "gel-cfg-09", "condicion": "aprobada" },
+        { "tipo": "anyOf", "opciones": ["gel-cfg-10", "gel-cfg-11"], "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10", "gel-cfg-11"],
+          "label": "Otras 2 materias aprobadas del CFG"
+        }
+      ]
+    },
+    {
+      "id": "gel-cfo-23",
+      "codigo": "CFO-23",
+      "nombre": "Electiva CFO 9 (Área Instrumental / Complementaria)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "gel-cfg-09", "condicion": "regular" },
+        { "tipo": "anyOf", "opciones": ["gel-cfg-10", "gel-cfg-11"], "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10", "gel-cfg-11"],
+          "label": "Otras 2 materias del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "gel-cfg-09", "condicion": "aprobada" },
+        { "tipo": "anyOf", "opciones": ["gel-cfg-10", "gel-cfg-11"], "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10", "gel-cfg-11"],
+          "label": "Otras 2 materias aprobadas del CFG"
+        }
+      ]
+    },
+    {
+      "id": "gel-cfo-24",
+      "codigo": "CFO-24",
+      "nombre": "Electiva CFO 10 (Área Natural / Hum.-Soc. / Cs. Sociales)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "gel-cfg-09", "condicion": "regular" },
+        { "tipo": "anyOf", "opciones": ["gel-cfg-10", "gel-cfg-11"], "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10", "gel-cfg-11"],
+          "label": "Otras 2 materias del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "gel-cfg-09", "condicion": "aprobada" },
+        { "tipo": "anyOf", "opciones": ["gel-cfg-10", "gel-cfg-11"], "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10", "gel-cfg-11"],
+          "label": "Otras 2 materias aprobadas del CFG"
+        }
+      ]
+    },
+    {
+      "id": "gel-cfo-25",
+      "codigo": "CFO-25",
+      "nombre": "Electiva CFO 11 (Dpto. Geografía o Carreras Afines)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "gel-cfg-09", "condicion": "regular" },
+        { "tipo": "anyOf", "opciones": ["gel-cfg-10", "gel-cfg-11"], "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10", "gel-cfg-11"],
+          "label": "Otras 2 materias del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "gel-cfg-09", "condicion": "aprobada" },
+        { "tipo": "anyOf", "opciones": ["gel-cfg-10", "gel-cfg-11"], "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10", "gel-cfg-11"],
+          "label": "Otras 2 materias aprobadas del CFG"
+        }
+      ]
+    },
+    {
+      "id": "gel-cfo-26",
+      "codigo": "CFO-26",
+      "nombre": "Electiva CFO 12 (Dpto. Geografía o Carreras Afines)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "gel-cfg-09", "condicion": "regular" },
+        { "tipo": "anyOf", "opciones": ["gel-cfg-10", "gel-cfg-11"], "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10", "gel-cfg-11"],
+          "label": "Otras 2 materias del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "gel-cfg-09", "condicion": "aprobada" },
+        { "tipo": "anyOf", "opciones": ["gel-cfg-10", "gel-cfg-11"], "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10", "gel-cfg-11"],
+          "label": "Otras 2 materias aprobadas del CFG"
+        }
+      ]
+    },
+    {
+      "id": "gel-cfo-27",
+      "codigo": "CFO-27",
+      "nombre": "Materia o Seminario CFO 13 (incluye opción PST)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "gel-cfg-09", "condicion": "regular" },
+        { "tipo": "anyOf", "opciones": ["gel-cfg-10", "gel-cfg-11"], "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10", "gel-cfg-11"],
+          "label": "Otras 2 materias del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "gel-cfg-09", "condicion": "aprobada" },
+        { "tipo": "anyOf", "opciones": ["gel-cfg-10", "gel-cfg-11"], "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10", "gel-cfg-11"],
+          "label": "Otras 2 materias aprobadas del CFG"
+        }
+      ]
+    },
+    {
+      "id": "gel-cfo-28",
+      "codigo": "CFO-28",
+      "nombre": "Materia o Seminario CFO 14",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "gel-cfg-09", "condicion": "regular" },
+        { "tipo": "anyOf", "opciones": ["gel-cfg-10", "gel-cfg-11"], "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10", "gel-cfg-11"],
+          "label": "Otras 2 materias del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "gel-cfg-09", "condicion": "aprobada" },
+        { "tipo": "anyOf", "opciones": ["gel-cfg-10", "gel-cfg-11"], "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10", "gel-cfg-11"],
+          "label": "Otras 2 materias aprobadas del CFG"
+        }
+      ]
+    },
+    {
+      "id": "gel-cfo-29",
+      "codigo": "CFO-29",
+      "nombre": "Materia o Seminario CFO 15",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "gel-cfg-09", "condicion": "regular" },
+        { "tipo": "anyOf", "opciones": ["gel-cfg-10", "gel-cfg-11"], "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10", "gel-cfg-11"],
+          "label": "Otras 2 materias del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "gel-cfg-09", "condicion": "aprobada" },
+        { "tipo": "anyOf", "opciones": ["gel-cfg-10", "gel-cfg-11"], "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["gel-cfg-09", "gel-cfg-10", "gel-cfg-11"],
+          "label": "Otras 2 materias aprobadas del CFG"
+        }
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 15,
+      "descripcion": "Orientación Natural: 4 obligatorias + 11 electivas (3 Natural, 3 Hum-Soc, 2 Instrumental, 3 Dpto. Geografía). Orientación Humanístico-Social: 15 electivas/seminarios (5 Hum-Soc, 3 Dpto. Geografía, 1 Natural, 1 Instrumental, 2 Historia/Antropología y 3 Economía/Sociología/Cs. Política).",
+      "sugeridas": [
+        { "id": "gel-opt-hidro", "nombre": "Hidrografía (Área Natural)" },
+        { "id": "gel-opt-geo-fis-arg", "nombre": "Geografía Física Argentina (Área Natural)" },
+        { "id": "gel-opt-ambiental", "nombre": "Geografía Ambiental (Área Natural)" },
+        { "id": "gel-opt-latam", "nombre": "Geografía Social Latinoamericana (Área Hum.-Soc.)" },
+        { "id": "gel-opt-soc-arg", "nombre": "Geografía Social Argentina (Área Hum.-Soc.)" },
+        { "id": "gel-opt-econ-arg", "nombre": "Geografía Económica Argentina (Área Hum.-Soc.)" },
+        { "id": "gel-opt-urbana", "nombre": "Geografía Urbana (Área Hum.-Soc.)" },
+        { "id": "gel-opt-rural", "nombre": "Geografía Rural (Área Hum.-Soc.)" },
+        { "id": "gel-opt-politica", "nombre": "Geografía Política (Área Hum.-Soc.)" },
+        { "id": "gel-opt-sig", "nombre": "Sistemas de Información Geográfica (Área Instrumental)" },
+        { "id": "gel-opt-teledet", "nombre": "Teledetección y Procesamiento Digital de Imágenes (Área Instrumental)" },
+        { "id": "gel-opt-cuanti", "nombre": "Métodos Cuantitativos en Geografía (Área Instrumental)" }
+      ]
+    },
+    "seminarios": {
+      "requeridosCantidad": 1,
+      "descripcion": "Al menos 1 seminario PST obligatorio (Res. CD 3155/2016), además de los seminarios del Ciclo de Graduación según la modalidad elegida."
+    },
+    "idiomas": [
+      {
+        "id": "gel-idioma-anglo",
+        "idioma": "Idioma Anglosajón (Inglés o Alemán)",
+        "nivelExigido": "Niveles 1, 2 y 3 (192 hs totales)",
+        "descripcion": "Nivel 2 requiere Nivel 1; Nivel 3 requiere Nivel 2."
+      },
+      {
+        "id": "gel-idioma-latino",
+        "idioma": "Idioma Latino (Francés, Italiano o Portugués)",
+        "nivelExigido": "Niveles 1, 2 y 3 (192 hs totales)",
+        "descripcion": "Nivel 2 requiere Nivel 1; Nivel 3 requiere Nivel 2."
+      }
+    ],
+    "otrosRequisitos": [
+      {
+        "id": "gel-graduacion",
+        "tipo": "tesis",
+        "nombre": "Ciclo de Graduación (3 modalidades a elección)",
+        "descripcion": "Opción a) 3 seminarios (192 hs); Opción b) Seminario de Diseño de Investigación + Tesis de Licenciatura (314 hs); Opción c) Seminario de Diseño de Investigación + 200 hs de práctica en proyecto de investigación (264 hs)."
+      },
+      {
+        "id": "gel-pst",
+        "tipo": "practica",
+        "nombre": "Seminario PST obligatorio (Res. CD 3155/2016)",
+        "descripcion": "Prácticas Socioeducativas Territorializadas acreditadas dentro del CFO."
+      }
+    ]
+  }
+}

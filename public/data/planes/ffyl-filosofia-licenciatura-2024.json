@@ -1,0 +1,597 @@
+{
+  "schemaVersion": 1,
+  "id": "ffyl-filosofia-licenciatura-2024",
+  "facultad": "Facultad de Filosofía y Letras",
+  "facultadSigla": "FFyL",
+  "carrera": "Licenciatura en Filosofía (y Bachiller Universitario)",
+  "planNombre": "Plan 2017 (Modif. 2024)",
+  "anioPlan": 2024,
+  "esEjemplo": false,
+  "fuenteOficial": "RESCS-2024-1508-E-UBA-REC / ACS-2024-286-UBA-SG#REC",
+  "ultimaActualizacion": "2026-12-07",
+  "notasPlan": "Duración estimada: 6 años (3162 horas reloj totales, incluye 250 hs de Tesis). Incluye título intermedio de Bachiller Universitario en Filosofía, 3 a 5 seminarios dentro del CFO (con al menos 1 seminario PST Res. CD 3155/2016) e Idioma Sajón y Latino (Elemental, Medio y Superior).",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "fil-cbc-01",
+      "codigo": "CBC-01",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "fil-cbc-02",
+      "codigo": "CBC-02",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "fil-cbc-03",
+      "codigo": "CBC-03",
+      "nombre": "Filosofía",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "fil-cbc-04",
+      "codigo": "CBC-04",
+      "nombre": "Electiva 1 (CBC)",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "opciones": [
+        "Psicología",
+        "Sociología",
+        "Antropología",
+        "Economía",
+        "Principios Generales del Derecho Privado",
+        "Ciencia Política",
+        "Semiología",
+        "Matemática",
+        "Matemática (Agronomía)",
+        "Álgebra A",
+        "Análisis Matemático A",
+        "Física",
+        "Química",
+        "Biología"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "fil-cbc-05",
+      "codigo": "CBC-05",
+      "nombre": "Electiva 2 (CBC)",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "opciones": [
+        "Psicología",
+        "Sociología",
+        "Antropología",
+        "Economía",
+        "Principios Generales del Derecho Privado",
+        "Ciencia Política",
+        "Semiología",
+        "Matemática",
+        "Matemática (Agronomía)",
+        "Álgebra A",
+        "Análisis Matemático A",
+        "Física",
+        "Química",
+        "Biología"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "fil-cbc-06",
+      "codigo": "CBC-06",
+      "nombre": "Electiva 3 (CBC)",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "opciones": [
+        "Psicología",
+        "Sociología",
+        "Antropología",
+        "Economía",
+        "Principios Generales del Derecho Privado",
+        "Ciencia Política",
+        "Semiología",
+        "Matemática",
+        "Matemática (Agronomía)",
+        "Álgebra A",
+        "Análisis Matemático A",
+        "Física",
+        "Química",
+        "Biología"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "fil-cfg-07",
+      "codigo": "CFG-07",
+      "nombre": "Historia de la Filosofía Antigua",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG) — Tramo Básico",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "fil-cfg-08",
+      "codigo": "CFG-08",
+      "nombre": "Historia de la Filosofía Medieval",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG) — Tramo Básico",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "fil-cfg-09",
+      "codigo": "CFG-09",
+      "nombre": "Historia de la Filosofía Moderna",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG) — Tramo Básico",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "fil-cfg-10",
+      "codigo": "CFG-10",
+      "nombre": "Filosofía Contemporánea",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG) — Tramo Básico",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "fil-cfg-11",
+      "codigo": "CFG-11",
+      "nombre": "Lógica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG) — Tramo Básico",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "fil-cfg-12",
+      "codigo": "CFG-12",
+      "nombre": "Ética",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG) — Tramo Básico",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "fil-cfg-13",
+      "codigo": "CFG-13",
+      "nombre": "Pensamiento Argentino y Latinoamericano",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG) — Tramo Básico",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "fil-cfg-14",
+      "codigo": "CFG-14",
+      "nombre": "Metafísica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG) — Tramo Básico",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "fil-cfg-15",
+      "codigo": "CFG-15",
+      "nombre": "Gnoseología",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG) — Tramo Básico",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "fil-cfg-16",
+      "codigo": "CFG-16",
+      "nombre": "Filosofía de las Ciencias",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG) — Tramo Básico",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "fil-cfg-17",
+      "codigo": "CFG-17",
+      "nombre": "Filosofía Política",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG) — Tramo Básico",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "fil-cfg-18",
+      "codigo": "CFG-18",
+      "nombre": "Electiva 1 (CFG)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG) — Tramo Electivo",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "opciones": [
+        "Antropología Filosófica",
+        "Estética",
+        "Filosofía de la Historia",
+        "Filosofía del Lenguaje",
+        "Filosofía del Derecho",
+        "Fundamentos de la Filosofía",
+        "Griego Filosófico I",
+        "Griego Filosófico II (requiere Griego Filosófico I)",
+        "Latín Filosófico I",
+        "Latín Filosófico II (requiere Latín Filosófico I)"
+      ],
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "fil-cfg-19",
+      "codigo": "CFG-19",
+      "nombre": "Electiva 2 (CFG)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG) — Tramo Electivo",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "opciones": [
+        "Antropología Filosófica",
+        "Estética",
+        "Filosofía de la Historia",
+        "Filosofía del Lenguaje",
+        "Filosofía del Derecho",
+        "Fundamentos de la Filosofía",
+        "Griego Filosófico I",
+        "Griego Filosófico II (requiere Griego Filosófico I)",
+        "Latín Filosófico I",
+        "Latín Filosófico II (requiere Latín Filosófico I)"
+      ],
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "fil-cfg-20",
+      "codigo": "CFG-20",
+      "nombre": "Electiva 3 (CFG)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG) — Tramo Electivo",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "opciones": [
+        "Antropología Filosófica",
+        "Estética",
+        "Filosofía de la Historia",
+        "Filosofía del Lenguaje",
+        "Filosofía del Derecho",
+        "Fundamentos de la Filosofía",
+        "Griego Filosófico I",
+        "Griego Filosófico II (requiere Griego Filosófico I)",
+        "Latín Filosófico I",
+        "Latín Filosófico II (requiere Latín Filosófico I)"
+      ],
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "fil-cfo-21",
+      "codigo": "CFO-21",
+      "nombre": "Materia de Orientación I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "descripcion": "Elegir orientación: Tradición Filosófica, Filosofía Teórica, Filosofía Práctica u Orientación Propia.",
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 4,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG) — Tramo Básico",
+          "label": "4 materias regularizadas del Tramo Básico (CFG)"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "fil-cfo-22",
+      "codigo": "CFO-22",
+      "nombre": "Materia de Orientación II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 4,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG) — Tramo Básico",
+          "label": "4 materias regularizadas del Tramo Básico (CFG)"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "fil-cfo-23",
+      "codigo": "CFO-23",
+      "nombre": "Materia de Orientación III",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 4,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG) — Tramo Básico",
+          "label": "4 materias regularizadas del Tramo Básico (CFG)"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "fil-cfo-24",
+      "codigo": "CFO-24",
+      "nombre": "Materia de Orientación IV",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 4,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG) — Tramo Básico",
+          "label": "4 materias regularizadas del Tramo Básico (CFG)"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "fil-cfo-25",
+      "codigo": "CFO-25",
+      "nombre": "Electiva u Optativa I (CFO)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "descripcion": "Dentro de las 10 instancias del CFO deben incluirse 3 a 5 seminarios del Dpto. de Filosofía (incluyendo al menos 1 seminario PST).",
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 4,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG) — Tramo Básico",
+          "label": "4 materias regularizadas del Tramo Básico (CFG)"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "fil-cfo-26",
+      "codigo": "CFO-26",
+      "nombre": "Electiva u Optativa II (CFO)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 4,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG) — Tramo Básico",
+          "label": "4 materias regularizadas del Tramo Básico (CFG)"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "fil-cfo-27",
+      "codigo": "CFO-27",
+      "nombre": "Electiva u Optativa III (CFO)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 4,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG) — Tramo Básico",
+          "label": "4 materias regularizadas del Tramo Básico (CFG)"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "fil-cfo-28",
+      "codigo": "CFO-28",
+      "nombre": "Electiva u Optativa IV (CFO)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 4,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG) — Tramo Básico",
+          "label": "4 materias regularizadas del Tramo Básico (CFG)"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "fil-cfo-29",
+      "codigo": "CFO-29",
+      "nombre": "Electiva u Optativa V (CFO)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 4,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG) — Tramo Básico",
+          "label": "4 materias regularizadas del Tramo Básico (CFG)"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "fil-cfo-30",
+      "codigo": "CFO-30",
+      "nombre": "Electiva u Optativa VI (CFO)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 4,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG) — Tramo Básico",
+          "label": "4 materias regularizadas del Tramo Básico (CFG)"
+        }
+      ],
+      "correlativasFinal": []
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 13,
+      "descripcion": "3 electivas en CFG y 10 espacios en CFO (4 materias de orientación + 6 electivas/optativas; hasta 2 de otras carreras FFyL/UBA)."
+    },
+    "seminarios": {
+      "requeridosCantidad": 3,
+      "descripcion": "De 3 a 5 seminarios del Dpto. de Filosofía dentro del CFO (incluye al menos 1 seminario PST obligatorio, Res. CD 3155/2016)."
+    },
+    "idiomas": [
+      {
+        "id": "fil-idioma-sajon",
+        "idioma": "Idioma Sajón (Inglés / Alemán)",
+        "nivelExigido": "Elemental, Medio y Superior (192 hs totales)",
+        "descripcion": "Nivel Elemental requiere CBC completo aprobado."
+      },
+      {
+        "id": "fil-idioma-latino",
+        "idioma": "Idioma Latino (Francés / Italiano / Portugués)",
+        "nivelExigido": "Elemental, Medio y Superior (192 hs totales)",
+        "descripcion": "Nivel Elemental requiere CBC completo aprobado."
+      }
+    ],
+    "otrosRequisitos": [
+      {
+        "id": "fil-bachiller",
+        "tipo": "otro",
+        "nombre": "Título intermedio: Bachiller Universitario en Filosofía",
+        "descripcion": "CBC completo + 6 CFG (Antigua, Medieval, Moderna, Pensamiento Arg. y Lat., Lógica, Fil. Contemporánea) + 1 seminario + 6 materias de lista c + 1 materia libre Dpto. Fil. (no seminario)."
+      },
+      {
+        "id": "fil-tesis",
+        "tipo": "tesis",
+        "nombre": "Tesis de Licenciatura",
+        "descripcion": "250 horas de trabajo autónomo con defensa pública ante jurado.",
+        "valorObjetivo": 250,
+        "unidad": "hs"
+      },
+      {
+        "id": "fil-pst",
+        "tipo": "practica",
+        "nombre": "Seminario PST (Prácticas Socioeducativas Territorializadas)",
+        "descripcion": "Al menos 1 seminario PST obligatorio (Res. CD 3155/2016) acreditado en el CFO."
+      }
+    ]
+  }
+}

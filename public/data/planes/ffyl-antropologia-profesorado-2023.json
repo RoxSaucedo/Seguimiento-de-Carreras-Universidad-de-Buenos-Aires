@@ -1,0 +1,753 @@
+{
+  "schemaVersion": 1,
+  "id": "ffyl-antropologia-profesorado-2023",
+  "facultad": "Facultad de Filosofía y Letras",
+  "facultadSigla": "FFyL",
+  "carrera": "Profesorado de Enseñanza Secundaria y Superior en Ciencias Antropológicas",
+  "planNombre": "Plan 2023 (RESCS-2023-1298)",
+  "anioPlan": 2023,
+  "esEjemplo": false,
+  "fuenteOficial": "RESCS-2023-1298-E-UBA-REC / ACS-2023-328-UBA-SG#REC — FFyL UBA",
+  "ultimaActualizacion": "2026-12-07",
+  "notasPlan": "Duración teórica: 6 años (3328 horas reloj totales). Estructura: CBC (6 materias, 384 hs), Ciclo de Formación General / CFG (19 espacios: 13 obligatorias, 5 electivas de orientación y 1 seminario PST, 1792 hs), Ciclo de Formación Específica / CFE (6 espacios: 2 electivas de Cs. de la Educación, Seminario ESI, Didáctica General anual, Didáctica Especial y Prácticas de la Enseñanza anual y Experiencias Socioeducativas Situadas, 768 hs) e Idiomas (Sajón y Latino, 3 niveles c/u, 384 hs). Las correlatividades entre Didáctica General y Didáctica Especial se rigen adicionalmente por la Res. (CD) N° 2588/2021.",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "antp-cbc-01",
+      "codigo": "CBC-01",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "antp-cbc-02",
+      "codigo": "CBC-02",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "antp-cbc-03",
+      "codigo": "CBC-03",
+      "nombre": "Antropología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "antp-cbc-04",
+      "codigo": "CBC-04",
+      "nombre": "Filosofía",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "antp-cbc-05",
+      "codigo": "CBC-05",
+      "nombre": "Electiva 1 (CBC)",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "opciones": [
+        "Semiología",
+        "Economía",
+        "Sociología",
+        "Psicología"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "antp-cbc-06",
+      "codigo": "CBC-06",
+      "nombre": "Electiva 2 (CBC)",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "opciones": [
+        "Semiología",
+        "Economía",
+        "Sociología",
+        "Psicología"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "antp-cfg-07",
+      "codigo": "CFG-07",
+      "nombre": "Epistemología de las Ciencias Sociales",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }]
+    },
+    {
+      "id": "antp-cfg-08",
+      "codigo": "CFG-08",
+      "nombre": "Historia y Teoría de la Antropología I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }]
+    },
+    {
+      "id": "antp-cfg-09",
+      "codigo": "CFG-09",
+      "nombre": "Historia y Teoría de la Antropología II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }]
+    },
+    {
+      "id": "antp-cfg-10",
+      "codigo": "CFG-10",
+      "nombre": "Problemas de Antropología Social y Política",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }]
+    },
+    {
+      "id": "antp-cfg-11",
+      "codigo": "CFG-11",
+      "nombre": "Problemas de Antropología Económica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }]
+    },
+    {
+      "id": "antp-cfg-12",
+      "codigo": "CFG-12",
+      "nombre": "Problemas de Antropología Simbólica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }]
+    },
+    {
+      "id": "antp-cfg-13",
+      "codigo": "CFG-13",
+      "nombre": "Antropología Biológica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 3,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }]
+    },
+    {
+      "id": "antp-cfg-14",
+      "codigo": "CFG-14",
+      "nombre": "Introducción a la Arqueología",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 3,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }]
+    },
+    {
+      "id": "antp-cfg-15",
+      "codigo": "CFG-15",
+      "nombre": "Arqueología, Legislación y Comunidad",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 3,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC aprobado" }]
+    },
+    {
+      "id": "antp-cfg-16",
+      "codigo": "CFG-16",
+      "nombre": "América en Contexto",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 3,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 5,
+          "condicion": "regular",
+          "materiaIds": ["antp-cfg-07", "antp-cfg-08", "antp-cfg-09", "antp-cfg-10", "antp-cfg-11", "antp-cfg-12", "antp-cfg-13", "antp-cfg-14", "antp-cfg-15"],
+          "label": "5 materias cursadas de la N° 7 a la N° 15 del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 5,
+          "condicion": "aprobada",
+          "materiaIds": ["antp-cfg-07", "antp-cfg-08", "antp-cfg-09", "antp-cfg-10", "antp-cfg-11", "antp-cfg-12", "antp-cfg-13", "antp-cfg-14", "antp-cfg-15"],
+          "label": "5 materias aprobadas de la N° 7 a la N° 15 del CFG"
+        }
+      ]
+    },
+    {
+      "id": "antp-cfg-17",
+      "codigo": "CFG-17",
+      "nombre": "Metodología de la Investigación Antropológica en Educación",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 5,
+          "condicion": "regular",
+          "materiaIds": ["antp-cfg-07", "antp-cfg-08", "antp-cfg-09", "antp-cfg-10", "antp-cfg-11", "antp-cfg-12", "antp-cfg-13", "antp-cfg-14", "antp-cfg-15"],
+          "label": "5 materias cursadas de la N° 7 a la N° 15 del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 5,
+          "condicion": "aprobada",
+          "materiaIds": ["antp-cfg-07", "antp-cfg-08", "antp-cfg-09", "antp-cfg-10", "antp-cfg-11", "antp-cfg-12", "antp-cfg-13", "antp-cfg-14", "antp-cfg-15"],
+          "label": "5 materias aprobadas de la N° 7 a la N° 15 del CFG"
+        }
+      ]
+    },
+    {
+      "id": "antp-cfg-18",
+      "codigo": "CFG-18",
+      "nombre": "Electiva de Orientación Sociocultural o Arqueología 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "opciones": [
+        "Sociocultural: Sociedades, Culturas y Estados en América Prehispánica y Colonial",
+        "Sociocultural: Antropología Lingüística",
+        "Sociocultural: Procesos Culturales, Folklore y Prácticas Subalternas",
+        "Sociocultural: Teoría Social",
+        "Sociocultural: Teorías de la Subjetividad",
+        "Sociocultural: Pueblos Indígenas Americanos",
+        "Arqueología: Arqueología Americana y Argentina I",
+        "Arqueología: Arqueología Americana y Argentina II",
+        "Arqueología: Arqueología Argentina",
+        "Arqueología: Arqueología de África, Eurasia y Oceanía",
+        "Arqueología: Metodología y Técnicas de la Investigación Arqueológica",
+        "Arqueología: Geología para Arqueólogos",
+        "Arqueología: Materiales Arqueológicos y sus Tecnologías"
+      ],
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 5,
+          "condicion": "regular",
+          "materiaIds": ["antp-cfg-07", "antp-cfg-08", "antp-cfg-09", "antp-cfg-10", "antp-cfg-11", "antp-cfg-12", "antp-cfg-13", "antp-cfg-14", "antp-cfg-15"],
+          "label": "5 materias cursadas de la N° 7 a la N° 15 del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 5,
+          "condicion": "aprobada",
+          "materiaIds": ["antp-cfg-07", "antp-cfg-08", "antp-cfg-09", "antp-cfg-10", "antp-cfg-11", "antp-cfg-12", "antp-cfg-13", "antp-cfg-14", "antp-cfg-15"],
+          "label": "5 materias aprobadas de la N° 7 a la N° 15 del CFG"
+        }
+      ]
+    },
+    {
+      "id": "antp-cfg-19",
+      "codigo": "CFG-19",
+      "nombre": "Electiva de Orientación Sociocultural o Arqueología 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 5,
+          "condicion": "regular",
+          "materiaIds": ["antp-cfg-07", "antp-cfg-08", "antp-cfg-09", "antp-cfg-10", "antp-cfg-11", "antp-cfg-12", "antp-cfg-13", "antp-cfg-14", "antp-cfg-15"],
+          "label": "5 materias cursadas de la N° 7 a la N° 15 del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 5,
+          "condicion": "aprobada",
+          "materiaIds": ["antp-cfg-07", "antp-cfg-08", "antp-cfg-09", "antp-cfg-10", "antp-cfg-11", "antp-cfg-12", "antp-cfg-13", "antp-cfg-14", "antp-cfg-15"],
+          "label": "5 materias aprobadas de la N° 7 a la N° 15 del CFG"
+        }
+      ]
+    },
+    {
+      "id": "antp-cfg-20",
+      "codigo": "CFG-20",
+      "nombre": "Electiva de Orientación Sociocultural o Arqueología 3",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 5,
+          "condicion": "regular",
+          "materiaIds": ["antp-cfg-07", "antp-cfg-08", "antp-cfg-09", "antp-cfg-10", "antp-cfg-11", "antp-cfg-12", "antp-cfg-13", "antp-cfg-14", "antp-cfg-15"],
+          "label": "5 materias cursadas de la N° 7 a la N° 15 del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 5,
+          "condicion": "aprobada",
+          "materiaIds": ["antp-cfg-07", "antp-cfg-08", "antp-cfg-09", "antp-cfg-10", "antp-cfg-11", "antp-cfg-12", "antp-cfg-13", "antp-cfg-14", "antp-cfg-15"],
+          "label": "5 materias aprobadas de la N° 7 a la N° 15 del CFG"
+        }
+      ]
+    },
+    {
+      "id": "antp-cfg-21",
+      "codigo": "CFG-21",
+      "nombre": "Electiva de Orientación Sociocultural o Arqueología 4",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 5,
+          "condicion": "regular",
+          "materiaIds": ["antp-cfg-07", "antp-cfg-08", "antp-cfg-09", "antp-cfg-10", "antp-cfg-11", "antp-cfg-12", "antp-cfg-13", "antp-cfg-14", "antp-cfg-15"],
+          "label": "5 materias cursadas de la N° 7 a la N° 15 del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 5,
+          "condicion": "aprobada",
+          "materiaIds": ["antp-cfg-07", "antp-cfg-08", "antp-cfg-09", "antp-cfg-10", "antp-cfg-11", "antp-cfg-12", "antp-cfg-13", "antp-cfg-14", "antp-cfg-15"],
+          "label": "5 materias aprobadas de la N° 7 a la N° 15 del CFG"
+        }
+      ]
+    },
+    {
+      "id": "antp-cfg-22",
+      "codigo": "CFG-22",
+      "nombre": "Electiva de Orientación Sociocultural o Arqueología 5",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 5,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 5,
+          "condicion": "regular",
+          "materiaIds": ["antp-cfg-07", "antp-cfg-08", "antp-cfg-09", "antp-cfg-10", "antp-cfg-11", "antp-cfg-12", "antp-cfg-13", "antp-cfg-14", "antp-cfg-15"],
+          "label": "5 materias cursadas de la N° 7 a la N° 15 del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 5,
+          "condicion": "aprobada",
+          "materiaIds": ["antp-cfg-07", "antp-cfg-08", "antp-cfg-09", "antp-cfg-10", "antp-cfg-11", "antp-cfg-12", "antp-cfg-13", "antp-cfg-14", "antp-cfg-15"],
+          "label": "5 materias aprobadas de la N° 7 a la N° 15 del CFG"
+        }
+      ]
+    },
+    {
+      "id": "antp-cfg-23",
+      "codigo": "CFG-23",
+      "nombre": "Antropología y Conocimiento",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 5,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 10,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["antp-cfg-25"],
+          "label": "10 materias cursadas del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 10,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["antp-cfg-25"],
+          "label": "10 materias aprobadas del CFG"
+        }
+      ]
+    },
+    {
+      "id": "antp-cfg-24",
+      "codigo": "CFG-24",
+      "nombre": "Antropología y Educación",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 5,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 10,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["antp-cfg-25"],
+          "label": "10 materias cursadas del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 10,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["antp-cfg-25"],
+          "label": "10 materias aprobadas del CFG"
+        }
+      ]
+    },
+    {
+      "id": "antp-cfg-25",
+      "codigo": "CFG-25",
+      "nombre": "Seminario PST (Prácticas Socioeducativas Territorializadas)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "descripcion": "Requisito de graduación: aprobar al menos 1 Seminario PST.",
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "antp-cfe-26",
+      "codigo": "CFE-26",
+      "nombre": "Materia del Departamento de Ciencias de la Educación 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE)",
+      "anioSugerido": 5,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "opciones": [
+        "Historia Social General de la Educación",
+        "Historia de la Educación Argentina",
+        "Política Educacional",
+        "Sociología de la Educación"
+      ],
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 10,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["antp-cfg-25"],
+          "label": "10 materias cursadas del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 10,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["antp-cfg-25"],
+          "label": "10 materias aprobadas del CFG"
+        }
+      ]
+    },
+    {
+      "id": "antp-cfe-27",
+      "codigo": "CFE-27",
+      "nombre": "Materia del Departamento de Ciencias de la Educación 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE)",
+      "anioSugerido": 5,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "opciones": [
+        "Historia Social General de la Educación",
+        "Historia de la Educación Argentina",
+        "Política Educacional",
+        "Sociología de la Educación"
+      ],
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 10,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["antp-cfg-25"],
+          "label": "10 materias cursadas del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 10,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["antp-cfg-25"],
+          "label": "10 materias aprobadas del CFG"
+        }
+      ]
+    },
+    {
+      "id": "antp-cfe-28",
+      "codigo": "CFE-28",
+      "nombre": "Seminario de Educación Sexual Integral",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE)",
+      "anioSugerido": 5,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 10,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["antp-cfg-25"],
+          "label": "10 materias cursadas del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 10,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["antp-cfg-25"],
+          "label": "10 materias aprobadas del CFG"
+        }
+      ]
+    },
+    {
+      "id": "antp-cfe-29",
+      "codigo": "CFE-29",
+      "nombre": "Didáctica General (Anual)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE)",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 192,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 10,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["antp-cfg-25"],
+          "label": "10 materias cursadas del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 10,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["antp-cfg-25"],
+          "label": "10 materias aprobadas del CFG"
+        }
+      ]
+    },
+    {
+      "id": "antp-cfe-30",
+      "codigo": "CFE-30",
+      "nombre": "Didáctica Especial y Prácticas de la Enseñanza (Anual)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE)",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 7,
+      "cargaHorariaTotal": 224,
+      "esObligatoria": true,
+      "descripcion": "Correlatividades con Didáctica General reguladas adicionalmente por Res. (CD) N° 2588/2021.",
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 10,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["antp-cfg-25"],
+          "label": "10 materias cursadas del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 10,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["antp-cfg-25"],
+          "label": "10 materias aprobadas del CFG"
+        }
+      ]
+    },
+    {
+      "id": "antp-cfe-31",
+      "codigo": "CFE-31",
+      "nombre": "Experiencias Socioeducativas Situadas",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE)",
+      "anioSugerido": 6,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 10,
+          "condicion": "regular",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["antp-cfg-25"],
+          "label": "10 materias cursadas del CFG"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 10,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo de Formación General (CFG)",
+          "excludeIds": ["antp-cfg-25"],
+          "label": "10 materias aprobadas del CFG"
+        }
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 7,
+      "descripcion": "5 electivas de orientación Antropología Sociocultural o Arqueología (CFG-18 a CFG-22) y 2 electivas del Departamento de Ciencias de la Educación (CFE-26 y CFE-27)."
+    },
+    "seminarios": {
+      "requeridosCantidad": 2,
+      "descripcion": "Seminario PST (CFG-25, 64 hs) y Seminario de Educación Sexual Integral (CFE-28, 64 hs)."
+    },
+    "idiomas": [
+      {
+        "id": "antp-idioma-sajon",
+        "idioma": "Idioma Sajón",
+        "nivelExigido": "Elemental, Medio y Superior (192 hs)",
+        "descripcion": "Uno de los dos idiomas puede acreditarse mediante lengua originaria con certificación institucional (según disponga el CD) o 3 niveles de Griego o Latín."
+      },
+      {
+        "id": "antp-idioma-latino",
+        "idioma": "Idioma Latino",
+        "nivelExigido": "Elemental, Medio y Superior (192 hs)",
+        "descripcion": "Tres niveles aprobados (Elemental, Medio y Superior)."
+      }
+    ],
+    "otrosRequisitos": [
+      {
+        "id": "antp-pst",
+        "tipo": "practica",
+        "nombre": "Seminario de Prácticas Socioeducativas Territorializadas (PST)",
+        "descripcion": "Aprobación obligatoria de un (1) Seminario PST (CFG-25)."
+      }
+    ]
+  }
+}

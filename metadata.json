@@ -1,0 +1,6 @@
+{
+  "name": "UBA Curriculum Tracker",
+  "description": "Seguidor modular de avance académico, correlatividades y requisitos complementarios para carreras de la Universidad de Buenos Aires.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

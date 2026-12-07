@@ -1,0 +1,472 @@
+{
+  "schemaVersion": 1,
+  "id": "fd-caligrafo-publico-2015",
+  "facultad": "Facultad de Derecho",
+  "facultadSigla": "FD",
+  "carrera": "Calígrafo Público",
+  "planNombre": "Plan 2015 (Cuadro de Correlatividades 2017)",
+  "anioPlan": 2015,
+  "esEjemplo": false,
+  "fuenteOficial": "Plan de Estudio 2015 y Cuadro de Correlatividades — Facultad de Derecho UBA",
+  "ultimaActualizacion": "2026-12-07",
+  "notasPlan": "Duración estimada: 3 años en Facultad (25 asignaturas: 14 cuatrimestrales y 11 anuales) más Ciclo Básico Común (3 asignaturas cuatrimestrales). Para inscribirse en la Facultad se exige tener aprobadas las 3 materias del CBC. Modalidad presencial exclusivamente.",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "aprobada",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "cal-cbc-01",
+      "codigo": "CBC-01",
+      "nombre": "Principios Generales del Derecho Latinoamericano",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "descripcion": "En el CBC actual puede acreditarse mediante su denominación equivalente vigente (Principios Generales de Derecho Privado).",
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "cal-cbc-02",
+      "codigo": "CBC-02",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "cal-cbc-03",
+      "codigo": "CBC-03",
+      "nombre": "Trabajo y Sociedad",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "cal-esp-01",
+      "codigo": "CAL-01",
+      "nombre": "Fotografía Pericial I",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Calígrafo Público",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "cal-esp-02",
+      "codigo": "CAL-02",
+      "nombre": "Técnica Profesional I",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Calígrafo Público",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "cal-esp-03",
+      "codigo": "CAL-03",
+      "nombre": "Elementos de Derecho Privado I",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Calígrafo Público",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "cal-jur-04",
+      "codigo": "JUR-04",
+      "nombre": "Elementos de Derecho Constitucional",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Comunes a la Carrera de Abogacía",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "cal-esp-05",
+      "codigo": "CAL-05",
+      "nombre": "Caligrafía I",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Calígrafo Público",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "cal-esp-06",
+      "codigo": "CAL-06",
+      "nombre": "Física Aplicada",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Calígrafo Público",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "cal-esp-07",
+      "codigo": "CAL-07",
+      "nombre": "Dibujo Lineal",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Calígrafo Público",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }
+      ]
+    },
+    {
+      "id": "cal-esp-08",
+      "codigo": "CAL-08",
+      "nombre": "Fotografía Pericial II",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Calígrafo Público",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "cal-esp-01", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cal-esp-01", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cal-esp-09",
+      "codigo": "CAL-09",
+      "nombre": "Escrituras Mecanográficas, Artes Gráficas e Impresiones",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Calígrafo Público",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Anual",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "cal-esp-01", "condicion": "aprobada" },
+        { "materiaId": "cal-esp-02", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cal-esp-01", "condicion": "aprobada" },
+        { "materiaId": "cal-esp-02", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cal-esp-10",
+      "codigo": "CAL-10",
+      "nombre": "Técnica Profesional II",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Calígrafo Público",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Anual",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "cal-esp-02", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cal-esp-02", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cal-esp-11",
+      "codigo": "CAL-11",
+      "nombre": "Inglés I",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Calígrafo Público",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Anual",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "cal-esp-02", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cal-esp-02", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cal-jur-12",
+      "codigo": "JUR-12",
+      "nombre": "Elementos de Derecho Procesal Civil y Comercial",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Comunes a la Carrera de Abogacía",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "cal-esp-03", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cal-esp-03", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cal-esp-13",
+      "codigo": "CAL-13",
+      "nombre": "Elementos de Derecho Privado II",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Calígrafo Público",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "cal-esp-03", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cal-esp-03", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cal-jur-14",
+      "codigo": "JUR-14",
+      "nombre": "Elementos de Derecho Penal y Procesal Penal",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Comunes a la Carrera de Abogacía",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Anual",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "cal-jur-04", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cal-jur-04", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cal-esp-15",
+      "codigo": "CAL-15",
+      "nombre": "Caligrafía II",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Calígrafo Público",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Anual",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "cal-esp-05", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cal-esp-05", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cal-esp-16",
+      "codigo": "CAL-16",
+      "nombre": "Química Aplicada",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Calígrafo Público",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Anual",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "cal-esp-06", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cal-esp-06", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cal-esp-17",
+      "codigo": "CAL-17",
+      "nombre": "Dibujo Ornamental",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Calígrafo Público",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "cal-esp-07", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cal-esp-07", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cal-esp-18",
+      "codigo": "CAL-18",
+      "nombre": "Técnica Profesional III",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Calígrafo Público",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "Anual",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "cal-esp-10", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cal-esp-10", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cal-esp-19",
+      "codigo": "CAL-19",
+      "nombre": "Inglés II",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Calígrafo Público",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "Anual",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "cal-esp-11", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cal-esp-11", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cal-esp-20",
+      "codigo": "CAL-20",
+      "nombre": "Caligrafía III",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Calígrafo Público",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "Anual",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "cal-esp-15", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cal-esp-15", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cal-esp-21",
+      "codigo": "CAL-21",
+      "nombre": "Deontología Pericial",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Calígrafo Público",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "cal-jur-12", "condicion": "aprobada" },
+        { "materiaId": "cal-jur-14", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cal-jur-12", "condicion": "aprobada" },
+        { "materiaId": "cal-jur-14", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cal-esp-22",
+      "codigo": "CAL-22",
+      "nombre": "Procedimientos Periciales",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Calígrafo Público",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "Anual",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "cal-esp-10", "condicion": "aprobada" },
+        { "materiaId": "cal-esp-21", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cal-esp-10", "condicion": "aprobada" },
+        { "materiaId": "cal-esp-21", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cal-esp-23",
+      "codigo": "CAL-23",
+      "nombre": "Informática Aplicada",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Calígrafo Público",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "Anual",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "cal-esp-09", "condicion": "aprobada" },
+        { "materiaId": "cal-esp-21", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cal-esp-09", "condicion": "aprobada" },
+        { "materiaId": "cal-esp-21", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cal-esp-24",
+      "codigo": "CAL-24",
+      "nombre": "Grafopatología",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Calígrafo Público",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "cal-esp-21", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cal-esp-21", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cal-esp-25",
+      "codigo": "CAL-25",
+      "nombre": "Psicología Jurídica",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Específicas de Calígrafo Público",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "Cuatrimestral",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "cal-esp-21", "condicion": "aprobada" },
+        { "materiaId": "cal-esp-24", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cal-esp-21", "condicion": "aprobada" },
+        { "materiaId": "cal-esp-24", "condicion": "aprobada" }
+      ]
+    }
+  ]
+}

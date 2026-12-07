@@ -1,0 +1,686 @@
+{
+  "schemaVersion": 1,
+  "id": "ffyl-cs-educacion-licenciatura-2016",
+  "facultad": "Facultad de Filosofía y Letras",
+  "facultadSigla": "FFyL",
+  "carrera": "Licenciatura en Ciencias de la Educación",
+  "planNombre": "Plan 2016 (Res. CS 6198/16)",
+  "anioPlan": 2016,
+  "esEjemplo": false,
+  "fuenteOficial": "Res. CS N° 6198/16",
+  "ultimaActualizacion": "2026-12-07",
+  "notasPlan": "Duración estimada: 6 años (3488 horas totales). Incluye 6 del CBC, 18 obligatorias del CFG y 11 espacios del CFO con 7 orientaciones posibles (A: Educación Formal; B: Educación No Formal y Sociocomunitaria; C: Política, Administración y Planeamiento; D: Psicopedagogía e Investigación; E: Tecnologías; F: Educación y Trabajo / Jóvenes y Adultos; G: Educación y Diversidad Cultural / Discapacidad) e Idiomas Sajón y Latino (I-III).",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "cel-cbc-01",
+      "codigo": "CBC-01",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "cel-cbc-02",
+      "codigo": "CBC-02",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "cel-cbc-03",
+      "codigo": "CBC-03",
+      "nombre": "Sociología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "cel-cbc-04",
+      "codigo": "CBC-04",
+      "nombre": "Psicología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "cel-cbc-05",
+      "codigo": "CBC-05",
+      "nombre": "Filosofía",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "cel-cbc-06",
+      "codigo": "CBC-06",
+      "nombre": "Electiva (CBC)",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "opciones": [
+        "Antropología",
+        "Ciencia Política",
+        "Economía",
+        "Principios Generales de Derecho Latinoamericano (Res. CS N° 3797/04)",
+        "Semiología"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "cel-cfg-07",
+      "codigo": "CFG-07",
+      "nombre": "Pedagogía",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "cel-cfg-08",
+      "codigo": "CFG-08",
+      "nombre": "Problemas Pedagógicos Contemporáneos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "cel-cfg-07", "condicion": "regular" }],
+      "correlativasFinal": [{ "materiaId": "cel-cfg-07", "condicion": "aprobada" }]
+    },
+    {
+      "id": "cel-cfg-09",
+      "codigo": "CFG-09",
+      "nombre": "Educación y Experiencias Sociocomunitarias",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "cel-cfg-07", "condicion": "regular" }],
+      "correlativasFinal": [{ "materiaId": "cel-cfg-07", "condicion": "aprobada" }]
+    },
+    {
+      "id": "cel-cfg-10",
+      "codigo": "CFG-10",
+      "nombre": "Filosofía de la Educación",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "cel-cfg-07", "condicion": "regular" }],
+      "correlativasFinal": [{ "materiaId": "cel-cfg-07", "condicion": "aprobada" }]
+    },
+    {
+      "id": "cel-cfg-11",
+      "codigo": "CFG-11",
+      "nombre": "Didáctica I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "cel-cfg-07", "condicion": "regular" }],
+      "correlativasFinal": [{ "materiaId": "cel-cfg-07", "condicion": "aprobada" }]
+    },
+    {
+      "id": "cel-cfg-12",
+      "codigo": "CFG-12",
+      "nombre": "Didáctica II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "cel-cfg-11", "condicion": "regular" }],
+      "correlativasFinal": [{ "materiaId": "cel-cfg-11", "condicion": "aprobada" }]
+    },
+    {
+      "id": "cel-cfg-13",
+      "codigo": "CFG-13",
+      "nombre": "Psicología Educacional",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "cel-cfg-19", "condicion": "regular" }],
+      "correlativasFinal": [{ "materiaId": "cel-cfg-19", "condicion": "aprobada" }]
+    },
+    {
+      "id": "cel-cfg-14",
+      "codigo": "CFG-14",
+      "nombre": "Historia Social General de la Educación",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "cel-cfg-15",
+      "codigo": "CFG-15",
+      "nombre": "Historia de la Educación Argentina",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "cel-cfg-14", "condicion": "regular" }],
+      "correlativasFinal": [{ "materiaId": "cel-cfg-14", "condicion": "aprobada" }]
+    },
+    {
+      "id": "cel-cfg-16",
+      "codigo": "CFG-16",
+      "nombre": "Sociología de la Educación",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "cel-cfg-17",
+      "codigo": "CFG-17",
+      "nombre": "Política Educacional",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "cel-cfg-15", "condicion": "regular" }],
+      "correlativasFinal": [{ "materiaId": "cel-cfg-15", "condicion": "aprobada" }]
+    },
+    {
+      "id": "cel-cfg-18",
+      "codigo": "CFG-18",
+      "nombre": "Administración de la Educación",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "cel-cfg-15", "condicion": "regular" }],
+      "correlativasFinal": [{ "materiaId": "cel-cfg-15", "condicion": "aprobada" }]
+    },
+    {
+      "id": "cel-cfg-19",
+      "codigo": "CFG-19",
+      "nombre": "Teorías Psicológicas de la Subjetividad",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "cel-cfg-20",
+      "codigo": "CFG-20",
+      "nombre": "Investigación Educacional I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "cel-cfg-19", "condicion": "regular" },
+        { "materiaId": "cel-cfg-16", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cel-cfg-19", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-16", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cel-cfg-21",
+      "codigo": "CFG-21",
+      "nombre": "Investigación Educacional II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "cel-cfg-20", "condicion": "regular" }],
+      "correlativasFinal": [{ "materiaId": "cel-cfg-20", "condicion": "aprobada" }]
+    },
+    {
+      "id": "cel-cfg-22",
+      "codigo": "CFG-22",
+      "nombre": "Educación y Tecnologías",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "cel-cfg-11", "condicion": "regular" }],
+      "correlativasFinal": [{ "materiaId": "cel-cfg-11", "condicion": "aprobada" }]
+    },
+    {
+      "id": "cel-cfg-23",
+      "codigo": "CFG-23",
+      "nombre": "Educación y Discapacidades",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "cel-cfg-07", "condicion": "regular" }],
+      "correlativasFinal": [{ "materiaId": "cel-cfg-07", "condicion": "aprobada" }]
+    },
+    {
+      "id": "cel-cfg-24",
+      "codigo": "CFG-24",
+      "nombre": "Proyecto I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "cel-cfg-19", "condicion": "regular" },
+        { "materiaId": "cel-cfg-20", "condicion": "regular" },
+        { "materiaId": "cel-cfg-14", "condicion": "regular" },
+        { "materiaId": "cel-cfg-07", "condicion": "regular" },
+        { "materiaId": "cel-cfg-16", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cel-cfg-19", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-20", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-14", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-07", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-16", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cel-cfo-25",
+      "codigo": "CFO-25",
+      "nombre": "Materia Obligatoria de Orientación 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "descripcion": "Corresponde a la 1° materia obligatoria de la orientación elegida (A a G).",
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "cel-cfg-11", "condicion": "regular" },
+        { "materiaId": "cel-cfg-13", "condicion": "regular" },
+        { "materiaId": "cel-cfg-20", "condicion": "regular" },
+        { "materiaId": "cel-cfg-24", "condicion": "regular" },
+        { "materiaId": "cel-cfg-09", "condicion": "regular" },
+        { "materiaId": "cel-cfg-17", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "cel-cfg-11", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-13", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-20", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-24", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-09", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-17", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cel-cfo-26",
+      "codigo": "CFO-26",
+      "nombre": "Materia Obligatoria de Orientación 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "cel-cfg-11", "condicion": "regular" },
+        { "materiaId": "cel-cfg-13", "condicion": "regular" },
+        { "materiaId": "cel-cfg-20", "condicion": "regular" },
+        { "materiaId": "cel-cfg-24", "condicion": "regular" },
+        { "materiaId": "cel-cfg-09", "condicion": "regular" },
+        { "materiaId": "cel-cfg-17", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "cel-cfg-11", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-13", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-20", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-24", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-09", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-17", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cel-cfo-27",
+      "codigo": "CFO-27",
+      "nombre": "Materia Obligatoria de Orientación 3",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "cel-cfg-11", "condicion": "regular" },
+        { "materiaId": "cel-cfg-13", "condicion": "regular" },
+        { "materiaId": "cel-cfg-20", "condicion": "regular" },
+        { "materiaId": "cel-cfg-24", "condicion": "regular" },
+        { "materiaId": "cel-cfg-09", "condicion": "regular" },
+        { "materiaId": "cel-cfg-17", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "cel-cfg-11", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-13", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-20", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-24", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-09", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-17", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cel-cfo-28",
+      "codigo": "CFO-28",
+      "nombre": "Materia Obligatoria de Orientación 4",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "cel-cfg-11", "condicion": "regular" },
+        { "materiaId": "cel-cfg-13", "condicion": "regular" },
+        { "materiaId": "cel-cfg-20", "condicion": "regular" },
+        { "materiaId": "cel-cfg-24", "condicion": "regular" },
+        { "materiaId": "cel-cfg-09", "condicion": "regular" },
+        { "materiaId": "cel-cfg-17", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "cel-cfg-11", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-13", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-20", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-24", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-09", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-17", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cel-cfo-29",
+      "codigo": "CFO-29",
+      "nombre": "Proyecto II — Investigación",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "cel-cfg-11", "condicion": "regular" },
+        { "materiaId": "cel-cfg-13", "condicion": "regular" },
+        { "materiaId": "cel-cfg-20", "condicion": "regular" },
+        { "materiaId": "cel-cfg-24", "condicion": "regular" },
+        { "materiaId": "cel-cfg-09", "condicion": "regular" },
+        { "materiaId": "cel-cfg-17", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "cel-cfg-11", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-13", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-20", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-24", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-09", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-17", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cel-cfo-30",
+      "codigo": "CFO-30",
+      "nombre": "Proyecto III — Práctica Profesional o Intervención",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "cel-cfg-11", "condicion": "regular" },
+        { "materiaId": "cel-cfg-13", "condicion": "regular" },
+        { "materiaId": "cel-cfg-20", "condicion": "regular" },
+        { "materiaId": "cel-cfg-24", "condicion": "regular" },
+        { "materiaId": "cel-cfg-09", "condicion": "regular" },
+        { "materiaId": "cel-cfg-17", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "cel-cfg-11", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-13", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-20", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-24", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-09", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-17", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cel-cfo-31",
+      "codigo": "CFO-31",
+      "nombre": "Electiva de otros CFO 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "cel-cfg-11", "condicion": "regular" },
+        { "materiaId": "cel-cfg-13", "condicion": "regular" },
+        { "materiaId": "cel-cfg-20", "condicion": "regular" },
+        { "materiaId": "cel-cfg-24", "condicion": "regular" },
+        { "materiaId": "cel-cfg-09", "condicion": "regular" },
+        { "materiaId": "cel-cfg-17", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "cel-cfg-11", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-13", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-20", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-24", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-09", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-17", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cel-cfo-32",
+      "codigo": "CFO-32",
+      "nombre": "Electiva de otros CFO 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "cel-cfg-11", "condicion": "regular" },
+        { "materiaId": "cel-cfg-13", "condicion": "regular" },
+        { "materiaId": "cel-cfg-20", "condicion": "regular" },
+        { "materiaId": "cel-cfg-24", "condicion": "regular" },
+        { "materiaId": "cel-cfg-09", "condicion": "regular" },
+        { "materiaId": "cel-cfg-17", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "cel-cfg-11", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-13", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-20", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-24", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-09", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-17", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cel-cfo-33",
+      "codigo": "CFO-33",
+      "nombre": "Optativa de otra Carrera de la UBA",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "cel-cfg-11", "condicion": "regular" },
+        { "materiaId": "cel-cfg-13", "condicion": "regular" },
+        { "materiaId": "cel-cfg-20", "condicion": "regular" },
+        { "materiaId": "cel-cfg-24", "condicion": "regular" },
+        { "materiaId": "cel-cfg-09", "condicion": "regular" },
+        { "materiaId": "cel-cfg-17", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "cel-cfg-11", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-13", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-20", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-24", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-09", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-17", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cel-cfo-34",
+      "codigo": "CFO-34",
+      "nombre": "Optativa (Materia o Seminario) 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "cel-cfg-11", "condicion": "regular" },
+        { "materiaId": "cel-cfg-13", "condicion": "regular" },
+        { "materiaId": "cel-cfg-20", "condicion": "regular" },
+        { "materiaId": "cel-cfg-24", "condicion": "regular" },
+        { "materiaId": "cel-cfg-09", "condicion": "regular" },
+        { "materiaId": "cel-cfg-17", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "cel-cfg-11", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-13", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-20", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-24", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-09", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-17", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cel-cfo-35",
+      "codigo": "CFO-35",
+      "nombre": "Optativa (Materia o Seminario) 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Orientada (CFO)",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "cel-cfg-11", "condicion": "regular" },
+        { "materiaId": "cel-cfg-13", "condicion": "regular" },
+        { "materiaId": "cel-cfg-20", "condicion": "regular" },
+        { "materiaId": "cel-cfg-24", "condicion": "regular" },
+        { "materiaId": "cel-cfg-09", "condicion": "regular" },
+        { "materiaId": "cel-cfg-17", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" },
+        { "materiaId": "cel-cfg-11", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-13", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-20", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-24", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-09", "condicion": "aprobada" },
+        { "materiaId": "cel-cfg-17", "condicion": "aprobada" }
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 6,
+      "descripcion": "1 electiva del CBC + 2 electivas de otros CFO + 1 optativa de otra carrera UBA + 2 optativas (materias o seminarios).",
+      "sugeridas": [
+        { "id": "cel-ori-a-inst", "nombre": "Orientación A: Análisis Institucional de la Escuela y los Grupos de Aprendizaje" },
+        { "id": "cel-ori-a-form1", "nombre": "Orientación A: Problemática de la Formación Docente I" },
+        { "id": "cel-ori-a-did", "nombre": "Orientación A: Didácticas Específicas" },
+        { "id": "cel-ori-b-noformal", "nombre": "Orientación B: Educación No Formal: Teorías y Prácticas" },
+        { "id": "cel-ori-b-soc", "nombre": "Orientación B: Educación y Experiencias Sociocomunitarias II" },
+        { "id": "cel-ori-c-plan", "nombre": "Orientación C: Planeamiento Educacional" },
+        { "id": "cel-ori-c-econ", "nombre": "Orientación C: Economía de la Educación" },
+        { "id": "cel-ori-d-psicop", "nombre": "Orientación D: Psicopedagogía Clínica e Institucional" },
+        { "id": "cel-ori-e-tec", "nombre": "Orientación E: Diseño Pedagógico en Entornos Digitales" }
+      ]
+    },
+    "idiomas": [
+      {
+        "id": "cel-idioma-sajon",
+        "idioma": "Idioma Sajón (Inglés o Alemán)",
+        "nivelExigido": "Niveles I, II y III (192 hs totales)",
+        "descripcion": "Acreditación de 3 niveles."
+      },
+      {
+        "id": "cel-idioma-latino",
+        "idioma": "Idioma Latino (Francés, Italiano o Portugués)",
+        "nivelExigido": "Niveles I, II y III (192 hs totales)",
+        "descripcion": "Acreditación de 3 niveles."
+      }
+    ],
+    "otrosRequisitos": [
+      {
+        "id": "cel-proy2",
+        "tipo": "practica",
+        "nombre": "Proyecto II (Investigación) y Proyecto III (Práctica Profesional)",
+        "descripcion": "Espacios obligatorios integrados al Ciclo de Formación Orientada (96 hs c/u)."
+      }
+    ]
+  }
+}

@@ -1,0 +1,614 @@
+{
+  "schemaVersion": 1,
+  "id": "ffyl-cs-educacion-profesorado-2016",
+  "facultad": "Facultad de Filosofía y Letras",
+  "facultadSigla": "FFyL",
+  "carrera": "Profesorado de Enseñanza Media y Superior en Ciencias de la Educación",
+  "planNombre": "Plan 2016 (Res. CS 6197/16)",
+  "anioPlan": 2016,
+  "esEjemplo": false,
+  "fuenteOficial": "Res. CS N° 6197/16",
+  "ultimaActualizacion": "2026-12-07",
+  "notasPlan": "Duración estimada: 6 años (3504 horas totales). Consta de 6 materias del CBC, 18 asignaturas obligatorias del CFG, 9 espacios del CFE (incluyendo Residencia anual de 224 hs) e Idioma Sajón y Latino (niveles I, II y III).",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "cep-cbc-01",
+      "codigo": "CBC-01",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "cep-cbc-02",
+      "codigo": "CBC-02",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "cep-cbc-03",
+      "codigo": "CBC-03",
+      "nombre": "Sociología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "cep-cbc-04",
+      "codigo": "CBC-04",
+      "nombre": "Psicología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "cep-cbc-05",
+      "codigo": "CBC-05",
+      "nombre": "Filosofía",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "cep-cbc-06",
+      "codigo": "CBC-06",
+      "nombre": "Electiva (CBC)",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "opciones": [
+        "Antropología",
+        "Ciencia Política",
+        "Economía",
+        "Principios Generales de Derecho Latinoamericano (Res. CS N° 3797/04)",
+        "Semiología"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "cep-cfg-07",
+      "codigo": "CFG-07",
+      "nombre": "Pedagogía",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "cep-cfg-08",
+      "codigo": "CFG-08",
+      "nombre": "Problemas Pedagógicos Contemporáneos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "cep-cfg-07", "condicion": "regular" }],
+      "correlativasFinal": [{ "materiaId": "cep-cfg-07", "condicion": "aprobada" }]
+    },
+    {
+      "id": "cep-cfg-09",
+      "codigo": "CFG-09",
+      "nombre": "Educación y Experiencias Sociocomunitarias",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "cep-cfg-07", "condicion": "regular" }],
+      "correlativasFinal": [{ "materiaId": "cep-cfg-07", "condicion": "aprobada" }]
+    },
+    {
+      "id": "cep-cfg-10",
+      "codigo": "CFG-10",
+      "nombre": "Filosofía de la Educación",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "cep-cfg-07", "condicion": "regular" }],
+      "correlativasFinal": [{ "materiaId": "cep-cfg-07", "condicion": "aprobada" }]
+    },
+    {
+      "id": "cep-cfg-11",
+      "codigo": "CFG-11",
+      "nombre": "Didáctica I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "cep-cfg-07", "condicion": "regular" }],
+      "correlativasFinal": [{ "materiaId": "cep-cfg-07", "condicion": "aprobada" }]
+    },
+    {
+      "id": "cep-cfg-12",
+      "codigo": "CFG-12",
+      "nombre": "Didáctica II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "cep-cfg-11", "condicion": "regular" }],
+      "correlativasFinal": [{ "materiaId": "cep-cfg-11", "condicion": "aprobada" }]
+    },
+    {
+      "id": "cep-cfg-13",
+      "codigo": "CFG-13",
+      "nombre": "Psicología Educacional",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "cep-cfg-19", "condicion": "regular" }],
+      "correlativasFinal": [{ "materiaId": "cep-cfg-19", "condicion": "aprobada" }]
+    },
+    {
+      "id": "cep-cfg-14",
+      "codigo": "CFG-14",
+      "nombre": "Historia Social General de la Educación",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "cep-cfg-15",
+      "codigo": "CFG-15",
+      "nombre": "Historia de la Educación Argentina",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "cep-cfg-14", "condicion": "regular" }],
+      "correlativasFinal": [{ "materiaId": "cep-cfg-14", "condicion": "aprobada" }]
+    },
+    {
+      "id": "cep-cfg-16",
+      "codigo": "CFG-16",
+      "nombre": "Sociología de la Educación",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "cep-cfg-17",
+      "codigo": "CFG-17",
+      "nombre": "Política Educacional",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "cep-cfg-15", "condicion": "regular" }],
+      "correlativasFinal": [{ "materiaId": "cep-cfg-15", "condicion": "aprobada" }]
+    },
+    {
+      "id": "cep-cfg-18",
+      "codigo": "CFG-18",
+      "nombre": "Administración de la Educación",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "cep-cfg-15", "condicion": "regular" }],
+      "correlativasFinal": [{ "materiaId": "cep-cfg-15", "condicion": "aprobada" }]
+    },
+    {
+      "id": "cep-cfg-19",
+      "codigo": "CFG-19",
+      "nombre": "Teorías Psicológicas de la Subjetividad",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "cep-cfg-20",
+      "codigo": "CFG-20",
+      "nombre": "Investigación Educacional I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "cep-cfg-19", "condicion": "regular" },
+        { "materiaId": "cep-cfg-16", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cep-cfg-19", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-16", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cep-cfg-21",
+      "codigo": "CFG-21",
+      "nombre": "Investigación Educacional II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "cep-cfg-20", "condicion": "regular" }],
+      "correlativasFinal": [{ "materiaId": "cep-cfg-20", "condicion": "aprobada" }]
+    },
+    {
+      "id": "cep-cfg-22",
+      "codigo": "CFG-22",
+      "nombre": "Educación y Tecnologías",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "cep-cfg-11", "condicion": "regular" }],
+      "correlativasFinal": [{ "materiaId": "cep-cfg-11", "condicion": "aprobada" }]
+    },
+    {
+      "id": "cep-cfg-23",
+      "codigo": "CFG-23",
+      "nombre": "Educación y Discapacidades",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "materiaId": "cep-cfg-07", "condicion": "regular" }],
+      "correlativasFinal": [{ "materiaId": "cep-cfg-07", "condicion": "aprobada" }]
+    },
+    {
+      "id": "cep-cfg-24",
+      "codigo": "CFG-24",
+      "nombre": "Proyecto I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "cep-cfg-19", "condicion": "regular" },
+        { "materiaId": "cep-cfg-20", "condicion": "regular" },
+        { "materiaId": "cep-cfg-14", "condicion": "regular" },
+        { "materiaId": "cep-cfg-07", "condicion": "regular" },
+        { "materiaId": "cep-cfg-16", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cep-cfg-19", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-20", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-14", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-07", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-16", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cep-cfe-25",
+      "codigo": "CFE-25",
+      "nombre": "Problemática de la Formación Docente I o II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "opciones": [
+        "Problemática de la Formación Docente I",
+        "Problemática de la Formación Docente II"
+      ],
+      "correlativasCursar": [
+        { "materiaId": "cep-cfg-11", "condicion": "regular" },
+        { "materiaId": "cep-cfg-13", "condicion": "regular" },
+        { "materiaId": "cep-cfg-20", "condicion": "regular" },
+        { "materiaId": "cep-cfg-24", "condicion": "regular" },
+        { "materiaId": "cep-cfg-09", "condicion": "regular" },
+        { "materiaId": "cep-cfg-17", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cep-cfg-11", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-13", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-20", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-24", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-09", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-17", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cep-cfe-26",
+      "codigo": "CFE-26",
+      "nombre": "Didácticas Específicas",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "cep-cfg-11", "condicion": "regular" },
+        { "materiaId": "cep-cfg-13", "condicion": "regular" },
+        { "materiaId": "cep-cfg-20", "condicion": "regular" },
+        { "materiaId": "cep-cfg-24", "condicion": "regular" },
+        { "materiaId": "cep-cfg-09", "condicion": "regular" },
+        { "materiaId": "cep-cfg-17", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cep-cfg-11", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-13", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-20", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-24", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-09", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-17", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cep-cfe-27",
+      "codigo": "CFE-27",
+      "nombre": "Problemáticas Pedagógicas y Didácticas de Nivel Secundario o Superior",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "opciones": [
+        "Problemáticas Pedagógicas y Didácticas de Nivel Secundario",
+        "Problemáticas Pedagógicas y Didácticas de Nivel Superior"
+      ],
+      "correlativasCursar": [
+        { "materiaId": "cep-cfg-11", "condicion": "regular" },
+        { "materiaId": "cep-cfg-13", "condicion": "regular" },
+        { "materiaId": "cep-cfg-20", "condicion": "regular" },
+        { "materiaId": "cep-cfg-24", "condicion": "regular" },
+        { "materiaId": "cep-cfg-09", "condicion": "regular" },
+        { "materiaId": "cep-cfg-17", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cep-cfg-11", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-13", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-20", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-24", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-09", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-17", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cep-cfe-28",
+      "codigo": "CFE-28",
+      "nombre": "Taller de Asesoramiento Pedagógico (Nivel Secundario o Superior)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE)",
+      "cargaHoraria": 7,
+      "cargaHorariaTotal": 112,
+      "esObligatoria": false,
+      "descripcion": "Elegir nivel distinto al cursado en CFE-27.",
+      "opciones": [
+        "Taller de Asesoramiento Pedagógico para Nivel Secundario",
+        "Taller de Asesoramiento Pedagógico para Nivel Superior"
+      ],
+      "correlativasCursar": [
+        { "materiaId": "cep-cfg-11", "condicion": "regular" },
+        { "materiaId": "cep-cfg-13", "condicion": "regular" },
+        { "materiaId": "cep-cfg-20", "condicion": "regular" },
+        { "materiaId": "cep-cfg-24", "condicion": "regular" },
+        { "materiaId": "cep-cfg-09", "condicion": "regular" },
+        { "materiaId": "cep-cfg-17", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cep-cfg-11", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-13", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-20", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-24", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-09", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-17", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cep-cfe-29",
+      "codigo": "CFE-29",
+      "nombre": "Electiva de Orientaciones de Licenciatura 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "cep-cfg-11", "condicion": "regular" },
+        { "materiaId": "cep-cfg-13", "condicion": "regular" },
+        { "materiaId": "cep-cfg-20", "condicion": "regular" },
+        { "materiaId": "cep-cfg-24", "condicion": "regular" },
+        { "materiaId": "cep-cfg-09", "condicion": "regular" },
+        { "materiaId": "cep-cfg-17", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cep-cfg-11", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-13", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-20", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-24", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-09", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-17", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cep-cfe-30",
+      "codigo": "CFE-30",
+      "nombre": "Electiva de Orientaciones de Licenciatura 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "cep-cfg-11", "condicion": "regular" },
+        { "materiaId": "cep-cfg-13", "condicion": "regular" },
+        { "materiaId": "cep-cfg-20", "condicion": "regular" },
+        { "materiaId": "cep-cfg-24", "condicion": "regular" },
+        { "materiaId": "cep-cfg-09", "condicion": "regular" },
+        { "materiaId": "cep-cfg-17", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cep-cfg-11", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-13", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-20", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-24", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-09", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-17", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cep-cfe-31",
+      "codigo": "CFE-31",
+      "nombre": "Electiva de Orientaciones de Licenciatura 3",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "cep-cfg-11", "condicion": "regular" },
+        { "materiaId": "cep-cfg-13", "condicion": "regular" },
+        { "materiaId": "cep-cfg-20", "condicion": "regular" },
+        { "materiaId": "cep-cfg-24", "condicion": "regular" },
+        { "materiaId": "cep-cfg-09", "condicion": "regular" },
+        { "materiaId": "cep-cfg-17", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cep-cfg-11", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-13", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-20", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-24", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-09", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-17", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cep-cfe-32",
+      "codigo": "CFE-32",
+      "nombre": "Electiva de Orientaciones de Licenciatura 4",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "cep-cfg-11", "condicion": "regular" },
+        { "materiaId": "cep-cfg-13", "condicion": "regular" },
+        { "materiaId": "cep-cfg-20", "condicion": "regular" },
+        { "materiaId": "cep-cfg-24", "condicion": "regular" },
+        { "materiaId": "cep-cfg-09", "condicion": "regular" },
+        { "materiaId": "cep-cfg-17", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "cep-cfg-11", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-13", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-20", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-24", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-09", "condicion": "aprobada" },
+        { "materiaId": "cep-cfg-17", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "cep-cfe-33",
+      "codigo": "CFE-33",
+      "nombre": "Residencia",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Específica (CFE)",
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 7,
+      "cargaHorariaTotal": 224,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Ciclo de Formación Específica (CFE)",
+          "condicion": "regular",
+          "label": "Todas las asignaturas del CFE regularizadas"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Ciclo de Formación Específica (CFE)",
+          "condicion": "aprobada",
+          "label": "Todas las asignaturas del CFE aprobadas"
+        }
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 8,
+      "descripcion": "1 electiva del CBC, 3 espacios electivos de formación docente (Problemática de la Formación Docente, Nivel y Taller) y 4 electivas de orientaciones de la Licenciatura en Cs. de la Educación."
+    },
+    "idiomas": [
+      {
+        "id": "cep-idioma-sajon",
+        "idioma": "Idioma Sajón (Inglés o Alemán)",
+        "nivelExigido": "Niveles I, II y III (192 hs totales)",
+        "descripcion": "Acreditación de 3 niveles."
+      },
+      {
+        "id": "cep-idioma-latino",
+        "idioma": "Idioma Latino (Francés, Italiano o Portugués)",
+        "nivelExigido": "Niveles I, II y III (192 hs totales)",
+        "descripcion": "Acreditación de 3 niveles."
+      }
+    ],
+    "otrosRequisitos": [
+      {
+        "id": "cep-residencia",
+        "tipo": "practica",
+        "nombre": "Residencia Docente Anual (224 hs)",
+        "descripcion": "Exige cursadas/aprobadas todas las asignaturas previas del CFE."
+      }
+    ]
+  }
+}

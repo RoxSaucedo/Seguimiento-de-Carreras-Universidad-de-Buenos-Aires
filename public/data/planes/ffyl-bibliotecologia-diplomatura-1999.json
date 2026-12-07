@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "id": "ffyl-bibliotecologia-diplomatura-1999",
+  "facultad": "Facultad de Filosofía y Letras",
+  "facultadSigla": "FFyL",
+  "carrera": "Diplomado en Bibliotecología (Ciclo de Capacitación Profesional)",
+  "planNombre": "Plan 1999 (Res. CS 3127/99)",
+  "anioPlan": 1999,
+  "esEjemplo": false,
+  "fuenteOficial": "Res. (CS) Nº 3127/99 y Res. (CS) Nº 5311/01 (Reglamento de Práctica Profesional) — FFyL UBA",
+  "ultimaActualizacion": "2026-12-07",
+  "notasPlan": "Ciclo de Capacitación Profesional (título intermedio de pre-grado: Diplomado en Bibliotecología). Incluye 6 materias del CBC (cursables simultáneamente con el Tramo de Formación Profesional Básica), 9 obligatorias y 2 optativas del Tramo de Formación Profesional Básica, Pasantías en unidades de información (150 horas, que requiere las 9 obligatorias del FPB aprobadas y 3 niveles de inglés según Res. CS Nº 5311/01) y 3 niveles de idioma inglés.",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "bibd-cbc-01",
+      "codigo": "CBC-01",
+      "nombre": "Introducción al pensamiento científico",
+      "tramo": "cbc",
+      "ciclo": "Tramo de Formación General (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Se puede cursar simultáneamente con las asignaturas del Tramo de Formación Profesional Básica."
+    },
+    {
+      "id": "bibd-cbc-02",
+      "codigo": "CBC-02",
+      "nombre": "Introducción al conocimiento de la sociedad y el estado",
+      "tramo": "cbc",
+      "ciclo": "Tramo de Formación General (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Se puede cursar simultáneamente con las asignaturas del Tramo de Formación Profesional Básica."
+    },
+    {
+      "id": "bibd-cbc-03",
+      "codigo": "CBC-03",
+      "nombre": "Economía",
+      "tramo": "cbc",
+      "ciclo": "Tramo de Formación General (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Se puede cursar simultáneamente con las asignaturas del Tramo de Formación Profesional Básica."
+    },
+    {
+      "id": "bibd-cbc-04",
+      "codigo": "CBC-04",
+      "nombre": "Filosofía",
+      "tramo": "cbc",
+      "ciclo": "Tramo de Formación General (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Se puede cursar simultáneamente con las asignaturas del Tramo de Formación Profesional Básica."
+    },
+    {
+      "id": "bibd-cbc-05",
+      "codigo": "CBC-05",
+      "nombre": "Sociología",
+      "tramo": "cbc",
+      "ciclo": "Tramo de Formación General (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Se puede cursar simultáneamente con las asignaturas del Tramo de Formación Profesional Básica."
+    },
+    {
+      "id": "bibd-cbc-06",
+      "codigo": "CBC-06",
+      "nombre": "Semiología",
+      "tramo": "cbc",
+      "ciclo": "Tramo de Formación General (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Se puede cursar simultáneamente con las asignaturas del Tramo de Formación Profesional Básica."
+    },
+    {
+      "id": "bibd-fpb-01",
+      "codigo": "FPB-01",
+      "nombre": "Fundamentos de la bibliotecología y la ciencia de la información",
+      "tramo": "carrera",
+      "ciclo": "Tramo de Formación Profesional Básica",
+      "anioSugerido": 2,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Área 1: Fundamentación teórica y social. Cursable en simultáneo con el CBC (Anexo I, Res. CS 3127/99)."
+    },
+    {
+      "id": "bibd-fpb-02",
+      "codigo": "FPB-02",
+      "nombre": "Principios de catalogación",
+      "tramo": "carrera",
+      "ciclo": "Tramo de Formación Profesional Básica",
+      "anioSugerido": 2,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Área 2: Procesamiento de la información. Cursable en simultáneo con el CBC."
+    },
+    {
+      "id": "bibd-fpb-03",
+      "codigo": "FPB-03",
+      "nombre": "Clasificación del conocimiento",
+      "tramo": "carrera",
+      "ciclo": "Tramo de Formación Profesional Básica",
+      "anioSugerido": 2,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Área 2: Procesamiento de la información. Cursable en simultáneo con el CBC."
+    },
+    {
+      "id": "bibd-fpb-04",
+      "codigo": "FPB-04",
+      "nombre": "Fuentes de información generales",
+      "tramo": "carrera",
+      "ciclo": "Tramo de Formación Profesional Básica",
+      "anioSugerido": 2,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Área 3: Recursos y servicios de información. Cursable en simultáneo con el CBC."
+    },
+    {
+      "id": "bibd-fpb-05",
+      "codigo": "FPB-05",
+      "nombre": "Servicio de referencia e información",
+      "tramo": "carrera",
+      "ciclo": "Tramo de Formación Profesional Básica",
+      "anioSugerido": 2,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Área 3: Recursos y servicios de información. Cursable en simultáneo con el CBC."
+    },
+    {
+      "id": "bibd-fpb-06",
+      "codigo": "FPB-06",
+      "nombre": "Automatización en unidades de información",
+      "tramo": "carrera",
+      "ciclo": "Tramo de Formación Profesional Básica",
+      "anioSugerido": 2,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Área 4: Tecnología de la información. Cursable en simultáneo con el CBC."
+    },
+    {
+      "id": "bibd-fpb-07",
+      "codigo": "FPB-07",
+      "nombre": "Recursos de información en redes globales",
+      "tramo": "carrera",
+      "ciclo": "Tramo de Formación Profesional Básica",
+      "anioSugerido": 2,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Área 4: Tecnología de la información. Cursable en simultáneo con el CBC."
+    },
+    {
+      "id": "bibd-fpb-08",
+      "codigo": "FPB-08",
+      "nombre": "Administración de unidades de información",
+      "tramo": "carrera",
+      "ciclo": "Tramo de Formación Profesional Básica",
+      "anioSugerido": 2,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Área 5: Gestión de unidades de información. Cursable en simultáneo con el CBC."
+    },
+    {
+      "id": "bibd-fpb-09",
+      "codigo": "FPB-09",
+      "nombre": "Búsqueda y utilización de la información",
+      "tramo": "carrera",
+      "ciclo": "Tramo de Formación Profesional Básica",
+      "anioSugerido": 2,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Área 6: Metodología de investigación. Cursable en simultáneo con el CBC."
+    },
+    {
+      "id": "bibd-fpb-opt-1",
+      "codigo": "FPB-OPT-1",
+      "nombre": "Optativa 1 (Formación Profesional Básica)",
+      "tramo": "carrera",
+      "ciclo": "Tramo de Formación Profesional Básica — Optativas",
+      "anioSugerido": 2,
+      "esObligatoria": false,
+      "opciones": [
+        "Historia del libro y de las bibliotecas (Área 1 — Pre-req. Orientación Preservación y Conservación)",
+        "Principios de archivología (Área 1 — Pre-req. Orientación Archivología)",
+        "Fundamentos de la preservación y la conservación en bibliotecas y archivos (Área 1 — Pre-req. Orientaciones Archivología y Preservación y Conservación)",
+        "Desarrollo profesional de la bibliotecología y la ciencia de la información (Área 1)",
+        "Marketing de servicios y productos de información (Área 5)",
+        "Formulación de proyectos de información (Área 5)"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Elegir 1 de las 6 asignaturas optativas de la grilla oficial. Quienes opten luego por Archivología o Preservación y Conservación en la Licenciatura deberán haber cursado las pre-requisitos correspondientes."
+    },
+    {
+      "id": "bibd-fpb-opt-2",
+      "codigo": "FPB-OPT-2",
+      "nombre": "Optativa 2 (Formación Profesional Básica)",
+      "tramo": "carrera",
+      "ciclo": "Tramo de Formación Profesional Básica — Optativas",
+      "anioSugerido": 2,
+      "esObligatoria": false,
+      "opciones": [
+        "Historia del libro y de las bibliotecas (Área 1 — Pre-req. Orientación Preservación y Conservación)",
+        "Principios de archivología (Área 1 — Pre-req. Orientación Archivología)",
+        "Fundamentos de la preservación y la conservación en bibliotecas y archivos (Área 1 — Pre-req. Orientaciones Archivología y Preservación y Conservación)",
+        "Desarrollo profesional de la bibliotecología y la ciencia de la información (Área 1)",
+        "Marketing de servicios y productos de información (Área 5)",
+        "Formulación de proyectos de información (Área 5)"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Elegir 1 segunda asignatura optativa de la grilla oficial."
+    },
+    {
+      "id": "bibd-prac-1",
+      "codigo": "PRAC-1",
+      "nombre": "Pasantías en unidades de información (150 horas)",
+      "tramo": "carrera",
+      "ciclo": "Práctica Profesional (Ciclo de Capacitación Profesional)",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 150,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "bibd-fpb-01", "condicion": "aprobada" },
+        { "materiaId": "bibd-fpb-02", "condicion": "aprobada" },
+        { "materiaId": "bibd-fpb-03", "condicion": "aprobada" },
+        { "materiaId": "bibd-fpb-04", "condicion": "aprobada" },
+        { "materiaId": "bibd-fpb-05", "condicion": "aprobada" },
+        { "materiaId": "bibd-fpb-06", "condicion": "aprobada" },
+        { "materiaId": "bibd-fpb-07", "condicion": "aprobada" },
+        { "materiaId": "bibd-fpb-08", "condicion": "aprobada" },
+        { "materiaId": "bibd-fpb-09", "condicion": "aprobada" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "bibd-fpb-01", "condicion": "aprobada" },
+        { "materiaId": "bibd-fpb-02", "condicion": "aprobada" },
+        { "materiaId": "bibd-fpb-03", "condicion": "aprobada" },
+        { "materiaId": "bibd-fpb-04", "condicion": "aprobada" },
+        { "materiaId": "bibd-fpb-05", "condicion": "aprobada" },
+        { "materiaId": "bibd-fpb-06", "condicion": "aprobada" },
+        { "materiaId": "bibd-fpb-07", "condicion": "aprobada" },
+        { "materiaId": "bibd-fpb-08", "condicion": "aprobada" },
+        { "materiaId": "bibd-fpb-09", "condicion": "aprobada" }
+      ],
+      "descripcion": "Práctica profesional de 150 horas reloj. Según el Art. 8° del Reglamento de Práctica Profesional (Res. CS Nº 5311/01), exige tener aprobadas las 9 asignaturas obligatorias del Tramo de Formación Profesional Básica y acreditados los 3 niveles de idioma inglés."
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 2,
+      "descripcion": "2 materias optativas del Tramo de Formación Profesional Básica elegidas entre la oferta de 6 asignaturas de las Áreas 1 y 5."
+    },
+    "idiomas": [
+      {
+        "id": "bibd-idioma-ingles",
+        "idioma": "Inglés",
+        "nivelExigido": "3 niveles aprobados",
+        "descripcion": "Requisito obligatorio del Ciclo de Capacitación Profesional y requisito previo para cursar Pasantías en unidades de información (Res. CS Nº 5311/01, Art. 8°)."
+      }
+    ],
+    "otrosRequisitos": [
+      {
+        "id": "bibd-pasantia-reglamento",
+        "tipo": "practica",
+        "nombre": "Pasantías en unidades de información (Reglamento Res. CS Nº 5311/01)",
+        "valorObjetivo": 150,
+        "unidad": "hs",
+        "descripcion": "Carga horaria mínima de 150 horas distribuidas en hasta 2 cuatrimestres con un máximo de 10 hs semanales, previa acreditación de las 9 materias obligatorias del FPB y 3 niveles de inglés."
+      }
+    ]
+  }
+}

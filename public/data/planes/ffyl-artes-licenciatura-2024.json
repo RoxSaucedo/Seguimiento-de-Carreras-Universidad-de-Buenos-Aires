@@ -1,0 +1,784 @@
+{
+  "schemaVersion": 1,
+  "id": "ffyl-artes-licenciatura-2024",
+  "facultad": "Facultad de Filosofía y Letras",
+  "facultadSigla": "FFyL",
+  "carrera": "Licenciatura en Artes",
+  "planNombre": "Plan 2019 (T.O. 2024)",
+  "anioPlan": 2024,
+  "esEjemplo": false,
+  "fuenteOficial": "RESCS-2024-1507-UBA-REC (Texto Ordenado Plan 2019 Modif. 2024) — FFyL UBA",
+  "ultimaActualizacion": "2026-12-07",
+  "notasPlan": "Duración estimada: 5 años (3008 horas reloj totales). Incluye título intermedio de Bachiller Universitario en Artes (1632 hs). Consta de 6 materias del CBC (384 hs), 8 obligatorias del Ciclo Troncal (768 hs), 16 espacios del Ciclo Orientado (1472 hs) y 2 idiomas (Sajón y Latino, 3 niveles c/u, 384 hs). Las 6 orientaciones posibles son: 4 disciplinares (Artes Visuales, Música, Artes Escénicas, Cine y Artes Audiovisuales) y 2 transversales (Arte Latinoamericano y Argentino, Arte Moderno y Contemporáneo).",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "artl-cbc-01",
+      "codigo": "CBC24 / CBC34",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "artl-cbc-02",
+      "codigo": "CBC40 / CBC35",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "artl-cbc-03",
+      "codigo": "CBC42 / CBC67",
+      "nombre": "Filosofía",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "artl-cbc-04",
+      "codigo": "CBC43 / CBC56",
+      "nombre": "Semiología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "artl-cbc-05",
+      "codigo": "CBC-OPT-1",
+      "nombre": "Electiva 1 (CBC)",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "opciones": [
+        "CBC16 / CBC31 — Antropología",
+        "CBC14 / CBC33 — Sociología",
+        "CBC21 / CBC38 — Economía",
+        "CBC15 / CBC32 — Psicología",
+        "CBC22 / CBC37 — Ciencia Política"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "artl-cbc-06",
+      "codigo": "CBC-OPT-2",
+      "nombre": "Electiva 2 (CBC)",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "opciones": [
+        "CBC16 / CBC31 — Antropología",
+        "CBC14 / CBC33 — Sociología",
+        "CBC21 / CBC38 — Economía",
+        "CBC15 / CBC32 — Psicología",
+        "CBC22 / CBC37 — Ciencia Política"
+      ],
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "artl-tr-16001",
+      "codigo": "16001",
+      "nombre": "Introducción a las Artes Visuales",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Troncal — Introductorias",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "artl-tr-16002",
+      "codigo": "16002",
+      "nombre": "Introducción a la Música",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Troncal — Introductorias",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "artl-tr-16003",
+      "codigo": "16003",
+      "nombre": "Introducción a las Artes Escénicas",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Troncal — Introductorias",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "artl-tr-16004",
+      "codigo": "16004",
+      "nombre": "Introducción al Cine y las Artes Audiovisuales",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Troncal — Introductorias",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "artl-tr-16005",
+      "codigo": "16005",
+      "nombre": "Estética",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Troncal — Teóricas",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "artl-tr-16006",
+      "codigo": "16006",
+      "nombre": "Teoría de los Medios y de la Comunicación",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Troncal — Teóricas",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "artl-tr-16007",
+      "codigo": "16007",
+      "nombre": "Sociología y Antropología del Arte",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Troncal — Teóricas",
+      "anioSugerido": 3,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "artl-tr-16008",
+      "codigo": "16008",
+      "nombre": "Psicología del Arte",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Troncal — Teóricas",
+      "anioSugerido": 3,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }],
+      "correlativasFinal": [{ "tipo": "tramoCompleto", "tramo": "cbc", "condicion": "aprobada", "label": "CBC completo aprobado" }]
+    },
+    {
+      "id": "artl-ori-01",
+      "codigo": "ORI-01",
+      "nombre": "Materia de Orientación 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Asignaturas de Orientación",
+      "anioSugerido": 3,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "descripcion": "Obligatorias por orientación: Música (16025, 16026, 16027), Escénicas (16038, 16039 [req. 16005 Estética]), Cine (16046, 16047 [req. 16005 Estética]), Artes Visuales (16022). Electivas según orientación entre códigos 16011–16053.",
+      "opciones": [
+        "16011 — Historia de las Artes Visuales I (Antigüedad y Edad Media)",
+        "16012 — Historia de las Artes Visuales II (Renacimiento y Barroco)",
+        "16013 — Historia de las Artes Visuales III (Siglo XIX)",
+        "16014 — Historia de las Artes Visuales IV (Siglo XX y XXI)",
+        "16015 — Historia del Arte Precolombino y Virreinal",
+        "16016 — Historia del Arte Latinoamericano I (Siglo XIX)",
+        "16017 — Historia del Arte Latinoamericano II (Siglo XX y XXI)",
+        "16018 — Historia del Arte Argentino I (Siglo XIX)",
+        "16019 — Historia del Arte Argentino II (Siglo XX y XXI)",
+        "16020 — Estudios Curatoriales y Museología",
+        "16021 — Artes y Culturas Visuales Contemporáneas",
+        "16023 — Acústica Musical",
+        "16024 — Música y Tecnología",
+        "16025 — Lenguaje Musical I (Obligatoria Música)",
+        "16026 — Lenguaje Musical II (Obligatoria Música, req. 16025)",
+        "16027 — Lenguaje Musical III (Obligatoria Música, req. 16026)",
+        "16028 — Historia de la Música I (Edad Media, Renacimiento y Barroco)",
+        "16029 — Historia de la Música II (Clasicismo y Romanticismo)",
+        "16030 — Historia de la Música III (Siglo XX y XXI)",
+        "16031 — Música y Sociedad en América Latina",
+        "16032 — Música Popular Argentina y Latinoamericana",
+        "16033 — Etnomusicología",
+        "16034 — Historiografía y Metodología Musical",
+        "16035 — Historia del Teatro I (Antigüedad a Siglo XVIII)",
+        "16036 — Historia del Teatro II (Siglo XIX a Contemporáneo)",
+        "16037 — Historia del Teatro Latinoamericano y Argentino",
+        "16038 — Teorías Teatrales I (Obligatoria Escénicas)",
+        "16039 — Teorías Teatrales II (Obligatoria Escénicas, req. 16005)",
+        "16040 — Historia de la Danza",
+        "16041 — Análisis y Crítica Teatral",
+        "16042 — Teorías y Estéticas de la Danza",
+        "16043 — Artes Escénicas Contemporáneas y Performatividad",
+        "16044 — Historia del Cine I (Orígenes a 1950)",
+        "16045 — Historia del Cine II (1950 a la actualidad)",
+        "16046 — Estética y Teorías Cinematográficas I (Obligatoria Cine)",
+        "16047 — Estética y Teorías Cinematográficas II (Obligatoria Cine, req. 16005)",
+        "16048 — Historia del Cine Latinoamericano",
+        "16049 — Historia del Cine Argentino",
+        "16050 — Teoría del Diseño Audiovisual y Medios Digitales",
+        "16051 — Análisis de Films y Crítica Cinematográfica",
+        "16052 — Documental y Nuevas Narrativas Audiovisuales",
+        "16053 — Arte Contemporáneo"
+      ],
+      "correlativasCursar": [
+        { "materiaId": "artl-tr-16001", "condicion": "regular" },
+        { "materiaId": "artl-tr-16002", "condicion": "regular" },
+        { "materiaId": "artl-tr-16003", "condicion": "regular" },
+        { "materiaId": "artl-tr-16004", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artl-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artl-ori-02",
+      "codigo": "ORI-02",
+      "nombre": "Materia de Orientación 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Asignaturas de Orientación",
+      "anioSugerido": 3,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "descripcion": "Segunda asignatura de orientación (en Música: Lenguaje Musical II requiere Lenguaje Musical I regular/aprobada; en Escénicas/Cine: Teorías II / Estética Cinematográfica II requiere 16005 Estética).",
+      "correlativasCursar": [
+        { "materiaId": "artl-tr-16001", "condicion": "regular" },
+        { "materiaId": "artl-tr-16002", "condicion": "regular" },
+        { "materiaId": "artl-tr-16003", "condicion": "regular" },
+        { "materiaId": "artl-tr-16004", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artl-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artl-ori-03",
+      "codigo": "ORI-03",
+      "nombre": "Materia de Orientación 3",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Asignaturas de Orientación",
+      "anioSugerido": 3,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "artl-tr-16001", "condicion": "regular" },
+        { "materiaId": "artl-tr-16002", "condicion": "regular" },
+        { "materiaId": "artl-tr-16003", "condicion": "regular" },
+        { "materiaId": "artl-tr-16004", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artl-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artl-ori-04",
+      "codigo": "ORI-04",
+      "nombre": "Materia de Orientación 4",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Asignaturas de Orientación",
+      "anioSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "artl-tr-16001", "condicion": "regular" },
+        { "materiaId": "artl-tr-16002", "condicion": "regular" },
+        { "materiaId": "artl-tr-16003", "condicion": "regular" },
+        { "materiaId": "artl-tr-16004", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artl-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artl-ori-05",
+      "codigo": "ORI-05",
+      "nombre": "Materia de Orientación 5",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Asignaturas de Orientación",
+      "anioSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "artl-tr-16001", "condicion": "regular" },
+        { "materiaId": "artl-tr-16002", "condicion": "regular" },
+        { "materiaId": "artl-tr-16003", "condicion": "regular" },
+        { "materiaId": "artl-tr-16004", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artl-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artl-ori-06",
+      "codigo": "ORI-06",
+      "nombre": "Materia de Orientación 6",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Asignaturas de Orientación",
+      "anioSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "artl-tr-16001", "condicion": "regular" },
+        { "materiaId": "artl-tr-16002", "condicion": "regular" },
+        { "materiaId": "artl-tr-16003", "condicion": "regular" },
+        { "materiaId": "artl-tr-16004", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artl-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artl-ori-07",
+      "codigo": "ORI-07",
+      "nombre": "Materia de Orientación 7",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Asignaturas de Orientación",
+      "anioSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "artl-tr-16001", "condicion": "regular" },
+        { "materiaId": "artl-tr-16002", "condicion": "regular" },
+        { "materiaId": "artl-tr-16003", "condicion": "regular" },
+        { "materiaId": "artl-tr-16004", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artl-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artl-ori-08",
+      "codigo": "16022 / ORI-08",
+      "nombre": "Materia de Orientación 8 (o 4ª Electiva Dpto. Artes)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Asignaturas de Orientación",
+      "anioSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "descripcion": "En Artes Visuales corresponde a la obligatoria 16022 Teoría e Historiografía de las Artes Visuales (requiere además 2 del grupo Artes Visuales). En las orientaciones transversales es la 8ª materia de orientación. En Música, Escénicas y Cine corresponde a la 4ª electiva del Dpto. de Artes.",
+      "opciones": [
+        "16022 — Teoría e Historiografía de las Artes Visuales (Obligatoria Artes Visuales)",
+        "8ª Asignatura de Orientación (Orientaciones Transversales)",
+        "4ª Asignatura Electiva del Dpto. de Artes (Música / Escénicas / Cine)"
+      ],
+      "correlativasCursar": [
+        { "materiaId": "artl-tr-16001", "condicion": "regular" },
+        { "materiaId": "artl-tr-16002", "condicion": "regular" },
+        { "materiaId": "artl-tr-16003", "condicion": "regular" },
+        { "materiaId": "artl-tr-16004", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artl-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artl-ori-16009",
+      "codigo": "16009",
+      "nombre": "Epistemología y Metodología de la Investigación en Artes",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Metodología y Seminarios",
+      "anioSugerido": 5,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        { "materiaId": "artl-tr-16001", "condicion": "regular" },
+        { "materiaId": "artl-tr-16002", "condicion": "regular" },
+        { "materiaId": "artl-tr-16003", "condicion": "regular" },
+        { "materiaId": "artl-tr-16004", "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 5,
+          "condicion": "regular",
+          "materiaIds": [
+            "artl-ori-01",
+            "artl-ori-02",
+            "artl-ori-03",
+            "artl-ori-04",
+            "artl-ori-05",
+            "artl-ori-06",
+            "artl-ori-07",
+            "artl-ori-08",
+            "artl-dpt-01",
+            "artl-dpt-02",
+            "artl-dpt-03",
+            "artl-ext-01",
+            "artl-ext-02"
+          ],
+          "label": "5 materias regularizadas del Ciclo Orientado"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artl-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artl-dpt-01",
+      "codigo": "DPT-01",
+      "nombre": "Electiva del Departamento de Artes 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Electivas",
+      "anioSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "descripcion": "Elegir entre asignaturas de las otras orientaciones del Departamento de Artes (códigos 16011 a 16053).",
+      "correlativasCursar": [
+        { "materiaId": "artl-tr-16001", "condicion": "regular" },
+        { "materiaId": "artl-tr-16002", "condicion": "regular" },
+        { "materiaId": "artl-tr-16003", "condicion": "regular" },
+        { "materiaId": "artl-tr-16004", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artl-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artl-dpt-02",
+      "codigo": "DPT-02",
+      "nombre": "Electiva del Departamento de Artes 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Electivas",
+      "anioSugerido": 5,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "artl-tr-16001", "condicion": "regular" },
+        { "materiaId": "artl-tr-16002", "condicion": "regular" },
+        { "materiaId": "artl-tr-16003", "condicion": "regular" },
+        { "materiaId": "artl-tr-16004", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artl-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artl-dpt-03",
+      "codigo": "DPT-03",
+      "nombre": "Electiva del Departamento de Artes 3",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Electivas",
+      "anioSugerido": 5,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "artl-tr-16001", "condicion": "regular" },
+        { "materiaId": "artl-tr-16002", "condicion": "regular" },
+        { "materiaId": "artl-tr-16003", "condicion": "regular" },
+        { "materiaId": "artl-tr-16004", "condicion": "regular" }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artl-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artl-ext-01",
+      "codigo": "EXT-01",
+      "nombre": "Electiva de otros Departamentos de FFyL 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Electivas",
+      "anioSugerido": 5,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "opciones": [
+        "Departamento de Letras: Teoría Literaria / Lit. Española / Lit. Extranjeras / Lit. Latinoamericana y Argentina / Lingüística",
+        "Departamento de Lenguas y Literaturas Clásicas: Lengua y Cultura Latina / Griega / Mitología Clásica",
+        "Departamento de Historia: Historia Antigua / Medieval / Moderna / Contemporánea / Americana / Argentina",
+        "Departamento de Filosofía: Historia de la Filosofía Antigua / Medieval / Moderna / Contemporánea / Pensamiento Argentino y Latinoamericano / Antropología Filosófica",
+        "Departamento de Ciencias Antropológicas: Antropología Sistemática / Arqueología Americana / Folklore",
+        "Departamento de Ciencias de la Educación: Pedagogía / Educación y Experiencias Sociocomunitarias / Didáctica / Tecnología Educativa"
+      ],
+      "correlativasCursar": [
+        { "materiaId": "artl-tr-16001", "condicion": "regular" },
+        { "materiaId": "artl-tr-16002", "condicion": "regular" },
+        { "materiaId": "artl-tr-16003", "condicion": "regular" },
+        { "materiaId": "artl-tr-16004", "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 3,
+          "condicion": "regular",
+          "materiaIds": [
+            "artl-ori-01",
+            "artl-ori-02",
+            "artl-ori-03",
+            "artl-ori-04",
+            "artl-ori-05",
+            "artl-ori-06",
+            "artl-ori-07",
+            "artl-ori-08",
+            "artl-ori-16009",
+            "artl-dpt-01",
+            "artl-dpt-02",
+            "artl-dpt-03",
+            "artl-ext-02"
+          ],
+          "label": "3 materias regularizadas del Ciclo Orientado"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artl-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artl-ext-02",
+      "codigo": "EXT-02",
+      "nombre": "Electiva de otros Departamentos de FFyL 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Electivas",
+      "anioSugerido": 5,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "artl-tr-16001", "condicion": "regular" },
+        { "materiaId": "artl-tr-16002", "condicion": "regular" },
+        { "materiaId": "artl-tr-16003", "condicion": "regular" },
+        { "materiaId": "artl-tr-16004", "condicion": "regular" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 3,
+          "condicion": "regular",
+          "materiaIds": [
+            "artl-ori-01",
+            "artl-ori-02",
+            "artl-ori-03",
+            "artl-ori-04",
+            "artl-ori-05",
+            "artl-ori-06",
+            "artl-ori-07",
+            "artl-ori-08",
+            "artl-ori-16009",
+            "artl-dpt-01",
+            "artl-dpt-02",
+            "artl-dpt-03",
+            "artl-ext-01"
+          ],
+          "label": "3 materias regularizadas del Ciclo Orientado"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artl-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artl-sem-16010",
+      "codigo": "16010",
+      "nombre": "Seminario de Gestión y Políticas Culturales (PST)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Metodología y Seminarios",
+      "anioSugerido": 5,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "descripcion": "Seminario de Práctica Socioeducativa Territorializada (PST) obligatorio.",
+      "correlativasCursar": [
+        { "materiaId": "artl-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16004", "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 3,
+          "condicion": "aprobada",
+          "materiaIds": [
+            "artl-ori-01",
+            "artl-ori-02",
+            "artl-ori-03",
+            "artl-ori-04",
+            "artl-ori-05",
+            "artl-ori-06",
+            "artl-ori-07",
+            "artl-ori-08",
+            "artl-ori-16009",
+            "artl-dpt-01",
+            "artl-dpt-02",
+            "artl-dpt-03",
+            "artl-ext-01",
+            "artl-ext-02"
+          ],
+          "label": "3 materias aprobadas del Ciclo Orientado"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artl-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16004", "condicion": "aprobada" }
+      ]
+    },
+    {
+      "id": "artl-sem-02",
+      "codigo": "SEM-02",
+      "nombre": "Seminario Específico",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado — Metodología y Seminarios",
+      "anioSugerido": 5,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        { "materiaId": "artl-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16004", "condicion": "aprobada" },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 3,
+          "condicion": "aprobada",
+          "materiaIds": [
+            "artl-ori-01",
+            "artl-ori-02",
+            "artl-ori-03",
+            "artl-ori-04",
+            "artl-ori-05",
+            "artl-ori-06",
+            "artl-ori-07",
+            "artl-ori-08",
+            "artl-ori-16009",
+            "artl-dpt-01",
+            "artl-dpt-02",
+            "artl-dpt-03",
+            "artl-ext-01",
+            "artl-ext-02"
+          ],
+          "label": "3 materias aprobadas del Ciclo Orientado"
+        }
+      ],
+      "correlativasFinal": [
+        { "materiaId": "artl-tr-16001", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16002", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16003", "condicion": "aprobada" },
+        { "materiaId": "artl-tr-16004", "condicion": "aprobada" }
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 13,
+      "descripcion": "Incluye 8 espacios de orientación (7 + 16022 / 8ª de orientación o 4ª electiva de Dpto. Artes), 3 electivas del Departamento de Artes y 2 electivas de otros Departamentos de FFyL."
+    },
+    "seminarios": {
+      "requeridosCantidad": 2,
+      "descripcion": "Seminario de Gestión y Políticas Culturales (16010, PST obligatorio) y Seminario Específico (optativo, 64 hs)."
+    },
+    "idiomas": [
+      {
+        "id": "artl-idioma-sajon",
+        "idioma": "Idioma Sajón (Inglés o Alemán)",
+        "nivelExigido": "Niveles I, II y III (192 hs totales)",
+        "descripcion": "Nivel I requiere CBC completo aprobado; cada nivel siguiente requiere el anterior aprobado."
+      },
+      {
+        "id": "artl-idioma-latino",
+        "idioma": "Idioma Latino (Francés, Italiano o Portugués)",
+        "nivelExigido": "Niveles I, II y III (192 hs totales)",
+        "descripcion": "Nivel I requiere CBC completo aprobado; cada nivel siguiente requiere el anterior aprobado."
+      }
+    ],
+    "otrosRequisitos": [
+      {
+        "id": "artl-bachiller",
+        "tipo": "otro",
+        "nombre": "Título intermedio de Pre-Grado: Bachiller Universitario/a en Artes",
+        "descripcion": "1632 horas reloj: CBC completo (384 hs) + 4 Introductorias del Ciclo Troncal (384 hs) + 9 asignaturas del Ciclo Troncal o Ciclo Orientado (864 hs)."
+      }
+    ]
+  }
+}
