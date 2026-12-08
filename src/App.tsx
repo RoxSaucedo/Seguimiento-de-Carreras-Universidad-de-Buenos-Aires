@@ -13,6 +13,7 @@ import { ComplementaryRequirements } from './components/ComplementaryRequirement
 import { ActiveTab, Header } from './components/Header';
 import { PlanSelectorBar } from './components/PlanSelectorBar';
 import { ProgressSummary } from './components/ProgressSummary';
+import { FloatingProgress } from './components/FloatingProgress';
 import { StatusFilter, SubjectFilters } from './components/SubjectFilters';
 import { SubjectDetailDrawer } from './components/SubjectDetailDrawer';
 import { SubjectList } from './components/SubjectList';
@@ -481,6 +482,12 @@ export default function App() {
           <span>Sitio estático compatible con GitHub Pages</span>
         </div>
       </footer>
+        {activePlan && metrics && (
+          <FloatingProgress
+            metrics={metrics}
+            planLabel={`${activePlan.carrera} — ${activePlan.planNombre}`}
+          />
+        )}
 
       {activePlan && (
         <SubjectDetailDrawer
