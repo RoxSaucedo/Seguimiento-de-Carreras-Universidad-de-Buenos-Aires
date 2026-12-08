@@ -420,6 +420,26 @@
       "archivo": "ffyb-bioquimica-2023.json",
       "esEjemplo": false,
       "resumen": "11 cuatrimestres, 4148 h totales. Revisar resolución (ACS-2023-475 / RESCS-2023-1930)."
+    },
+    {
+      "id": "fagro-agronomia-2023",
+      "facultad": "Facultad de Agronomía",
+      "facultadSigla": "FAGRO",
+      "carrera": "Agronomía",
+      "planNombre": "Plan 2023 (modificación del plan 2021)",
+      "archivo": "fagro-agronomia-2023.json",
+      "esEjemplo": false,
+      "resumen": "11 cuatrimestres, 3752 h, 234,5 créditos. Vigencia 2024. Revisar número de resolución."
+    },
+    {
+      "id": "odo-odontologia-2021",
+      "facultad": "Facultad de Odontología",
+      "facultadSigla": "FODO",
+      "carrera": "Odontología",
+      "planNombre": "Plan 2021 (texto ordenado)",
+      "archivo": "fodo-odontologia-2021.json",
+      "esEjemplo": false,
+      "resumen": "5740 h totales, 56 obligatorias. Sin correlatividades de final en el texto."
     }
   ]
 }

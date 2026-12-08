@@ -1,0 +1,1240 @@
+{
+  "schemaVersion": 1,
+  "id": "odo-odontologia-2021",
+  "facultad": "Facultad de Odontología",
+  "facultadSigla": "FODO",
+  "carrera": "Odontología",
+  "planNombre": "Plan 2021 (texto ordenado)",
+  "anioPlan": 2021,
+  "esEjemplo": false,
+  "fuenteOficial": "Texto ordenado del plan 2021 (EX-2021-04547284-UBA-DMEDA#FODON; ACS-2021-299-UBA-SG#REC). Vigencia: 2022 (1º y 2º año), 2023 (3º año), 2024 (4º año). El plan anterior (Res. CS 2985/99 y 1253/10) caduca al cierre del ciclo 2026.",
+  "ultimaActualizacion": "2026-12-07",
+  "notasPlan": "Total: 5740 h (obligatorias 5652 h, 56 asignaturas: 6 del CBC y 50 del ciclo profesional; optativas 20 h; electiva 68 h). Según el régimen de correlatividades, todas las correlativas para cursar exigen materia aprobada. El texto no distingue correlatividades para rendir final, así que no se cargan. Regularidad: mínimo 3 asignaturas aprobadas en 2 años académicos consecutivos; plan completo en máximo 10 años. Ingreso: secundario completo, con excepción para mayores de 25 años con evaluación.",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "aprobada",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "odo-cbc1",
+      "codigo": "CBC1",
+      "nombre": "Química",
+      "tramo": "cbc",
+      "ciclo": "1º año (CBC)",
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-cbc2",
+      "codigo": "CBC2",
+      "nombre": "Matemática",
+      "tramo": "cbc",
+      "ciclo": "1º año (CBC)",
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-cbc3",
+      "codigo": "CBC3",
+      "nombre": "Física e Introducción a la Biofísica",
+      "tramo": "cbc",
+      "ciclo": "1º año (CBC)",
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-cbc4",
+      "codigo": "CBC4",
+      "nombre": "Biología e Introducción a la Biología Celular",
+      "tramo": "cbc",
+      "ciclo": "1º año (CBC)",
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-cbc5",
+      "codigo": "CBC5",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "1º año (CBC)",
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-cbc6",
+      "codigo": "CBC6",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "1º año (CBC)",
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n100",
+      "codigo": "N100",
+      "nombre": "Inglés Técnico",
+      "tramo": "carrera",
+      "ciclo": "2º año",
+      "cargaHorariaTotal": 40,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n101",
+      "codigo": "N101",
+      "nombre": "Anatomía General y Estomatológica",
+      "tramo": "carrera",
+      "ciclo": "2º año",
+      "cargaHorariaTotal": 204,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n102",
+      "codigo": "N102",
+      "nombre": "Bioquímica General",
+      "tramo": "carrera",
+      "ciclo": "2º año",
+      "cargaHorariaTotal": 68,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n103",
+      "codigo": "N103",
+      "nombre": "Histología y Embriología",
+      "tramo": "carrera",
+      "ciclo": "2º año",
+      "cargaHorariaTotal": 136,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n105",
+      "codigo": "N105",
+      "nombre": "Inmunología y Microbiología I",
+      "tramo": "carrera",
+      "ciclo": "2º año",
+      "cargaHorariaTotal": 68,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n102",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n103",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n106",
+      "codigo": "N106",
+      "nombre": "Biología Bucal",
+      "tramo": "carrera",
+      "ciclo": "2º año",
+      "cargaHorariaTotal": 86,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n102",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n103",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n108",
+      "codigo": "N108",
+      "nombre": "Biofísica Aplicada a la Práctica Odontológica",
+      "tramo": "carrera",
+      "ciclo": "2º año",
+      "cargaHorariaTotal": 68,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n102",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n110",
+      "codigo": "N110",
+      "nombre": "Inserción Temprana en la Clínica",
+      "tramo": "carrera",
+      "ciclo": "2º año",
+      "cargaHorariaTotal": 32,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n111",
+      "codigo": "N111",
+      "nombre": "Diagnóstico por Imágenes con Radiofísica Sanitaria",
+      "tramo": "carrera",
+      "ciclo": "2º año",
+      "cargaHorariaTotal": 68,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n103",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n201",
+      "codigo": "N201",
+      "nombre": "Fisiología",
+      "tramo": "carrera",
+      "ciclo": "3º año",
+      "cargaHorariaTotal": 204,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n106",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n108",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n202",
+      "codigo": "N202",
+      "nombre": "Patología General",
+      "tramo": "carrera",
+      "ciclo": "3º año",
+      "cargaHorariaTotal": 68,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n105",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n106",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n203",
+      "codigo": "N203",
+      "nombre": "Materiales Dentales I",
+      "tramo": "carrera",
+      "ciclo": "3º año",
+      "cargaHorariaTotal": 32,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n108",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n204",
+      "codigo": "N204",
+      "nombre": "Preclínica de Odontología Restauradora I",
+      "tramo": "carrera",
+      "ciclo": "3º año",
+      "cargaHorariaTotal": 32,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n101",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n110",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n205",
+      "codigo": "N205",
+      "nombre": "Microbiología II",
+      "tramo": "carrera",
+      "ciclo": "3º año",
+      "cargaHorariaTotal": 32,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n105",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n206",
+      "codigo": "N206",
+      "nombre": "Odontología Preventiva y Mínimamente Invasiva I",
+      "tramo": "carrera",
+      "ciclo": "3º año",
+      "cargaHorariaTotal": 136,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n105",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n106",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n110",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n111",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n207",
+      "codigo": "N207",
+      "nombre": "Odontología Preventiva y Mínimamente Invasiva II",
+      "tramo": "carrera",
+      "ciclo": "3º año",
+      "cargaHorariaTotal": 68,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n204",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n206",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n208",
+      "codigo": "N208",
+      "nombre": "Preclínica de Odontología Restauradora II",
+      "tramo": "carrera",
+      "ciclo": "3º año",
+      "cargaHorariaTotal": 136,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n203",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n204",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n206",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n209",
+      "codigo": "N209",
+      "nombre": "Endodoncia I",
+      "tramo": "carrera",
+      "ciclo": "3º año",
+      "cargaHorariaTotal": 68,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n204",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n206",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n211",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n210",
+      "codigo": "N210",
+      "nombre": "Patología Bucal",
+      "tramo": "carrera",
+      "ciclo": "3º año",
+      "cargaHorariaTotal": 68,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n202",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n211",
+      "codigo": "N211",
+      "nombre": "Preclínica Quirúrgica y Anestesia",
+      "tramo": "carrera",
+      "ciclo": "3º año",
+      "cargaHorariaTotal": 28,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n101",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n110",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n212",
+      "codigo": "N212",
+      "nombre": "Materiales Dentales II",
+      "tramo": "carrera",
+      "ciclo": "3º año",
+      "cargaHorariaTotal": 68,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n203",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n213",
+      "codigo": "N213",
+      "nombre": "Bioética y Ejercicio Profesional",
+      "tramo": "carrera",
+      "ciclo": "3º año",
+      "cargaHorariaTotal": 32,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n110",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n214",
+      "codigo": "N214",
+      "nombre": "Introducción a la Periodoncia",
+      "tramo": "carrera",
+      "ciclo": "3º año",
+      "cargaHorariaTotal": 32,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n206",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n302",
+      "codigo": "N302",
+      "nombre": "Preclínica de Rehabilitación Protética",
+      "tramo": "carrera",
+      "ciclo": "4º año",
+      "cargaHorariaTotal": 272,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n208",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n212",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n303",
+      "codigo": "N303",
+      "nombre": "Farmacología",
+      "tramo": "carrera",
+      "ciclo": "4º año",
+      "cargaHorariaTotal": 136,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n201",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n205",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n304",
+      "codigo": "N304",
+      "nombre": "Medicina Interna en la Práctica Odontológica",
+      "tramo": "carrera",
+      "ciclo": "4º año",
+      "cargaHorariaTotal": 160,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n201",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n210",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n305",
+      "codigo": "N305",
+      "nombre": "Historia de la Odontología",
+      "tramo": "carrera",
+      "ciclo": "4º año",
+      "cargaHorariaTotal": 20,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n306",
+      "codigo": "N306",
+      "nombre": "Bioestadística y Metodología de la Investigación",
+      "tramo": "carrera",
+      "ciclo": "4º año",
+      "cargaHorariaTotal": 32,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n100",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n308",
+      "codigo": "N308",
+      "nombre": "Endodoncia II",
+      "tramo": "carrera",
+      "ciclo": "4º año",
+      "cargaHorariaTotal": 148,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n208",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n209",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n210",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n309",
+      "codigo": "N309",
+      "nombre": "Periodoncia",
+      "tramo": "carrera",
+      "ciclo": "4º año",
+      "cargaHorariaTotal": 148,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n207",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n210",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n214",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n310",
+      "codigo": "N310",
+      "nombre": "Odontología Restauradora",
+      "tramo": "carrera",
+      "ciclo": "4º año",
+      "cargaHorariaTotal": 148,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n207",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n208",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n212",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n311",
+      "codigo": "N311",
+      "nombre": "Cirugía y Traumatología Bucomaxilofacial I",
+      "tramo": "carrera",
+      "ciclo": "4º año",
+      "cargaHorariaTotal": 120,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n111",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n202",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n211",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n401",
+      "codigo": "N401",
+      "nombre": "Odontología Rehabilitadora Integral",
+      "tramo": "carrera",
+      "ciclo": "5º año",
+      "cargaHorariaTotal": 360,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n302",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n308",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n309",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n310",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n402",
+      "codigo": "N402",
+      "nombre": "Cirugía y Traumatología Bucomaxilofacial II",
+      "tramo": "carrera",
+      "ciclo": "5º año",
+      "cargaHorariaTotal": 148,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n303",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n304",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n311",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n403",
+      "codigo": "N403",
+      "nombre": "Odontología Integral de Niños y Adolescentes",
+      "tramo": "carrera",
+      "ciclo": "5º año",
+      "cargaHorariaTotal": 280,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n303",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n304",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n308",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n309",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n310",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n311",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n404",
+      "codigo": "N404",
+      "nombre": "Medicina Bucal I",
+      "tramo": "carrera",
+      "ciclo": "5º año",
+      "cargaHorariaTotal": 68,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n304",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n405",
+      "codigo": "N405",
+      "nombre": "Materiales Dentales III",
+      "tramo": "carrera",
+      "ciclo": "5º año",
+      "cargaHorariaTotal": 32,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n302",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n406",
+      "codigo": "N406",
+      "nombre": "Nuevas Tecnologías en Odontología Rehabilitadora",
+      "tramo": "carrera",
+      "ciclo": "5º año",
+      "cargaHorariaTotal": 68,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n302",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n407",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n407",
+      "codigo": "N407",
+      "nombre": "Diagnóstico por Imágenes II",
+      "tramo": "carrera",
+      "ciclo": "5º año",
+      "cargaHorariaTotal": 68,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n311",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n408",
+      "codigo": "N408",
+      "nombre": "Módulo Asistencial Integrado de Baja Complejidad",
+      "tramo": "carrera",
+      "ciclo": "5º año",
+      "cargaHorariaTotal": 68,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n308",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n310",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n409",
+      "codigo": "N409",
+      "nombre": "Epidemiología y Salud de las Poblaciones",
+      "tramo": "carrera",
+      "ciclo": "5º año",
+      "cargaHorariaTotal": 52,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n207",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n501",
+      "codigo": "N501",
+      "nombre": "Odontología Integral Adultos (PPS)",
+      "tramo": "carrera",
+      "ciclo": "6º año",
+      "cargaHorariaTotal": 296,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n401",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n402",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n404",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n405",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n406",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n502",
+      "codigo": "N502",
+      "nombre": "Cirugía y Traumatología Bucomaxilofacial III",
+      "tramo": "carrera",
+      "ciclo": "6º año",
+      "cargaHorariaTotal": 148,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n402",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n404",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n503",
+      "codigo": "N503",
+      "nombre": "Articulación Docencia-Servicio-Investigación (Práctica Social Educativa)",
+      "tramo": "carrera",
+      "ciclo": "6º año",
+      "cargaHorariaTotal": 160,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n403",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n408",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n409",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n504",
+      "codigo": "N504",
+      "nombre": "Medicina Bucal II",
+      "tramo": "carrera",
+      "ciclo": "6º año",
+      "cargaHorariaTotal": 68,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n404",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n505",
+      "codigo": "N505",
+      "nombre": "Módulo Asistencial de Urgencias Odontológicas",
+      "tramo": "carrera",
+      "ciclo": "6º año",
+      "cargaHorariaTotal": 32,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n304",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n308",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n402",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n506",
+      "codigo": "N506",
+      "nombre": "Ortodoncia I",
+      "tramo": "carrera",
+      "ciclo": "6º año",
+      "cargaHorariaTotal": 68,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n403",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n407",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n409",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n507",
+      "codigo": "N507",
+      "nombre": "Odontología Legal y Forense",
+      "tramo": "carrera",
+      "ciclo": "6º año",
+      "cargaHorariaTotal": 32,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n213",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n401",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n508",
+      "codigo": "N508",
+      "nombre": "Sistema de Salud y Gestión Clínica",
+      "tramo": "carrera",
+      "ciclo": "6º año",
+      "cargaHorariaTotal": 52,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n409",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n507",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n509",
+      "codigo": "N509",
+      "nombre": "Odontología Integral para el Adulto Mayor",
+      "tramo": "carrera",
+      "ciclo": "6º año",
+      "cargaHorariaTotal": 182,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n401",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n404",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n601",
+      "codigo": "N601",
+      "nombre": "Riesgo Sistémico de la Patología Buco-Dental",
+      "tramo": "carrera",
+      "ciclo": "6º año · módulo electivo",
+      "cargaHorariaTotal": 68,
+      "esObligatoria": false,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n602",
+      "codigo": "N602",
+      "nombre": "Atención Odontológica en Pacientes con Discapacidad",
+      "tramo": "carrera",
+      "ciclo": "6º año · módulo electivo",
+      "cargaHorariaTotal": 68,
+      "esObligatoria": false,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n603",
+      "codigo": "N603",
+      "nombre": "Ortodoncia II",
+      "tramo": "carrera",
+      "ciclo": "6º año · módulo electivo",
+      "cargaHorariaTotal": 68,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n506",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n604",
+      "codigo": "N604",
+      "nombre": "Programa Rural de Atención Odontológica",
+      "tramo": "carrera",
+      "ciclo": "6º año · módulo electivo",
+      "cargaHorariaTotal": 68,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n409",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n605",
+      "codigo": "N605",
+      "nombre": "Traumatismos Dentarios",
+      "tramo": "carrera",
+      "ciclo": "6º año · módulo electivo",
+      "cargaHorariaTotal": 68,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n308",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n309",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n402",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n606",
+      "codigo": "N606",
+      "nombre": "Tomografía Computada en la Práctica Clínica Odontológica",
+      "tramo": "carrera",
+      "ciclo": "6º año · módulo electivo",
+      "cargaHorariaTotal": 68,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n406",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n407",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    },
+    {
+      "id": "odo-n607",
+      "codigo": "N607",
+      "nombre": "Atención Integral de Pacientes con Sequedad Bucal",
+      "tramo": "carrera",
+      "ciclo": "6º año · módulo electivo",
+      "cargaHorariaTotal": 68,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n404",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": []
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 1,
+      "descripcion": "Asignatura optativa de 20 h.",
+      "sugeridas": []
+    },
+    "otrosRequisitos": [
+      {
+        "id": "electiva-asistencial",
+        "tipo": "otro",
+        "nombre": "Electiva del Módulo Electivo Asistencial Orientado",
+        "descripcion": "1 asignatura (68 h) del módulo electivo de 6º año.",
+        "valorObjetivo": 1,
+        "unidad": "asignatura"
+      },
+      {
+        "id": "pps-n501",
+        "tipo": "practica",
+        "nombre": "Práctica Profesional Supervisada",
+        "descripcion": "Incluida en Odontología Integral Adultos (N501, 296 h).",
+        "valorObjetivo": 296,
+        "unidad": "horas"
+      }
+    ]
+  }
+}
