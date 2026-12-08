@@ -400,6 +400,26 @@
       "archivo": "fiuba-bioingenieria-2024.json",
       "esEjemplo": false,
       "resumen": "ACS-2024-372. 250 créditos (4000 hs) en 11 cuatrimestres: CBC (38 cr), 33 obligatorias (184 cr), 16 cr electivas, TIF (12 cr / 192 hs PPS), Inglés y Bachiller."
+    },
+    {
+      "id": "ffyb-farmacia-2023",
+      "facultad": "Facultad de Farmacia y Bioquímica",
+      "facultadSigla": "FFYB",
+      "carrera": "Farmacia",
+      "planNombre": "Plan 2023 (texto ordenado)",
+      "archivo": "ffyb-farmacia-2023.json",
+      "esEjemplo": false,
+      "resumen": "10 cuatrimestres, 3934 h lectivas. Revisar resolución (ACS-2023-474 / RESCS-2023-1929)."
+    },
+    {
+      "id": "ffyb-bioquimica-2023",
+      "facultad": "Facultad de Farmacia y Bioquímica",
+      "facultadSigla": "FFYB",
+      "carrera": "Bioquímica",
+      "planNombre": "Plan 2023 (texto ordenado)",
+      "archivo": "ffyb-bioquimica-2023.json",
+      "esEjemplo": false,
+      "resumen": "11 cuatrimestres, 4148 h totales. Revisar resolución (ACS-2023-475 / RESCS-2023-1930)."
     }
   ]
 }
