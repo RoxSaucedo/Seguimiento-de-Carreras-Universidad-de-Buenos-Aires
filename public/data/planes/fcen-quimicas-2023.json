@@ -9,7 +9,7 @@
   "esEjemplo": false,
   "fuenteOficial": "Texto ordenado 2023 (EX-2023-02232766-UBA-DEG#FCEN; RESCD-2023-1000-E-UBA-DCT#FCEN; ACS-2023-266-UBA-SG#REC). Extraído de comision-quimica.exactas.uba.ar (CS-23-1035).",
   "ultimaActualizacion": "2026-12-07",
-  "notasPlan": "Carga parcial: el texto del PDF se cortó antes de la sección de optativas, la vigencia y las notas. Por eso no se cargan las optativas. Totales del texto: CBC 608 h, ciclo general 2840 h, ciclo específico 680 h (electivas 240 h y optativas 240 h, cada una de hasta 80 h). Trabajo Final: 200 h. El texto exige TP aprobado para cursar y final aprobado para rendir cada correlativa. Las horas de cada asignatura son CHT (total).",
+  "notasPlan": "Carga parcial. El PDF no trae las horas ni las correlatividades de las optativas (solo sus nombres), ni la lista completa de electivas con horas. Vigencia: desde el ciclo lectivo siguiente a la aprobación del Consejo Superior (RESCS-2023-1035). Transición: el plan 1987 (Res. CS 1888/87 y 2646/88) vence en los exámenes complementarios del ciclo 2029. Totales del texto: CBC 608 h, ciclo general 2840 h, ciclo específico 680 h (electivas 240 h y optativas 240 h, hasta 80 h cada una). Trabajo Final: 200 h. El texto exige TP aprobado para cursar y final aprobado para rendir cada correlativa. Las horas son CHT (total).",
   "reglaCorrelativasPorDefecto": {
     "paraCursar": "regular",
     "paraFinal": "aprobada"
