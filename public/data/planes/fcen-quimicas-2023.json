@@ -1,0 +1,1771 @@
+{
+  "schemaVersion": 1,
+  "id": "fcen-quimicas-2023",
+  "facultad": "Facultad de Ciencias Exactas y Naturales",
+  "facultadSigla": "FCEN",
+  "carrera": "Licenciatura en Ciencias Químicas",
+  "planNombre": "Plan 2023 (texto ordenado, parcial)",
+  "anioPlan": 2023,
+  "esEjemplo": false,
+  "fuenteOficial": "Texto ordenado 2023 (EX-2023-02232766-UBA-DEG#FCEN; RESCD-2023-1000-E-UBA-DCT#FCEN; ACS-2023-266-UBA-SG#REC). Extraído de comision-quimica.exactas.uba.ar (CS-23-1035).",
+  "ultimaActualizacion": "2026-12-07",
+  "notasPlan": "Carga parcial: el texto del PDF se cortó antes de la sección de optativas, la vigencia y las notas. Por eso no se cargan las optativas. Totales del texto: CBC 608 h, ciclo general 2840 h, ciclo específico 680 h (electivas 240 h y optativas 240 h, cada una de hasta 80 h). Trabajo Final: 200 h. El texto exige TP aprobado para cursar y final aprobado para rendir cada correlativa. Las horas de cada asignatura son CHT (total).",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "exq-cbc1",
+      "codigo": "CBC1",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "1º año (CBC)",
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "exq-cbc2",
+      "codigo": "CBC2",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "1º año (CBC)",
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "exq-cbc3",
+      "codigo": "CBC3",
+      "nombre": "Química",
+      "tramo": "cbc",
+      "ciclo": "1º año (CBC)",
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "exq-cbc4",
+      "codigo": "CBC4",
+      "nombre": "Física",
+      "tramo": "cbc",
+      "ciclo": "1º año (CBC)",
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "exq-cbc5",
+      "codigo": "CBC5",
+      "nombre": "Análisis Matemático A",
+      "tramo": "cbc",
+      "ciclo": "1º año (CBC)",
+      "cargaHorariaTotal": 144,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "exq-cbc6",
+      "codigo": "CBC6",
+      "nombre": "Álgebra",
+      "tramo": "cbc",
+      "ciclo": "1º año (CBC)",
+      "cargaHorariaTotal": 144,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "exq-07",
+      "codigo": "7",
+      "nombre": "Química General",
+      "tramo": "carrera",
+      "ciclo": "Ciclo general · 2-1",
+      "cargaHorariaTotal": 176,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "exq-08",
+      "codigo": "8",
+      "nombre": "Análisis Matemático 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo general · 2-2",
+      "cargaHorariaTotal": 160,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "exq-09",
+      "codigo": "9",
+      "nombre": "Química Inorgánica 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo general · 2-3",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-07",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-07",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "exq-10",
+      "codigo": "10",
+      "nombre": "Análisis Matemático 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo general · 2-4",
+      "cargaHorariaTotal": 160,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-08",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-08",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "exq-11",
+      "codigo": "11",
+      "nombre": "Física 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo general · 2-5",
+      "cargaHorariaTotal": 130,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "exq-12",
+      "codigo": "12",
+      "nombre": "Química Orgánica 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo general · 3-1",
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        },
+        {
+          "materiaId": "exq-07",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        },
+        {
+          "materiaId": "exq-07",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "exq-13",
+      "codigo": "13",
+      "nombre": "Laboratorio 1 de Química Orgánica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo general · 3-2",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-12",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-12",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "exq-14",
+      "codigo": "14",
+      "nombre": "Estadística 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo general · 3-3",
+      "cargaHorariaTotal": 39,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "exq-15",
+      "codigo": "15",
+      "nombre": "Física 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo general · 3-4",
+      "cargaHorariaTotal": 128,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        },
+        {
+          "materiaId": "exq-11",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        },
+        {
+          "materiaId": "exq-11",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "exq-16",
+      "codigo": "16",
+      "nombre": "Laboratorio de Física",
+      "tramo": "carrera",
+      "ciclo": "Ciclo general · 3-5",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-15",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-15",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "exq-17",
+      "codigo": "17",
+      "nombre": "Química Inorgánica 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo general · 3-6",
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-09",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "exq-12",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "exq-12",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "exq-18",
+      "codigo": "18",
+      "nombre": "Química Orgánica 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo general · 3-7",
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-12",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-12",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "exq-19",
+      "codigo": "19",
+      "nombre": "Laboratorio 2 de Química Orgánica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo general · 3-8",
+      "cargaHorariaTotal": 78,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-18",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-18",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "exq-20",
+      "codigo": "20",
+      "nombre": "Estadística 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo general · 3-9",
+      "cargaHorariaTotal": 39,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-14",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-14",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "exq-21",
+      "codigo": "21",
+      "nombre": "Química Analítica 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo general · 4-1",
+      "cargaHorariaTotal": 128,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-09",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "exq-20",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "exq-20",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "exq-22",
+      "codigo": "22",
+      "nombre": "Introducción a Química Biológica y Microbiología",
+      "tramo": "carrera",
+      "ciclo": "Ciclo general · 4-2",
+      "cargaHorariaTotal": 192,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-12",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-12",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "exq-23",
+      "codigo": "23",
+      "nombre": "Química Analítica 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo general · 4-3",
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-21",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "exq-17",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "exq-17",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "exq-24",
+      "codigo": "24",
+      "nombre": "Química Física 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo general · 4-4",
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-15",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "exq-16",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "exq-21",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "exq-10",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "exq-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "exq-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "exq-10",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "exq-25",
+      "codigo": "25",
+      "nombre": "Métodos Espectroscópicos en Química Orgánica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo general · 4-5",
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-19",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "exq-24",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-19",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "exq-24",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "exq-26",
+      "codigo": "26",
+      "nombre": "Química Biológica del Metabolismo",
+      "tramo": "carrera",
+      "ciclo": "Ciclo general · 4-6",
+      "cargaHorariaTotal": 144,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-18",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "exq-22",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "exq-22",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "exq-27",
+      "codigo": "27",
+      "nombre": "Química Física 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo general · 5-1",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-24",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-24",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "exq-28",
+      "codigo": "28",
+      "nombre": "Química de Materiales",
+      "tramo": "carrera",
+      "ciclo": "Ciclo general · 5-2",
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-25",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "exq-23",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "exq-24",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "exq-23",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "exq-24",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "exq-29",
+      "codigo": "29",
+      "nombre": "Química Orgánica Analítica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo general · 5-3",
+      "cargaHorariaTotal": 112,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-25",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-25",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "exq-30",
+      "codigo": "30",
+      "nombre": "Química Física 3",
+      "tramo": "carrera",
+      "ciclo": "Ciclo general · 5-4",
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-24",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-24",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "exq-31",
+      "codigo": "31",
+      "nombre": "Laboratorio 1 de Química Física",
+      "tramo": "carrera",
+      "ciclo": "Ciclo general · 5-5",
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-30",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-30",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "exq-32",
+      "codigo": "32",
+      "nombre": "Laboratorio 2 de Química Física",
+      "tramo": "carrera",
+      "ciclo": "Ciclo general · 5-6",
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-27",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-27",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "exq-33",
+      "codigo": "33",
+      "nombre": "Química Industrial",
+      "tramo": "carrera",
+      "ciclo": "Ciclo general · 5-7",
+      "cargaHorariaTotal": 144,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-19",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "exq-21",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "exq-10",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "exq-11",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-19",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "exq-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "exq-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "exq-11",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "exq-34",
+      "codigo": "34",
+      "nombre": "Nociones de Toxicología y Química Legal",
+      "tramo": "carrera",
+      "ciclo": "Ciclo general · 5-8",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-26",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "exq-21",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-26",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "exq-21",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "exq-35",
+      "codigo": "35",
+      "nombre": "Práctica Social Educativa",
+      "tramo": "carrera",
+      "ciclo": "Ciclo general",
+      "cargaHorariaTotal": 42,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Bimestral."
+    },
+    {
+      "id": "exq-tf",
+      "codigo": "TF",
+      "nombre": "Trabajo Final",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico",
+      "cargaHorariaTotal": 200,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Se cursa después de aprobar al menos el 75% del ciclo de formación general (regla no cargada como correlativa)."
+    },
+    {
+      "id": "exq-e01",
+      "codigo": "E01",
+      "nombre": "Análisis Estructural de Materiales Poliméricos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-18",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-18",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: C."
+    },
+    {
+      "id": "exq-e02",
+      "codigo": "E02",
+      "nombre": "Análisis Sensorial",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-14",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-14",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: C."
+    },
+    {
+      "id": "exq-e03",
+      "codigo": "E03",
+      "nombre": "Aspectos Físicos y Químicos de los Alimentos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-29",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-29",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: T."
+    },
+    {
+      "id": "exq-e04",
+      "codigo": "E04",
+      "nombre": "Aspectos Químicos de la Contaminación Ambiental",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-18",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-18",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: C."
+    },
+    {
+      "id": "exq-e05",
+      "codigo": "E05",
+      "nombre": "Biotecnología Ambiental Microbiana",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-22",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-22",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: B."
+    },
+    {
+      "id": "exq-e06",
+      "codigo": "E06",
+      "nombre": "Biotecnología Bacteriana Industrial",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-22",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-22",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: B."
+    },
+    {
+      "id": "exq-e07",
+      "codigo": "E07",
+      "nombre": "Caracterización de Sólidos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-28",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-28",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: C."
+    },
+    {
+      "id": "exq-e08",
+      "codigo": "E08",
+      "nombre": "Ciencia de Datos Aplicada a Procesos Químicos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-33",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-33",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: B."
+    },
+    {
+      "id": "exq-e09",
+      "codigo": "E09",
+      "nombre": "Conceptos de Biología Molecular",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-22",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-22",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: B."
+    },
+    {
+      "id": "exq-e10",
+      "codigo": "E10",
+      "nombre": "Contaminantes Químicos en Alimentos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-29",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "exq-34",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-29",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "exq-34",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: C."
+    },
+    {
+      "id": "exq-e11",
+      "codigo": "E11",
+      "nombre": "Desarrollo de Productos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-e03",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "exq-e23",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-e03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "exq-e23",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: C."
+    },
+    {
+      "id": "exq-e12",
+      "codigo": "E12",
+      "nombre": "Electroanálisis",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-23",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-23",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: C."
+    },
+    {
+      "id": "exq-e13",
+      "codigo": "E13",
+      "nombre": "Espectrometría de Masa Avanzada",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-25",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-25",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: B."
+    },
+    {
+      "id": "exq-e14",
+      "codigo": "E14",
+      "nombre": "Espectroscopía RMN",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-25",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-25",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: B."
+    },
+    {
+      "id": "exq-e15",
+      "codigo": "E15",
+      "nombre": "Fundamentos Químicos de la Economía del Hidrógeno",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-18",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "exq-23",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "exq-23",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: C."
+    },
+    {
+      "id": "exq-e16",
+      "codigo": "E16",
+      "nombre": "Genética Molecular Bacteriana I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-22",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-22",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: B."
+    },
+    {
+      "id": "exq-e17",
+      "codigo": "E17",
+      "nombre": "Inmunobiotecnología",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-22",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-22",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: C."
+    },
+    {
+      "id": "exq-e18",
+      "codigo": "E18",
+      "nombre": "Métodos Avanzados de Análisis de Alimentos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-29",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-29",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: C."
+    },
+    {
+      "id": "exq-e19",
+      "codigo": "E19",
+      "nombre": "Métodos Cromatográficos: CG, HPLC",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-18",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "exq-23",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "exq-23",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: C."
+    },
+    {
+      "id": "exq-e20",
+      "codigo": "E20",
+      "nombre": "Métodos Instrumentales en Química Ambiental",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-23",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-23",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: C."
+    },
+    {
+      "id": "exq-e21",
+      "codigo": "E21",
+      "nombre": "Microbiología de Alimentos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-29",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-29",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: C."
+    },
+    {
+      "id": "exq-e22",
+      "codigo": "E22",
+      "nombre": "Nanomateriales Inorgánicos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-28",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-28",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: C."
+    },
+    {
+      "id": "exq-e23",
+      "codigo": "E23",
+      "nombre": "Operaciones Unitarias de Preservación de Alimentos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-33",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-33",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: C."
+    },
+    {
+      "id": "exq-e24",
+      "codigo": "E24",
+      "nombre": "Operaciones Unitarias en Procesos y Bioprocesos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-33",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-33",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: C."
+    },
+    {
+      "id": "exq-e25",
+      "codigo": "E25",
+      "nombre": "Protección Ambiental e Higiene Industrial",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-33",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-33",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: C."
+    },
+    {
+      "id": "exq-e26",
+      "codigo": "E26",
+      "nombre": "Química de Coordinación y Organometálica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-13",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-13",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: C."
+    },
+    {
+      "id": "exq-e27",
+      "codigo": "E27",
+      "nombre": "Química de Sistemas Acuosos Naturales",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-07",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "exq-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "exq-08",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "exq-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "exq-08",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: C."
+    },
+    {
+      "id": "exq-e28",
+      "codigo": "E28",
+      "nombre": "Química Medicinal",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-26",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-26",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: C."
+    },
+    {
+      "id": "exq-e29",
+      "codigo": "E29",
+      "nombre": "Química Sustentable",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-18",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-18",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: C."
+    },
+    {
+      "id": "exq-e30",
+      "codigo": "E30",
+      "nombre": "Química y Físico-Química de Sólidos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-28",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-28",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: C."
+    },
+    {
+      "id": "exq-e31",
+      "codigo": "E31",
+      "nombre": "Reactores y Biorreactores",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-33",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-33",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: C."
+    },
+    {
+      "id": "exq-e32",
+      "codigo": "E32",
+      "nombre": "Reología de Materiales",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-28",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-28",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: B."
+    },
+    {
+      "id": "exq-e33",
+      "codigo": "E33",
+      "nombre": "Síntesis de Materiales Poliméricos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-18",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-18",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: C."
+    },
+    {
+      "id": "exq-e34",
+      "codigo": "E34",
+      "nombre": "Síntesis Orgánica A",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-18",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-18",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: C."
+    },
+    {
+      "id": "exq-e35",
+      "codigo": "E35",
+      "nombre": "Sistemas Autoensamblados",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-18",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "exq-27",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "exq-27",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: C."
+    },
+    {
+      "id": "exq-e36",
+      "codigo": "E36",
+      "nombre": "Sistemas Electroquímicos de Almacenamiento y Conversión de Energía",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-31",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "exq-32",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-31",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "exq-32",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: C."
+    },
+    {
+      "id": "exq-e37",
+      "codigo": "E37",
+      "nombre": "Técnicas Espectroscópicas Avanzadas",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-23",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-23",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: C."
+    },
+    {
+      "id": "exq-e38",
+      "codigo": "E38",
+      "nombre": "Tópicos de Química Farmacológica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-26",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-26",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: B."
+    },
+    {
+      "id": "exq-e39",
+      "codigo": "E39",
+      "nombre": "Virología",
+      "tramo": "carrera",
+      "ciclo": "Ciclo específico · electiva",
+      "cargaHorariaTotal": 80,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "exq-22",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "exq-22",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Período: B."
+    }
+  ]
+}

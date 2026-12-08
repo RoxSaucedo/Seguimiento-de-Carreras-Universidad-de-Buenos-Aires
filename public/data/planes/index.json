@@ -440,6 +440,16 @@
       "archivo": "fodo-odontologia-2021.json",
       "esEjemplo": false,
       "resumen": "5740 h totales, 56 obligatorias. Sin correlatividades de final en el texto."
+    },
+    {
+      "id": "fcen-quimicas-2023",
+      "facultad": "Facultad de Ciencias Exactas y Naturales",
+      "facultadSigla": "FCEN",
+      "carrera": "Licenciatura en Ciencias Químicas",
+      "planNombre": "Plan 2023 (texto ordenado, parcial)",
+      "archivo": "fcen-quimicas-2023.json",
+      "esEjemplo": false,
+      "resumen": "Parcial: faltan optativas y vigencia en el PDF. CBC 608 h, ciclo general 2840 h."
     }
   ]
 }
