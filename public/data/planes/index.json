@@ -402,6 +402,106 @@
       "resumen": "ACS-2024-372. 250 créditos (4000 hs) en 11 cuatrimestres: CBC (38 cr), 33 obligatorias (184 cr), 16 cr electivas, TIF (12 cr / 192 hs PPS), Inglés y Bachiller."
     },
     {
+      "id": "fauba-agronomia-2023",
+      "facultad": "Facultad de Agronomía",
+      "facultadSigla": "FAUBA",
+      "carrera": "Agronomía (Título: Ingeniero/a Agrónomo/a)",
+      "planNombre": "Plan 2021 — T.O. 2023 (ACS-2023-305)",
+      "archivo": "fauba-agronomia-2023.json",
+      "esEjemplo": false,
+      "resumen": "Plan 2021 (Texto Ordenado 2023, ACS-2023-305). 234,5 créditos / 3752 hs en 11 cuatrimestres: CBC (6 materias, 35 cr), 48 obligatorias (184 cr), 13,5 cr electivas, 2 cr optativas y Bachiller Universitario."
+    },
+    {
+      "id": "fauba-ciencias-ambientales-2021",
+      "facultad": "Facultad de Agronomía",
+      "facultadSigla": "FAUBA",
+      "carrera": "Licenciatura en Ciencias Ambientales",
+      "planNombre": "Plan 2017 — T.O. 2021 (ACS-2021-77)",
+      "archivo": "fauba-ciencias-ambientales-2021.json",
+      "esEjemplo": false,
+      "resumen": "Plan 2017 (T.O. 2021, ACS-2021-77). 211,5 créditos / 3384 hs en 11 cuatrimestres: CBC (6 materias, 35 cr), 39 obligatorias (156,5 cr), electivas, optativas y Trabajo Final."
+    },
+    {
+      "id": "fauba-gestion-agroalimentos-2018",
+      "facultad": "Facultad de Agronomía",
+      "facultadSigla": "FAUBA",
+      "carrera": "Licenciatura en Gestión de Agroalimentos",
+      "planNombre": "Plan 2018 (Res. CS 8555/17)",
+      "archivo": "fauba-gestion-agroalimentos-2018.json",
+      "esEjemplo": false,
+      "resumen": "Compartida FAUBA–FCV (Res. CS 8555/17). 163,5 créditos / 2616 hs en 10 cuatrimestres: CBC (6 materias, 32 cr), 27 obligatorias, electivas, optativas y Trabajo Final."
+    },
+    {
+      "id": "fauba-leaa-2021",
+      "facultad": "Facultad de Agronomía",
+      "facultadSigla": "FAUBA",
+      "carrera": "Licenciatura en Economía y Administración Agrarias",
+      "planNombre": "Plan 2017 — Modif. 2021 (ARCD-2021-285)",
+      "archivo": "fauba-leaa-2021.json",
+      "esEjemplo": false,
+      "resumen": "Plan 2017 modif. 2021 (ARCD-2021-285). 162,5 créditos / 2600 hs en 9 cuatrimestres: CBC (6 materias, 26 cr), 30 obligatorias, electivas y Trabajo Final."
+    },
+    {
+      "id": "fauba-planificacion-paisaje-2005",
+      "facultad": "Facultad de Agronomía",
+      "facultadSigla": "FAUBA",
+      "carrera": "Licenciatura en Planificación y Diseño del Paisaje",
+      "planNombre": "Plan 2005 (Res. CS 5115/05)",
+      "archivo": "fauba-planificacion-paisaje-2005.json",
+      "esEjemplo": false,
+      "resumen": "Compartida FAUBA–FADU (Res. CS 5115/05). 3360 hs en 5 años: CBC (7 materias, 630 hs) y 33 asignaturas del Ciclo Profesional."
+    },
+    {
+      "id": "fauba-profesorado-ambientales-2021",
+      "facultad": "Facultad de Agronomía",
+      "facultadSigla": "FAUBA",
+      "carrera": "Profesorado de Enseñanza Secundaria y Superior en Ciencias Ambientales",
+      "planNombre": "Plan 2021 (RESCS-2021-1121 / ACS-2021-300)",
+      "archivo": "fauba-profesorado-ambientales-2021.json",
+      "esEjemplo": false,
+      "resumen": "RESCS-2021-1121 / ACS-2021-300. 182 créditos / 2912 hs en 10 cuatrimestres: CBC (6 materias, 35 cr) y 34 asignaturas de grado y formación docente."
+    },
+    {
+      "id": "fauba-tu-florihorticola-2024",
+      "facultad": "Facultad de Agronomía",
+      "facultadSigla": "FAUBA",
+      "carrera": "Tecnicatura Universitaria en Producción Florihortícola",
+      "planNombre": "Plan 2024 (ARCD-2023-277)",
+      "archivo": "fauba-tu-florihorticola-2024.json",
+      "esEjemplo": false,
+      "resumen": "Pregrado de 3 años (90 créditos / 1440 hs): 3 materias CBC (16 cr), 20 obligatorias FAUBA (70 cr) y 4 créditos electivos."
+    },
+    {
+      "id": "fauba-tu-jardineria-2024",
+      "facultad": "Facultad de Agronomía",
+      "facultadSigla": "FAUBA",
+      "carrera": "Tecnicatura Universitaria en Jardinería",
+      "planNombre": "Plan 2024 (ARCD-2023-252)",
+      "archivo": "fauba-tu-jardineria-2024.json",
+      "esEjemplo": false,
+      "resumen": "Pregrado de 3 años (90,5 créditos / 1448 hs): 3 materias CBC (16 cr), 21 obligatorias FAUBA (70,5 cr) y 4 créditos electivos."
+    },
+    {
+      "id": "fauba-tu-produccion-vegetal-organica-2024",
+      "facultad": "Facultad de Agronomía",
+      "facultadSigla": "FAUBA",
+      "carrera": "Tecnicatura Universitaria en Producción Vegetal Orgánica",
+      "planNombre": "Plan 2024 (ARCD-2023-253)",
+      "archivo": "fauba-tu-produccion-vegetal-organica-2024.json",
+      "esEjemplo": false,
+      "resumen": "Pregrado de 3 años (97 créditos / 1552 hs): 3 materias CBC (16 cr), 27 obligatorias FAUBA (79 cr) y 2 créditos electivos."
+    },
+    {
+      "id": "fauba-tu-turismo-rural-2024",
+      "facultad": "Facultad de Agronomía",
+      "facultadSigla": "FAUBA",
+      "carrera": "Tecnicatura Universitaria en Turismo Rural",
+      "planNombre": "Plan 2024 (ARCD-2023-61)",
+      "archivo": "fauba-tu-turismo-rural-2024.json",
+      "esEjemplo": false,
+      "resumen": "Pregrado de 3 años (88 créditos / 1408 hs): 3 materias CBC (12 cr), 22 obligatorias FAUBA (70 cr) y 6 créditos electivos."
+    },
+    {
       "id": "ffyb-farmacia-2023",
       "facultad": "Facultad de Farmacia y Bioquímica",
       "facultadSigla": "FFYB",
@@ -420,16 +520,6 @@
       "archivo": "ffyb-bioquimica-2023.json",
       "esEjemplo": false,
       "resumen": "11 cuatrimestres, 4148 h totales. Revisar resolución (ACS-2023-475 / RESCS-2023-1930)."
-    },
-    {
-      "id": "fagro-agronomia-2023",
-      "facultad": "Facultad de Agronomía",
-      "facultadSigla": "FAGRO",
-      "carrera": "Agronomía",
-      "planNombre": "Plan 2023 (modificación del plan 2021)",
-      "archivo": "fagro-agronomia-2023.json",
-      "esEjemplo": false,
-      "resumen": "11 cuatrimestres, 3752 h, 234,5 créditos. Vigencia 2024. Revisar número de resolución."
     },
     {
       "id": "odo-odontologia-2021",
