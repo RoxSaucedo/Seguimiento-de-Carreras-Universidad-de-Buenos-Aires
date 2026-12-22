@@ -1,0 +1,989 @@
+{
+  "schemaVersion": 1,
+  "facultad": "Facultad de Ciencias Económicas",
+  "facultadSigla": "FCE",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "aprobada",
+    "paraFinal": "aprobada"
+  },
+  "id": "fce-licenciatura-economia",
+  "carrera": "Licenciatura en Economía",
+  "planNombre": "Plan de Estudios Vigente — Licenciatura en Economía",
+  "fuenteOficial": "https://www.economicas.uba.ar/wp-content/uploads/2026/02/economia.html",
+  "notasPlan": "Carga horaria total: 2600 horas. 25 asignaturas obligatorias (6 Ciclo General + 19 Ciclo Profesional) y 4 Electivas/Optativas según Orientación (Empresarial, Gobierno y Políticas Públicas, o Análisis e Investigación Económica — donde 1 es el Seminario de Integración 1562).",
+  "materias": [
+    {
+      "id": "eco-241",
+      "codigo": "241",
+      "nombre": "Análisis Matemático I",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "eco-242",
+      "codigo": "242",
+      "nombre": "Economía",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "eco-245",
+      "codigo": "245",
+      "nombre": "Álgebra",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "eco-246",
+      "codigo": "246",
+      "nombre": "Historia Económica y Social General",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "eco-255",
+      "codigo": "255",
+      "nombre": "Análisis Contable",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "eco-256",
+      "codigo": "256",
+      "nombre": "Instituciones de Gobierno y Economía Política",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "eco-262",
+      "codigo": "262",
+      "nombre": "Macroeconomía I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "eco-283",
+      "codigo": "283",
+      "nombre": "Macroeconomía II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-262",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "eco-544",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-262",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "eco-544",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "eco-286",
+      "codigo": "286",
+      "nombre": "Microeconomía II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-291",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "eco-544",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-291",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "eco-544",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "eco-291",
+      "codigo": "291",
+      "nombre": "Microeconomía para Economistas",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-542",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-542",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "eco-540",
+      "codigo": "540",
+      "nombre": "Análisis Estadístico I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "eco-541",
+      "codigo": "541",
+      "nombre": "História de la Economía y las Políticas Económicas en Argentina",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "eco-542",
+      "codigo": "542",
+      "nombre": "Matemática Aplicada I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "eco-543",
+      "codigo": "543",
+      "nombre": "Econometría I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-540",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "eco-544",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-540",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "eco-544",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "eco-544",
+      "codigo": "544",
+      "nombre": "Matemática Aplicada II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-542",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-542",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "eco-545",
+      "codigo": "545",
+      "nombre": "Epistemología e Historia del Pensamiento Económico",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-262",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-262",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "eco-546",
+      "codigo": "546",
+      "nombre": "Econometría II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-543",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-543",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "eco-547",
+      "codigo": "547",
+      "nombre": "Estructura y Políticas Económicas y Sociales en Argentina",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-262",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "eco-541",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "eco-543",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "eco-556",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-262",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "eco-541",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "eco-543",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "eco-556",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "eco-548",
+      "codigo": "548",
+      "nombre": "Dinero y Bancos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-283",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "eco-546",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "eco-549",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-283",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "eco-546",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "eco-549",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "eco-549",
+      "codigo": "549",
+      "nombre": "Economía Financiera",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-262",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "eco-291",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-262",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "eco-291",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "eco-554",
+      "codigo": "554",
+      "nombre": "Crecimiento Económico",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-283",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "eco-291",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-283",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "eco-291",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "eco-555",
+      "codigo": "555",
+      "nombre": "Organización Industrial",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-286",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-286",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "eco-556",
+      "codigo": "556",
+      "nombre": "Finanzas Públicas",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-291",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-291",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "eco-558",
+      "codigo": "558",
+      "nombre": "Economía Internacional",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-262",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "eco-286",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-262",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "eco-286",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "eco-559",
+      "codigo": "559",
+      "nombre": "Desarrollo Económico",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-262",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "eco-291",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "eco-543",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "eco-262",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "eco-291",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "eco-543",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "eco-el1",
+      "codigo": "ELEC-OR1",
+      "nombre": "Electiva u Optativa Orientada I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 148,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "descripcion": "En Orientación Empresarial y Gobierno: 2 exclusivas + 2 generales. En Orientación Análisis e Investigación Económica: Seminario de Integración (1562, req. 283-286-546) obligatorio + 3 electivas (al menos 1 exclusiva)."
+    },
+    {
+      "id": "eco-el2",
+      "codigo": "ELEC-OR2",
+      "nombre": "Electiva u Optativa Orientada II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 148,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "eco-el3",
+      "codigo": "ELEC-OR3",
+      "nombre": "Electiva u Optativa Orientada III",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "eco-el4",
+      "codigo": "ELEC-OR4",
+      "nombre": "Electiva u Optativa Orientada IV",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 4,
+      "descripcion": "4 asignaturas electivas/optativas acordes a la Orientación elegida.",
+      "sugeridas": [
+        {
+          "id": "eco-el-520",
+          "codigo": "520",
+          "nombre": "[Empresarial - Exclusiva - Optativa 2026] Ciencias de Datos para Economía y Negocios (req. 540-544)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "eco-el-523",
+          "codigo": "523",
+          "nombre": "[Empresarial - Exclusiva - Optativa 2026] Economía y Derecho Corporativo (req. 291)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "eco-el-524",
+          "codigo": "524",
+          "nombre": "[Empresarial - Exclusiva - Optativa 2026] Finanzas Corporativas (req. 549)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "eco-el-525",
+          "codigo": "525",
+          "nombre": "[Empresarial - Exclusiva - Optativa 2026] Tópicos de Economía Digital (req. 262-291)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "eco-el-527",
+          "codigo": "527",
+          "nombre": "[Empresarial - Exclusiva - Optativa 2026] Big Data y Machine Learning (req. 543)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "eco-el-1725",
+          "codigo": "1725",
+          "nombre": "[Empresarial - Exclusiva] Administración Tributaria para Economístas (req. 556)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "eco-el-563",
+          "codigo": "563",
+          "nombre": "[Gobierno y Políticas Públicas - Exclusiva - Optativa 2026] Economía de la Innovación (req. 291-543)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "eco-el-1718",
+          "codigo": "1718",
+          "nombre": "[Gobierno y Políticas Públicas - Exclusiva] Modelos Económicos de Simulación (req. 262-286)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "eco-el-1720",
+          "codigo": "1720",
+          "nombre": "[Gobierno y Políticas Públicas - Exclusiva] Cuentas Nacionales e Indicadores Económicos (req. 262-544)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "eco-el-1724",
+          "codigo": "1724",
+          "nombre": "[Gobierno y Políticas Públicas - Exclusiva] Economía de la Protección Social (req. 556)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "eco-el-1562",
+          "codigo": "1562",
+          "nombre": "[Análisis e Inv. Económica - Obligatoria de Orientación] Seminario de Integración (req. 283-286-546)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "eco-el-521",
+          "codigo": "521",
+          "nombre": "[Análisis e Inv. Económica - Exclusiva - Optativa 2026] Economía Austríaca (req. 545)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "eco-el-526",
+          "codigo": "526",
+          "nombre": "[Análisis e Inv. Económica - Exclusiva - Optativa 2026] Tópicos de Historia del Pensamiento Económico y Epistemología (req. 545)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "eco-el-721",
+          "codigo": "721",
+          "nombre": "[Análisis e Inv. Económica - Exclusiva - Optativa 2026] Poder Económico y Derechos Humanos (req. 547-559)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "eco-el-734",
+          "codigo": "734",
+          "nombre": "[Análisis e Inv. Económica - Exclusiva] Sistemas Económicos Comparados (req. 262-556)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "eco-el-767",
+          "codigo": "767",
+          "nombre": "[Análisis e Inv. Económica - Exclusiva - Optativa 2026] Economía Marxista (req. 545)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "eco-el-522",
+          "codigo": "522",
+          "nombre": "[General / Análisis - Optativa 2026] Economía Sraffiana (req. 545)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "eco-el-708",
+          "codigo": "708",
+          "nombre": "[General] Economía y Procesamiento de Datos No Tradicionales (req. 540-544)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "eco-el-713",
+          "codigo": "713",
+          "nombre": "[General - Optativa 2026] Tópicos de Microeconomía (req. 286)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "eco-el-745",
+          "codigo": "745",
+          "nombre": "[General] Economía de la Energía (req. 291)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "eco-el-748",
+          "codigo": "748",
+          "nombre": "[General - Optativa 2026] Evaluación de Proyectos (req. 291)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "eco-el-764",
+          "codigo": "764",
+          "nombre": "[General - Optativa 2026] Gestión en la Economía Social (req. 559)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "eco-el-765",
+          "codigo": "765",
+          "nombre": "[General] Economía Ambiental (req. 291)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "eco-el-779",
+          "codigo": "779",
+          "nombre": "[General - Optativa 2026] Tópicos de Macroeconomía (req. 283-546-549)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "eco-el-780",
+          "codigo": "780",
+          "nombre": "[General] Economía Agropecuaria (req. 291)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "eco-el-782",
+          "codigo": "782",
+          "nombre": "[General] Economía Laboral (req. 262-291-543)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "eco-el-1287",
+          "codigo": "1287",
+          "nombre": "[General] Economía Regional y Urbana (req. 291)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "eco-el-1716",
+          "codigo": "1716",
+          "nombre": "[General] Economía y Género (req. 559)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "eco-el-1717",
+          "codigo": "1717",
+          "nombre": "[General] Evaluación de Impacto (req. 543)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "eco-el-1721",
+          "codigo": "1721",
+          "nombre": "[General] Economía del Comportamiento (req. 286)",
+          "cargaHoraria": 72
+        }
+      ]
+    }
+  }
+}

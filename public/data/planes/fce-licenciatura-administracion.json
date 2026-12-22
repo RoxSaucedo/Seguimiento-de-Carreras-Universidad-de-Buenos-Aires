@@ -1,0 +1,915 @@
+{
+  "schemaVersion": 1,
+  "facultad": "Facultad de Ciencias Económicas",
+  "facultadSigla": "FCE",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "aprobada",
+    "paraFinal": "aprobada"
+  },
+  "id": "fce-licenciatura-administracion",
+  "carrera": "Licenciatura en Administración",
+  "planNombre": "Plan de Estudios Vigente — Licenciatura en Administración",
+  "fuenteOficial": "https://www.economicas.uba.ar/wp-content/uploads/2026/02/administracion.html",
+  "notasPlan": "Carga horaria total: 2600 horas. Comprende 6 asignaturas del Ciclo General, 18 obligatorias del Ciclo Profesional, 2 electivas/optativas de Orientación, 1 electiva/optativa de Competencia y Práctica Profesional (473).",
+  "materias": [
+    {
+      "id": "adm-241",
+      "codigo": "241",
+      "nombre": "Análisis Matemático I",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "adm-242",
+      "codigo": "242",
+      "nombre": "Economía",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "adm-245",
+      "codigo": "245",
+      "nombre": "Álgebra",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "adm-246",
+      "codigo": "246",
+      "nombre": "Historia Económica y Social General",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "adm-252",
+      "codigo": "252",
+      "nombre": "Administración General",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "adm-254",
+      "codigo": "254",
+      "nombre": "Sociología de las Organizaciones",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "adm-247",
+      "codigo": "247",
+      "nombre": "Teoría Contable",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "adm-248",
+      "codigo": "248",
+      "nombre": "Estadística I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "adm-250",
+      "codigo": "250",
+      "nombre": "Microeconomía I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "adm-274",
+      "codigo": "274",
+      "nombre": "Sistemas Administrativos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "adm-276",
+      "codigo": "276",
+      "nombre": "Cálculo Financiero",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "adm-278",
+      "codigo": "278",
+      "nombre": "Macroeconomía y Política Económica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "adm-250",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "adm-250",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "adm-279",
+      "codigo": "279",
+      "nombre": "Administración Financiera",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "adm-276",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "adm-276",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "adm-462",
+      "codigo": "462",
+      "nombre": "Derecho Empresarial",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "adm-463",
+      "codigo": "463",
+      "nombre": "Gestión de Tecnologías Digitales",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "adm-464",
+      "codigo": "464",
+      "nombre": "Gestión de Costos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "adm-247",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "adm-247",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "adm-465",
+      "codigo": "465",
+      "nombre": "Métodos Predictivos para la Gestión",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "adm-248",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "adm-248",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "adm-466",
+      "codigo": "466",
+      "nombre": "Administración de Operaciones",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "adm-274",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "adm-274",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "adm-467",
+      "codigo": "467",
+      "nombre": "Gestión del Talento",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "adm-468",
+      "codigo": "468",
+      "nombre": "Administración Tributaria",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "adm-278",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "adm-278",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "adm-469",
+      "codigo": "469",
+      "nombre": "Marketing",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "adm-466",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "adm-466",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "adm-470",
+      "codigo": "470",
+      "nombre": "Ciencias de la Decisión",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "adm-465",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "adm-465",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "adm-471",
+      "codigo": "471",
+      "nombre": "Planeamiento Estratégico",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "adm-279",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "adm-279",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "adm-472",
+      "codigo": "472",
+      "nombre": "Dirección",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "adm-467",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "adm-470",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "adm-467",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "adm-470",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "adm-el1",
+      "codigo": "ELEC-OR1",
+      "nombre": "Electiva u Optativa Orientada I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Orientado",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "descripcion": "Primera de 2 asignaturas de la Orientación elegida (Gestión Pública e Instituciones Democráticas, Empresas y Emprendedores, o Sectores Estratégicos y Desarrollo Sostenible)."
+    },
+    {
+      "id": "adm-el2",
+      "codigo": "ELEC-OR2",
+      "nombre": "Electiva u Optativa Orientada II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Orientado",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "descripcion": "Segunda de 2 asignaturas de la Orientación elegida."
+    },
+    {
+      "id": "adm-el3",
+      "codigo": "ELEC-COMP",
+      "nombre": "Electiva u Optativa de Competencia",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Orientado",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "descripcion": "Elegir 1 asignatura de Competencias de Gestión o Competencias Digitales."
+    },
+    {
+      "id": "adm-473",
+      "codigo": "473",
+      "nombre": "Práctica Profesional",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional Orientado",
+      "cargaHoraria": 6,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 23,
+          "condicion": "regular",
+          "excludeIds": [
+            "adm-473"
+          ],
+          "label": "23 asignaturas regularizadas"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 23,
+          "condicion": "regular",
+          "excludeIds": [
+            "adm-473"
+          ],
+          "label": "23 asignaturas regularizadas"
+        }
+      ],
+      "descripcion": "Desarrollo de Planes de Negocios o Trabajos de Investigación según la cátedra elegida."
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 3,
+      "descripcion": "2 asignaturas de una Orientación (Gestión Pública, Empresas y Emprendedores, o Sectores Estratégicos) y 1 asignatura de Competencias (Gestión o Digitales).",
+      "sugeridas": [
+        {
+          "id": "adm-el-474",
+          "codigo": "474",
+          "nombre": "[Orient. Gestión Pública] Gestión de la Comunicación Política e Institucional (req. 278)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-475",
+          "codigo": "475",
+          "nombre": "[Orient. Gestión Pública] Historia Económica – Institucional Argentina (req. 278)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-719",
+          "codigo": "719",
+          "nombre": "[Orient. Gestión Pública - Optativa 2026] Gestión de Políticas Públicas (req. 278)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-721",
+          "codigo": "721",
+          "nombre": "[Orient. Gestión Pública - Optativa 2026] Poder Económico y Derechos Humanos (req. 278)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-794",
+          "codigo": "794",
+          "nombre": "[Orient. Gestión Pública] Administración Pública (req. 278)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-1374",
+          "codigo": "1374",
+          "nombre": "[Orient. Gestión Pública - Optativa 2026] Contabilidad Gubernamental y Control de Gestión (req. 278)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-1708",
+          "codigo": "1708",
+          "nombre": "[Orient. Gestión Pública] Economía y Delito (req. 278)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-476",
+          "codigo": "476",
+          "nombre": "[Orient. Empresas y Emprendedores] Creatividad (req. 279)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-477",
+          "codigo": "477",
+          "nombre": "[Orient. Empresas y Emprendedores] Logística (req. 279)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-478",
+          "codigo": "478",
+          "nombre": "[Orient. Empresas y Emprendedores] Gestión PyME (req. 279)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-479",
+          "codigo": "479",
+          "nombre": "[Orient. Empresas y Emprendedores] Negocios Internacionales (req. 279)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-486",
+          "codigo": "486",
+          "nombre": "[Orient. Empresas y Emprendedores - Optativa 2026] Dinámica Estratégica Empresarial (req. 279)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-490",
+          "codigo": "490",
+          "nombre": "[Orient. Empresas y Emprendedores - Optativa 2026] Innovación (req. 279)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-733",
+          "codigo": "733",
+          "nombre": "[Orient. Empresas y Emprendedores - Optativa 2026] Emprendedor 21 (req. 279)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-790",
+          "codigo": "790",
+          "nombre": "[Orient. Empresas y Emprendedores] Teoría de la Demanda (req. 279)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-480",
+          "codigo": "480",
+          "nombre": "[Orient. Sectores Estratégicos] Administración del Deporte (req. 466)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-481",
+          "codigo": "481",
+          "nombre": "[Orient. Sectores Estratégicos] Administración de la Educación (req. 466)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-482",
+          "codigo": "482",
+          "nombre": "[Orient. Sectores Estratégicos] Gestión Estratégica para la Transformación Social (req. 466)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-487",
+          "codigo": "487",
+          "nombre": "[Orient. Sectores Estratégicos - Optativa 2026] Perspectivas Globales para Sectores Estratégicos (req. 466)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-732",
+          "codigo": "732",
+          "nombre": "[Orient. Sectores Estratégicos - Optativa 2026] Administración del Turismo (req. 466)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-749",
+          "codigo": "749",
+          "nombre": "[Orient. Sectores Estratégicos] Administración de la Salud (req. 466)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-764",
+          "codigo": "764",
+          "nombre": "[Orient. Sectores Estratégicos - Optativa 2026] Gestión en la Economía Social (req. 466)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-1797",
+          "codigo": "1797",
+          "nombre": "[Orient. Sectores Estratégicos - Optativa 2026] Administración de la Cultura (req. 466)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-483",
+          "codigo": "483",
+          "nombre": "[Competencias de Gestión] Comunicación (req. 467)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-484",
+          "codigo": "484",
+          "nombre": "[Competencias de Gestión] Oratoria (req. 467)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-488",
+          "codigo": "488",
+          "nombre": "[Competencias de Gestión - Optativa 2026] Estrategia (req. 467)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-489",
+          "codigo": "489",
+          "nombre": "[Competencias de Gestión - Optativa 2026] Liderazgo Organizacional (req. 467)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-707",
+          "codigo": "707",
+          "nombre": "[Competencias de Gestión] Negociación (req. 467)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-718",
+          "codigo": "718",
+          "nombre": "[Competencias de Gestión - Optativa 2026] Calidad y Productividad (req. 467)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-791",
+          "codigo": "791",
+          "nombre": "[Competencias de Gestión - Optativa 2026] Seminario Ética de las Ocupaciones (req. 467)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-795",
+          "codigo": "795",
+          "nombre": "[Competencias de Gestión] Conducción de Equipos de Trabajo (req. 467)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-1710",
+          "codigo": "1710",
+          "nombre": "[Competencias de Gestión - Optativa 2026] Psicología Organizacional (req. 467)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-485",
+          "codigo": "485",
+          "nombre": "[Competencias Digitales] Fintech, Pagos Digitales y Criptoactivos (req. 465)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-491",
+          "codigo": "491",
+          "nombre": "[Competencias Digitales - Optativa 2026] Gestión de Entornos Digitales en las Organizaciones (req. 465)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-701",
+          "codigo": "701",
+          "nombre": "[Competencias Digitales - Optativa 2026] Analítica de Datos (req. 465)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-702",
+          "codigo": "702",
+          "nombre": "[Competencias Digitales - Optativa 2026] Auditoría de Sistemas de Información (req. 465)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-706",
+          "codigo": "706",
+          "nombre": "[Competencias Digitales - Optativa 2026] Marketing Digital (req. 465)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-1709",
+          "codigo": "1709",
+          "nombre": "[Competencias Digitales] E Commerce (req. 465)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "adm-el-1711",
+          "codigo": "1711",
+          "nombre": "[Competencias Digitales] Gestión de la Inteligencia Artificial (req. 465)",
+          "cargaHoraria": 72
+        }
+      ]
+    }
+  }
+}

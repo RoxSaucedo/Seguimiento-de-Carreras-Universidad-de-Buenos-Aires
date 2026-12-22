@@ -1,0 +1,480 @@
+{
+  "schemaVersion": 1,
+  "facultad": "Facultad de Ciencias Económicas",
+  "facultadSigla": "FCE",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "aprobada",
+    "paraFinal": "aprobada"
+  },
+  "id": "fce-tec-analisis-datos",
+  "carrera": "Tecnicatura Universitaria en Gestión y Análisis de Datos en Organizaciones",
+  "planNombre": "Plan de Estudios Vigente — Tecnicatura en Gestión y Análisis de Datos",
+  "fuenteOficial": "https://www.economicas.uba.ar/wp-content/uploads/2026/02/analisis-de-datos.html",
+  "notasPlan": "Carga horaria total: 1420 horas (668 hs teóricas + 752 hs prácticas). Duración estimada: 5 cuatrimestres (2 años y medio). Primer cuatrimestre corresponde al CBC (241, 245 y 80).",
+  "materias": [
+    {
+      "id": "dat-241",
+      "codigo": "241",
+      "nombre": "Análisis Matemático",
+      "tramo": "cbc",
+      "ciclo": "Primer Año — 1° Cuatrimestre (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "dat-245",
+      "codigo": "245",
+      "nombre": "Álgebra",
+      "tramo": "cbc",
+      "ciclo": "Primer Año — 1° Cuatrimestre (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "dat-80",
+      "codigo": "80",
+      "nombre": "Trabajo y Sociedad",
+      "tramo": "cbc",
+      "ciclo": "Primer Año — 1° Cuatrimestre (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "dat-81",
+      "codigo": "81",
+      "nombre": "Estadística",
+      "tramo": "carrera",
+      "ciclo": "Primer Año — 2° Cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dat-241",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-245",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-80",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "dat-241",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-245",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-80",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "dat-82",
+      "codigo": "82",
+      "nombre": "Fundamentos de Sistemas de Información Digitales",
+      "tramo": "carrera",
+      "ciclo": "Primer Año — 2° Cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dat-241",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-245",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-80",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "dat-241",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-245",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-80",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "dat-83",
+      "codigo": "83",
+      "nombre": "Laboratorio de Métodos Cuantitativos Aplicados a la Gestión",
+      "tramo": "carrera",
+      "ciclo": "Primer Año — 2° Cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dat-241",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-245",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-80",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "dat-241",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-245",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-80",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "dat-84",
+      "codigo": "84",
+      "nombre": "Métodos Predictivos para la Gestión",
+      "tramo": "carrera",
+      "ciclo": "Segundo Año — 3° Cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dat-81",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-83",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "dat-81",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-83",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "dat-85",
+      "codigo": "85",
+      "nombre": "Diseño y Gestión de Bases de Datos",
+      "tramo": "carrera",
+      "ciclo": "Segundo Año — 3° Cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dat-82",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-83",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "dat-82",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-83",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "dat-86",
+      "codigo": "86",
+      "nombre": "Taller de Programación para el Análisis de Datos",
+      "tramo": "carrera",
+      "ciclo": "Segundo Año — 3° Cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dat-81",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-83",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "dat-81",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-83",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "dat-87",
+      "codigo": "87",
+      "nombre": "Soluciones de Inteligencia de Negocios y Analítica de Datos",
+      "tramo": "carrera",
+      "ciclo": "Segundo Año — 4° Cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dat-84",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-85",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-86",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "dat-84",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-85",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-86",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "dat-88",
+      "codigo": "88",
+      "nombre": "Técnicas de Gestión y Análisis de Datos No Estructurados",
+      "tramo": "carrera",
+      "ciclo": "Segundo Año — 4° Cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dat-84",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-85",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-86",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "dat-84",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-85",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-86",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "dat-89",
+      "codigo": "89",
+      "nombre": "Técnicas de Inteligencia Artificial en Organizaciones",
+      "tramo": "carrera",
+      "ciclo": "Segundo Año — 4° Cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dat-84",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-85",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-86",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "dat-84",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-85",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-86",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "dat-90",
+      "codigo": "90",
+      "nombre": "Prácticas Profesionalizantes",
+      "tramo": "carrera",
+      "ciclo": "Tercer Año — 5° Cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 14,
+      "cargaHorariaTotal": 312,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dat-87",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-88",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "dat-87",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dat-88",
+          "condicion": "aprobada"
+        }
+      ]
+    }
+  ]
+}

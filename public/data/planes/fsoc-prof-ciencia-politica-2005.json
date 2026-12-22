@@ -1,0 +1,1021 @@
+{
+  "schemaVersion": 1,
+  "facultad": "Facultad de Ciencias Sociales",
+  "facultadSigla": "FSOC",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "id": "fsoc-prof-ciencia-politica-2005",
+  "carrera": "Profesorado de Enseñanza Media y Superior en Ciencia Política",
+  "planNombre": "Plan de Estudios 2005 (Res. CS 5850/05)",
+  "anioPlan": 2005,
+  "fuenteOficial": "https://www.sociales.uba.ar/carreras/profesorados/cspolitica/",
+  "notasPlan": "Carga horaria total: 2960 horas (CBC 540 hs + Obligatorias 1290 hs + Optativas 330 hs + Pedagógico-Didáctico 800 hs) + 2 idiomas (Inglés obligatorio + Francés, Alemán o Italiano). Los Licenciados en Ciencia Política (Plan 3580/93 u 8558/17) obtienen reconocimiento automático de CBC, Obligatorias, Optativas e Idiomas y solo cursan el Ciclo Pedagógico-Didáctico.",
+  "materias": [
+    {
+      "id": "pcp-cbc-1",
+      "codigo": "cbc-1",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "pcp-cbc-2",
+      "codigo": "cbc-2",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "pcp-cbc-3",
+      "codigo": "cbc-3",
+      "nombre": "Ciencia Política",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "pcp-cbc-4",
+      "codigo": "cbc-4",
+      "nombre": "Sociología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "pcp-cbc-5",
+      "codigo": "cbc-5",
+      "nombre": "Economía",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "pcp-cbc-6",
+      "codigo": "cbc-6",
+      "nombre": "Antropología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "pcp-551",
+      "codigo": "551",
+      "nombre": "Economía",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcp-552",
+      "codigo": "552",
+      "nombre": "Teoría Política y Social I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcp-553",
+      "codigo": "553",
+      "nombre": "Técnicas de Investigación en Ciencias Sociales",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcp-554",
+      "codigo": "554",
+      "nombre": "Filosofía y Métodos de las Ciencias Sociales",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcp-555",
+      "codigo": "555",
+      "nombre": "Historia Contemporánea",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcp-557",
+      "codigo": "557",
+      "nombre": "Teoría Política y Social II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcp-558",
+      "codigo": "558",
+      "nombre": "Filosofía",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcp-559",
+      "codigo": "559",
+      "nombre": "Historia Latinoamericana",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcp-560",
+      "codigo": "560",
+      "nombre": "Teoría y Derecho Constitucional",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcp-561",
+      "codigo": "561",
+      "nombre": "Historia Argentina",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcp-562",
+      "codigo": "562",
+      "nombre": "Teoría Política Contemporánea",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcp-563",
+      "codigo": "563",
+      "nombre": "Sociología Política",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcp-564",
+      "codigo": "564",
+      "nombre": "Teoría Sociológica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcp-566",
+      "codigo": "566",
+      "nombre": "Fundamentos de la Ciencia Política",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcp-565",
+      "codigo": "565",
+      "nombre": "Sistemas Políticos Comparados",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcp-580",
+      "codigo": "580",
+      "nombre": "Opinión Pública",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcp-583",
+      "codigo": "583",
+      "nombre": "Administración y Políticas Públicas",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcp-584",
+      "codigo": "584",
+      "nombre": "Teoría de las Relaciones Internacionales",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcp-op1",
+      "codigo": "OPT-1",
+      "nombre": "Materia Optativa 1 (CP / FSOC / UBA)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Optativas",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcp-op2",
+      "codigo": "OPT-2",
+      "nombre": "Materia Optativa 2 (CP / FSOC / UBA)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Optativas",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcp-op3",
+      "codigo": "OPT-3",
+      "nombre": "Materia Optativa 3 (CP / FSOC / UBA)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Optativas",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcp-op4",
+      "codigo": "OPT-4",
+      "nombre": "Materia Optativa 4 (CP / FSOC / UBA)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Optativas",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcp-sem1",
+      "codigo": "SEM-1",
+      "nombre": "Seminario 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Optativas",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 45,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcp-sem2",
+      "codigo": "SEM-2",
+      "nombre": "Seminario 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Optativas",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 45,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcp-ped1",
+      "codigo": "PED-1",
+      "nombre": "Sociología de la Educación",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Pedagógico-Didáctica",
+      "anioSugerido": 3,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-564",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-564",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "pcp-ped2",
+      "codigo": "PED-2",
+      "nombre": "Teorías del Aprendizaje del Adolescente, Joven y Adulto",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Pedagógico-Didáctica",
+      "anioSugerido": 3,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-564",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-564",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "pcp-ped3",
+      "codigo": "PED-3",
+      "nombre": "Políticas e Instituciones Educativas",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Pedagógico-Didáctica",
+      "anioSugerido": 3,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-563",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-583",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-563",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-583",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "pcp-ped4",
+      "codigo": "PED-4",
+      "nombre": "Didáctica General",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Pedagógico-Didáctica",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-ped1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-ped2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-ped3",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-ped1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-ped2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-ped3",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "pcp-ped5",
+      "codigo": "PED-5",
+      "nombre": "Didáctica Especial y Residencia (Anual)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Pedagógico-Didáctica",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 180,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-ped1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-ped2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-ped3",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-ped1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-ped2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-ped3",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "pcp-ped6",
+      "codigo": "PED-6",
+      "nombre": "Materia o Seminario Optativo (Problemática Educativa)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Pedagógico-Didáctica",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-ped1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-ped2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-ped3",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-ped1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-ped2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-ped3",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "pcp-ped7",
+      "codigo": "PED-7",
+      "nombre": "Seminario de Investigación sobre la Práctica Docente",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Pedagógico-Didáctica",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-ped4",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-563",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-ped4",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "pcp-563",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "pcp-ped8",
+      "codigo": "PED-8",
+      "nombre": "Horas de Investigación en el Campo Educativo",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Pedagógico-Didáctica",
+      "cargaHorariaTotal": 200,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "descripcion": "200 horas acreditables en el marco de asignaturas habilitadas (Res. CD 3330/16) o proyectos externos."
+    }
+  ],
+  "requisitosComplementarios": {
+    "idiomas": [
+      {
+        "id": "pcp-id1",
+        "idioma": "Inglés (obligatorio)",
+        "nivelExigido": "Niveles de la Licenciatura"
+      },
+      {
+        "id": "pcp-id2",
+        "idioma": "Francés, Alemán o Italiano",
+        "nivelExigido": "Niveles de la Licenciatura"
+      }
+    ]
+  }
+}

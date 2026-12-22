@@ -1,0 +1,1674 @@
+{
+  "schemaVersion": 1,
+  "id": "fmed-nutricion",
+  "facultad": "Facultad de Medicina",
+  "facultadSigla": "FMED",
+  "carrera": "Licenciatura en Nutrición",
+  "planNombre": "Plan vigente",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "nut-cbc1",
+      "codigo": "CBC1",
+      "nombre": "Química",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "CBC",
+      "anioSugerido": 1
+    },
+    {
+      "id": "nut-cbc2",
+      "codigo": "CBC2",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "CBC",
+      "anioSugerido": 1
+    },
+    {
+      "id": "nut-cbc3",
+      "codigo": "CBC3",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "CBC",
+      "anioSugerido": 1
+    },
+    {
+      "id": "nut-cbc4",
+      "codigo": "CBC4",
+      "nombre": "Matemática",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "CBC",
+      "anioSugerido": 1
+    },
+    {
+      "id": "nut-cbc5",
+      "codigo": "CBC5",
+      "nombre": "Física e Introducción a la Biofísica",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-cbc4",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "CBC",
+      "anioSugerido": 1
+    },
+    {
+      "id": "nut-cbc6",
+      "codigo": "CBC6",
+      "nombre": "Biología e Introducción a la Biología Celular",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-cbc1",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "CBC",
+      "anioSugerido": 1
+    },
+    {
+      "id": "nut-21",
+      "codigo": "201",
+      "nombre": "Bioquímica de la Nutrición",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año",
+      "anioSugerido": 2,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "nut-22",
+      "codigo": "202",
+      "nombre": "Anatomía",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año",
+      "anioSugerido": 2,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "nut-23",
+      "codigo": "203",
+      "nombre": "Fisiología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año",
+      "anioSugerido": 2,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "nut-24",
+      "codigo": "204",
+      "nombre": "Nutrición Normal",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año",
+      "anioSugerido": 2,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "nut-25",
+      "codigo": "205",
+      "nombre": "Introducción a la Salud Pública",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año",
+      "anioSugerido": 2,
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "nut-26",
+      "codigo": "206",
+      "nombre": "Socioantropología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año",
+      "anioSugerido": 2,
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "nut-27",
+      "codigo": "207",
+      "nombre": "Estadística",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año",
+      "anioSugerido": 2,
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "nut-301",
+      "codigo": "301",
+      "nombre": "Fisiopatología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-23",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-24",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "nut-302",
+      "codigo": "302",
+      "nombre": "Técnica Dietética",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-24",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "nut-303",
+      "codigo": "303",
+      "nombre": "Bromatología y Tecnología Alimentaria",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-24",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "nut-304",
+      "codigo": "304",
+      "nombre": "Microbiología y Parasitología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-23",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "nut-305",
+      "codigo": "305",
+      "nombre": "Alimentación del Niño Sano",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-23",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-24",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "nut-306",
+      "codigo": "306",
+      "nombre": "Desarrollo de la Comunidad",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "nut-307",
+      "codigo": "307",
+      "nombre": "Economía General y Familiar",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-24",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "nut-308",
+      "codigo": "308",
+      "nombre": "Bioestadística",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-27",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "nut-309",
+      "codigo": "309",
+      "nombre": "Relaciones Humanas y Éticas",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "nut-310",
+      "codigo": "310",
+      "nombre": "Saneamiento Ambiental e Higiene de los Alimentos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-25",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "nut-311",
+      "codigo": "311",
+      "nombre": "Producción y Mercadeo de Alimentos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-307",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "nut-307",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "nut-312",
+      "codigo": "312",
+      "nombre": "Metodología de la Investigación en Nutrición",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-308",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "nut-308",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "nut-401",
+      "codigo": "401",
+      "nombre": "Psicología de la Nutrición",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-26",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-305",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "4° año",
+      "anioSugerido": 4,
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "nut-402",
+      "codigo": "402",
+      "nombre": "Educación en Nutrición",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-305",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-306",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-302",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-303",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "4° año",
+      "anioSugerido": 4,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "nut-403",
+      "codigo": "403",
+      "nombre": "Administración de Servicios de Alimentación",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-311",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-302",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-303",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "4° año",
+      "anioSugerido": 4,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "nut-404",
+      "codigo": "404",
+      "nombre": "Planificación y Administración General y Sanitaria",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-307",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "4° año",
+      "anioSugerido": 4,
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "nut-405",
+      "codigo": "405",
+      "nombre": "Epidemiología en Nutrición",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-312",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "4° año",
+      "anioSugerido": 4,
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "nut-406",
+      "codigo": "406",
+      "nombre": "Evaluación Nutricional",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-308",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-305",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "4° año",
+      "anioSugerido": 4,
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "nut-407",
+      "codigo": "407",
+      "nombre": "Técnica Dietoterápica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-301",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-302",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-303",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "4° año",
+      "anioSugerido": 4,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "nut-408",
+      "codigo": "408",
+      "nombre": "Fisiopatología y Dietoterapia del Niño",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-305",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-301",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-302",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-303",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "4° año",
+      "anioSugerido": 4,
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "nut-409",
+      "codigo": "409",
+      "nombre": "Nutrición en Salud Pública",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-405",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "nut-406",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "nut-405",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-406",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "4° año",
+      "anioSugerido": 4,
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "nut-410",
+      "codigo": "410",
+      "nombre": "Dietoterapia del Adulto",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-301",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-302",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-303",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "4° año",
+      "anioSugerido": 4,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "nut-501",
+      "codigo": "501",
+      "nombre": "Prácticas de Nutrición en Salud Pública",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-23",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-26",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-27",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-301",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-302",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-303",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-304",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-305",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-306",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-307",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-308",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-309",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-310",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-311",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-312",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-401",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-402",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-403",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-404",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-405",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-406",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-407",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-408",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-409",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-410",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "5° año",
+      "anioSugerido": 5,
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "nut-502",
+      "codigo": "502",
+      "nombre": "Prácticas de Dietoterapia y Administración de Servicios de Alimentación",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-23",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-26",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-27",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-301",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-302",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-303",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-304",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-305",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-306",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-307",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-308",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-309",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-310",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-311",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-312",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-401",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-402",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-403",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-404",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-405",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-406",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-407",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-408",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-409",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-410",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "5° año",
+      "anioSugerido": 5,
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "nut-503",
+      "codigo": "503",
+      "nombre": "Seminarios",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-23",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-26",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-27",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-301",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-302",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-303",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-304",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-305",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-306",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-307",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-308",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-309",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-310",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-311",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-312",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-401",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-402",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-403",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-404",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-405",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-406",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-407",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-408",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-409",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-410",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "5° año",
+      "anioSugerido": 5,
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "nut-e01",
+      "codigo": "E01",
+      "nombre": "Política Alimentaria",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-301",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-302",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-303",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-304",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-305",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-306",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-307",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-308",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-309",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-310",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-311",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-312",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "5° año · electivas",
+      "anioSugerido": 5,
+      "descripcion": "Cuatrimestral electiva. Además: 3 materias anuales y 3 cuatrimestrales de 4° año aprobadas."
+    },
+    {
+      "id": "nut-e02",
+      "codigo": "E02",
+      "nombre": "Informática",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-301",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-302",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-303",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-304",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-305",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-306",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-307",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-308",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-309",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-310",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-311",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-312",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "5° año · electivas",
+      "anioSugerido": 5,
+      "descripcion": "Cuatrimestral electiva. Además: 3 materias anuales y 3 cuatrimestrales de 4° año aprobadas."
+    },
+    {
+      "id": "nut-e03",
+      "codigo": "E03",
+      "nombre": "Comunicación y Audiovisuales",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-301",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-302",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-303",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-304",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-305",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-306",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-307",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-308",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-309",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-310",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-311",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-312",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "5° año · electivas",
+      "anioSugerido": 5,
+      "descripcion": "Cuatrimestral electiva. Además: 3 materias anuales y 3 cuatrimestrales de 4° año aprobadas."
+    },
+    {
+      "id": "nut-e04",
+      "codigo": "E04",
+      "nombre": "Extensión Rural",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-301",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-302",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-303",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-304",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-305",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-306",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-307",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-308",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-309",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-310",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-311",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-312",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "5° año · electivas",
+      "anioSugerido": 5,
+      "descripcion": "Cuatrimestral electiva. Además: 3 materias anuales y 3 cuatrimestrales de 4° año aprobadas."
+    },
+    {
+      "id": "nut-e05",
+      "codigo": "E05",
+      "nombre": "Técnica Dietética Experimental",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-301",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-302",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-303",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-304",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-305",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-306",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-307",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-308",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-309",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-310",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-311",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-312",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "5° año · electivas",
+      "anioSugerido": 5,
+      "descripcion": "Cuatrimestral electiva. Además: 3 materias anuales y 3 cuatrimestrales de 4° año aprobadas."
+    },
+    {
+      "id": "nut-e06",
+      "codigo": "E06",
+      "nombre": "Inglés Técnico",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-301",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-302",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-303",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-304",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-305",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-306",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-307",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-308",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-309",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-310",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-311",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-312",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "5° año · electivas",
+      "anioSugerido": 5,
+      "descripcion": "Cuatrimestral electiva. Además: 3 materias anuales y 3 cuatrimestrales de 4° año aprobadas."
+    },
+    {
+      "id": "nut-e07",
+      "codigo": "E07",
+      "nombre": "Interacción Droga-Alimentos en Enfermedades de la Nutrición",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-301",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-302",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-303",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-304",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-305",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-306",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-307",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-308",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-309",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-310",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-311",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-312",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "5° año · electivas",
+      "anioSugerido": 5,
+      "descripcion": "Cuatrimestral electiva. Además: aprobadas Dietoterapia del Adulto, Fisiopatología y Dietoterapia del Niño, 2 anuales y 2 cuatrimestrales de 4° año."
+    },
+    {
+      "id": "nut-e08",
+      "codigo": "E08",
+      "nombre": "Nutrición y Deporte",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-301",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-302",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-303",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-304",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-305",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-306",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-307",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-308",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-309",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-310",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-311",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-312",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "5° año · electivas",
+      "anioSugerido": 5,
+      "descripcion": "Cuatrimestral electiva. Además: 3 materias anuales y 3 cuatrimestrales de 4° año aprobadas."
+    },
+    {
+      "id": "nut-e09",
+      "codigo": "E09",
+      "nombre": "Nutrición en el Paciente Crítico",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "nut-301",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-302",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-303",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-304",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-305",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-306",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-307",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-308",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-309",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-310",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-311",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "nut-312",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "5° año · electivas",
+      "anioSugerido": 5,
+      "descripcion": "Cuatrimestral electiva. Además: 3 materias anuales y 3 cuatrimestrales de 4° año aprobadas."
+    }
+  ],
+  "fuenteOficial": "Sitio oficial FMED – Licenciatura en Nutrición (Plan de Estudios).",
+  "notasPlan": "Se deben seleccionar y aprobar 3 asignaturas electivas en 5° año.",
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 3,
+      "descripcion": "Elegir 3 asignaturas electivas entre las 9 ofrecidas en 5° año."
+    }
+  }
+}

@@ -1,0 +1,478 @@
+{
+  "schemaVersion": 1,
+  "id": "fcen-prof-matematica-2026",
+  "facultad": "Facultad de Ciencias Exactas y Naturales",
+  "facultadSigla": "FCEN",
+  "carrera": "Profesorado Universitario en Matemática",
+  "planNombre": "Plan 2026",
+  "anioPlan": 2026,
+  "esEjemplo": false,
+  "fuenteOficial": "https://codigo.rec.uba.ar/profesorado-universitario-en-matematica/",
+  "ultimaActualizacion": "2026-12-16",
+  "notasPlan": "Carga horaria oficial: CBC 608 h (incluye 2 electivas CBC de 96 h c/u), Formación Pedagógica 704 h (incluye 192 h optativas), Matemática Nivel Secundario 816 h, Matemática Nivel Superior 832 h. Total: 2960 h. Plan anterior: Res. CS 4932/93 y modificatorias.",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "pma-1",
+      "codigo": "1",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "descripcion": "Código CBC (24)."
+    },
+    {
+      "id": "pma-2",
+      "codigo": "2",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "descripcion": "Código CBC (40)."
+    },
+    {
+      "id": "pma-3",
+      "codigo": "3",
+      "nombre": "Álgebra",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 144,
+      "descripcion": "Código CBC (27)."
+    },
+    {
+      "id": "pma-4",
+      "codigo": "4",
+      "nombre": "Análisis Matemático A",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 144,
+      "descripcion": "Código CBC (66)."
+    },
+    {
+      "id": "pma-5",
+      "codigo": "5",
+      "nombre": "Asignatura Electiva del CBC (1)",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "descripcion": "Elegir según oferta vigente del CBC (ej. Física (03), Química (05) o Pensamiento Computacional (90))."
+    },
+    {
+      "id": "pma-6",
+      "codigo": "6",
+      "nombre": "Asignatura Electiva del CBC (2)",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "descripcion": "Elegir según oferta vigente del CBC (ej. Física (03), Química (05) o Pensamiento Computacional (90))."
+    },
+    {
+      "id": "pma-7",
+      "codigo": "7",
+      "nombre": "Sistema Educativo, Sociedad y Política",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Formación Pedagógica y General",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pma-8",
+      "codigo": "8",
+      "nombre": "Psicología y Aprendizaje",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Formación Pedagógica y General",
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pma-9",
+      "codigo": "9",
+      "nombre": "Didáctica General",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Formación Pedagógica y General",
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80,
+      "correlativasCursar": [
+        "pma-7",
+        "pma-8"
+      ],
+      "correlativasFinal": [
+        "pma-7",
+        "pma-8"
+      ]
+    },
+    {
+      "id": "pma-10",
+      "codigo": "10",
+      "nombre": "Prácticas Sociales Educativas",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Formación Pedagógica y General",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pma-11",
+      "codigo": "11",
+      "nombre": "Epistemología e Historia de la Ciencia",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Formación Pedagógica y General",
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80,
+      "correlativasCursar": [
+        "pma-9"
+      ],
+      "correlativasFinal": [
+        "pma-9"
+      ]
+    },
+    {
+      "id": "pma-12",
+      "codigo": "12",
+      "nombre": "Probabilidad y Estadística",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Formación Pedagógica y General",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        "pma-14"
+      ],
+      "correlativasFinal": [
+        "pma-14"
+      ]
+    },
+    {
+      "id": "pma-13",
+      "codigo": "13",
+      "nombre": "Integración Disciplinar para la Enseñanza de las Ciencias",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Formación Pedagógica y General",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "correlativasCursar": [
+        "pma-9"
+      ],
+      "correlativasFinal": [
+        "pma-9"
+      ],
+      "descripcion": "La tabla oficial indica correlativa N° 9 y requisito adicional (*)."
+    },
+    {
+      "id": "pma-14",
+      "codigo": "14",
+      "nombre": "Análisis I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Matemática (Nivel Secundario)",
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pma-15",
+      "codigo": "15",
+      "nombre": "Álgebra I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Matemática (Nivel Secundario)",
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pma-16",
+      "codigo": "16",
+      "nombre": "Análisis II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Matemática (Nivel Secundario)",
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        "pma-14"
+      ],
+      "correlativasFinal": [
+        "pma-14"
+      ]
+    },
+    {
+      "id": "pma-17",
+      "codigo": "17",
+      "nombre": "Elementos de Cálculo Avanzado",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Matemática (Nivel Secundario)",
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80,
+      "correlativasCursar": [
+        "pma-14"
+      ],
+      "correlativasFinal": [
+        "pma-14"
+      ]
+    },
+    {
+      "id": "pma-18",
+      "codigo": "18",
+      "nombre": "Geometría",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Matemática (Nivel Secundario)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        "pma-17"
+      ],
+      "correlativasFinal": [
+        "pma-17"
+      ]
+    },
+    {
+      "id": "pma-19",
+      "codigo": "19",
+      "nombre": "Didáctica de la Matemática",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Matemática (Nivel Secundario)",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "correlativasCursar": [
+        "pma-13"
+      ],
+      "correlativasFinal": [
+        "pma-13"
+      ]
+    },
+    {
+      "id": "pma-20",
+      "codigo": "20",
+      "nombre": "Prácticas de Enseñanza de la Matemática en el Nivel Secundario",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Matemática (Nivel Secundario)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        "pma-19"
+      ],
+      "correlativasFinal": [
+        "pma-19"
+      ]
+    },
+    {
+      "id": "pma-21",
+      "codigo": "21",
+      "nombre": "Álgebra Lineal",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Matemática (Nivel Superior)",
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        "pma-15"
+      ],
+      "correlativasFinal": [
+        "pma-15"
+      ]
+    },
+    {
+      "id": "pma-22",
+      "codigo": "22",
+      "nombre": "Análisis III",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Matemática (Nivel Superior)",
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        "pma-16",
+        "pma-17",
+        "pma-21"
+      ],
+      "correlativasFinal": [
+        "pma-16",
+        "pma-17",
+        "pma-21"
+      ]
+    },
+    {
+      "id": "pma-23",
+      "codigo": "23",
+      "nombre": "Introducción a la Programación",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Matemática (Nivel Superior)",
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pma-24",
+      "codigo": "24",
+      "nombre": "Asignatura Electiva de Física",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Matemática (Nivel Superior)",
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        "pma-16"
+      ],
+      "correlativasFinal": [
+        "pma-16"
+      ],
+      "descripcion": "Según tabla de equivalencias: Física 1 o Mecánica y Termodinámica."
+    },
+    {
+      "id": "pma-25",
+      "codigo": "25",
+      "nombre": "Didáctica Avanzada de la Matemática",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Matemática (Nivel Superior)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        "pma-19"
+      ],
+      "correlativasFinal": [
+        "pma-19"
+      ]
+    },
+    {
+      "id": "pma-26",
+      "codigo": "26",
+      "nombre": "Prácticas de Enseñanza en el Nivel Superior",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Matemática (Nivel Superior)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        "pma-25"
+      ],
+      "correlativasFinal": [
+        "pma-25"
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "descripcion": "Asignaturas optativas por un total de 192 horas."
+    }
+  }
+}

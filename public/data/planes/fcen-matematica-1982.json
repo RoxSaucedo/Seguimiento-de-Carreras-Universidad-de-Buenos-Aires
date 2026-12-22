@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 1,
+  "id": "fcen-matematica-1982",
+  "facultad": "Facultad de Ciencias Exactas y Naturales",
+  "facultadSigla": "FCEN",
+  "carrera": "Licenciatura en Ciencias Matemáticas",
+  "planNombre": "Plan 1982 (parcial)",
+  "anioPlan": 1982,
+  "esEjemplo": false,
+  "fuenteOficial": "Departamento de Matemática, FCEN-UBA — Plan 1982.",
+  "ultimaActualizacion": "2026-12-16",
+  "notasPlan": "Carga parcial verificada: CBC + 8 obligatorias del Tronco Común + 8 obligatorias de Orientación Matemática Pura (MP1–MP8) + 4 obligatorias verificadas de Orientación Matemática Aplicada (MA1–MA4). El listado completo de correlatividades, cargas horarias y asignaturas optativas se omite hasta acceder a la tabla oficial del DM.",
+  "materias": [
+    {
+      "id": "mat-cbc1",
+      "codigo": "CBC1",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC"
+    },
+    {
+      "id": "mat-cbc2",
+      "codigo": "CBC2",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC"
+    },
+    {
+      "id": "mat-cbc3",
+      "codigo": "CBC3",
+      "nombre": "Análisis Matemático A",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC"
+    },
+    {
+      "id": "mat-cbc4",
+      "codigo": "CBC4",
+      "nombre": "Álgebra",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC"
+    },
+    {
+      "id": "mat-cbc5",
+      "codigo": "CBC5",
+      "nombre": "Electiva del CBC (1)",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "descripcion": "Física, Química o Pensamiento Computacional según oferta vigente."
+    },
+    {
+      "id": "mat-cbc6",
+      "codigo": "CBC6",
+      "nombre": "Electiva del CBC (2)",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "descripcion": "Física, Química o Pensamiento Computacional según oferta vigente."
+    },
+    {
+      "id": "mat-a1",
+      "codigo": "TC1",
+      "nombre": "Análisis I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Tronco Común",
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "mat-a2",
+      "codigo": "TC2",
+      "nombre": "Análisis II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Tronco Común",
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "mat-ca",
+      "codigo": "TC3",
+      "nombre": "Cálculo Avanzado",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Tronco Común",
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "mat-ac",
+      "codigo": "TC4",
+      "nombre": "Análisis Complejo",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Tronco Común",
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "mat-alg1",
+      "codigo": "TC5",
+      "nombre": "Álgebra I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Tronco Común",
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "mat-algl",
+      "codigo": "TC6",
+      "nombre": "Álgebra Lineal",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Tronco Común",
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "mat-ecn",
+      "codigo": "TC7",
+      "nombre": "Elementos de Cálculo Numérico",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Tronco Común",
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "mat-pe",
+      "codigo": "TC8",
+      "nombre": "Probabilidades y Estadística",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Tronco Común",
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "mat-mp1",
+      "codigo": "MP1",
+      "nombre": "Ecuaciones Diferenciales A",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Orientación Pura"
+    },
+    {
+      "id": "mat-mp2",
+      "codigo": "MP2",
+      "nombre": "Análisis Real",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Orientación Pura"
+    },
+    {
+      "id": "mat-mp3",
+      "codigo": "MP3",
+      "nombre": "Análisis Funcional",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Orientación Pura"
+    },
+    {
+      "id": "mat-mp4",
+      "codigo": "MP4",
+      "nombre": "Álgebra II",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Orientación Pura"
+    },
+    {
+      "id": "mat-mp5",
+      "codigo": "MP5",
+      "nombre": "Álgebra III",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Orientación Pura"
+    },
+    {
+      "id": "mat-mp6",
+      "codigo": "MP6",
+      "nombre": "Geometría Proyectiva",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Orientación Pura"
+    },
+    {
+      "id": "mat-mp7",
+      "codigo": "MP7",
+      "nombre": "Geometría Diferencial",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Orientación Pura"
+    },
+    {
+      "id": "mat-mp8",
+      "codigo": "MP8",
+      "nombre": "Topología",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Orientación Pura"
+    },
+    {
+      "id": "mat-ma1",
+      "codigo": "MA1",
+      "nombre": "Introducción a la Computación",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Orientación Aplicada"
+    },
+    {
+      "id": "mat-ma2",
+      "codigo": "MA2",
+      "nombre": "Ecuaciones Diferenciales B",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Orientación Aplicada"
+    },
+    {
+      "id": "mat-ma3",
+      "codigo": "MA3",
+      "nombre": "Medida y Probabilidad",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Orientación Aplicada"
+    },
+    {
+      "id": "mat-ma4",
+      "codigo": "MA4",
+      "nombre": "Estadística",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Orientación Aplicada"
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "descripcion": "Se elige una orientación (Matemática Pura o Matemática Aplicada) más materias optativas según reglamento del Departamento de Matemática."
+    }
+  }
+}

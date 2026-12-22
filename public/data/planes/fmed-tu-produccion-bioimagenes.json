@@ -1,0 +1,303 @@
+{
+  "schemaVersion": 1,
+  "id": "fmed-tu-produccion-bioimagenes",
+  "facultad": "Facultad de Medicina",
+  "facultadSigla": "FMED",
+  "carrera": "Tecnicatura Universitaria en Producción de Bioimágenes",
+  "planNombre": "Plan vigente",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "bioim-01",
+      "codigo": "01",
+      "nombre": "Introducción a la Físico Química",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "1° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "bioim-02",
+      "codigo": "02",
+      "nombre": "Anatomía I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "1° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "bioim-03",
+      "codigo": "03",
+      "nombre": "Introducción a la Biología y Fisiología Humana",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "bioim-04",
+      "codigo": "04",
+      "nombre": "Anatomía II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bioim-02",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "bioim-05",
+      "codigo": "05",
+      "nombre": "Física Aplicada",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bioim-01",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "bioim-06",
+      "codigo": "06",
+      "nombre": "Anatomía III",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bioim-02",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "bioim-07",
+      "codigo": "07",
+      "nombre": "Clínica en Bioimágenes",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bioim-03",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "bioim-08",
+      "codigo": "08",
+      "nombre": "Introducción a la Producción de Bioimágenes",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bioim-02",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bioim-05",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "bioim-09",
+      "codigo": "09",
+      "nombre": "Bioestadística I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bioim-08",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "4° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "bioim-10",
+      "codigo": "10",
+      "nombre": "Introducción a la Radioterapia",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bioim-05",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "4° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "bioim-11",
+      "codigo": "11",
+      "nombre": "Técnicas Radiológicas I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bioim-02",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bioim-05",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bioim-08",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "5° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "bioim-12",
+      "codigo": "12",
+      "nombre": "Nociones de Radiobiología y Radioprotección",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bioim-03",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bioim-02",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bioim-05",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "5° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "bioim-13",
+      "codigo": "13",
+      "nombre": "Técnicas Radiológicas II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bioim-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bioim-06",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "6° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "bioim-14",
+      "codigo": "14",
+      "nombre": "Técnicas Radiológicas Pediátricas",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bioim-08",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "6° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "bioim-15",
+      "codigo": "15",
+      "nombre": "Psicología y Ética del Ejercicio Profesional",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bioim-11",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "6° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2
+    }
+  ],
+  "fuenteOficial": "Cuadros oficiales FMED – Bioimágenes (bioimag_plan_Captura2_5.JPG y Captura3_6.JPG).",
+  "notasPlan": "Las capturas oficiales indican 'CBC' como requisito de ingreso para 1° y 2° cuatrimestre sin enumerar las asignaturas individuales del CBC."
+}

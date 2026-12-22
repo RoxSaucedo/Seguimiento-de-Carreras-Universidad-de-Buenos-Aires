@@ -1,0 +1,1126 @@
+{
+  "schemaVersion": 1,
+  "facultad": "Facultad de Ciencias Sociales",
+  "facultadSigla": "FSOC",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "id": "fsoc-prof-trabajo-social-2005",
+  "carrera": "Profesorado de Enseñanza Media y Superior en Trabajo Social",
+  "planNombre": "Plan de Estudios 2005 (Res. CS 5851/05)",
+  "anioPlan": 2005,
+  "fuenteOficial": "https://www.sociales.uba.ar/carreras/profesorados/profesorado-de-trabajo-social/",
+  "notasPlan": "Carga horaria total: 3585 horas (CBC 540 hs + CFP 2505 hs + Pedagógico-Didáctico 540 hs) + 1 idioma (Inglés o Portugués). Quienes hayan finalizado la Licenciatura en Trabajo Social (UBA) reciben reconocimiento automático del CBC, CFP e Idioma y solo cursan el Ciclo Pedagógico-Didáctico.",
+  "materias": [
+    {
+      "id": "pts-cbc-1",
+      "codigo": "cbc-1",
+      "nombre": "Introducción al Conocimiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "pts-cbc-2",
+      "codigo": "cbc-2",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "pts-cbc-3",
+      "codigo": "cbc-3",
+      "nombre": "Sociología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "pts-cbc-4",
+      "codigo": "cbc-4",
+      "nombre": "Antropología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "pts-cbc-5",
+      "codigo": "cbc-5",
+      "nombre": "Psicología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "pts-cbc-6",
+      "codigo": "cbc-6",
+      "nombre": "Economía",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "pts-ts-1",
+      "codigo": "TS-1",
+      "nombre": "Sociología Sistemática",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-2",
+      "codigo": "TS-2",
+      "nombre": "Estado y Políticas Públicas",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-3",
+      "codigo": "TS-3",
+      "nombre": "Epistemología de las Ciencias Sociales",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-4",
+      "codigo": "TS-4",
+      "nombre": "Trabajo Social I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 2,
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 45,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-5",
+      "codigo": "TS-5",
+      "nombre": "Taller Nivel I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-6",
+      "codigo": "TS-6",
+      "nombre": "Política Social",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-7",
+      "codigo": "TS-7",
+      "nombre": "Problemas Sociales Argentinos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-8",
+      "codigo": "TS-8",
+      "nombre": "Metodología I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-9",
+      "codigo": "TS-9",
+      "nombre": "Trabajo Social II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-10",
+      "codigo": "TS-10",
+      "nombre": "Psicología Evolutiva y de la Personalidad",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 3,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-11",
+      "codigo": "TS-11",
+      "nombre": "Antropología Social I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 3,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-12",
+      "codigo": "TS-12",
+      "nombre": "Metodología II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 3,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-13",
+      "codigo": "TS-13",
+      "nombre": "Taller Nivel II (90 hs aula + 180 hs campo)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 270,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-14",
+      "codigo": "TS-14",
+      "nombre": "Psicología Social e Institucional I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 3,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-15",
+      "codigo": "TS-15",
+      "nombre": "Antropología Social II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 3,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-16",
+      "codigo": "TS-16",
+      "nombre": "Metodología III",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 3,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-17",
+      "codigo": "TS-17",
+      "nombre": "Nivel de Intervención I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 3,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-18",
+      "codigo": "TS-18",
+      "nombre": "Teoría Sociológica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-19",
+      "codigo": "TS-19",
+      "nombre": "Derecho",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-20",
+      "codigo": "TS-20",
+      "nombre": "Metodología IV",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-21",
+      "codigo": "TS-21",
+      "nombre": "Nivel de Intervención II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-22",
+      "codigo": "TS-22",
+      "nombre": "Taller Nivel III (90 hs aula + 180 hs campo)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 270,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-23",
+      "codigo": "TS-23",
+      "nombre": "Psicología Social e Institucional II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-24",
+      "codigo": "TS-24",
+      "nombre": "Materia Optativa I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-25",
+      "codigo": "TS-25",
+      "nombre": "Nivel de Intervención III",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-26",
+      "codigo": "TS-26",
+      "nombre": "Filosofía Social",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 5,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-27",
+      "codigo": "TS-27",
+      "nombre": "Materia Optativa II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 5,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-28",
+      "codigo": "TS-28",
+      "nombre": "Técnicas de Intervención Complementarias",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 5,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-29",
+      "codigo": "TS-29",
+      "nombre": "Taller Nivel IV (90 hs aula + 180 hs campo)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 270,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-30",
+      "codigo": "TS-30",
+      "nombre": "Materia Optativa III",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 5,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ts-31",
+      "codigo": "TS-31",
+      "nombre": "Seminario",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+      "anioSugerido": 5,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ped1",
+      "codigo": "PED-1",
+      "nombre": "Sociología de la Educación",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Pedagógico-Didáctica",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ped2",
+      "codigo": "PED-2",
+      "nombre": "Teorías del Aprendizaje del Adolescente, Joven y Adulto",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Pedagógico-Didáctica",
+      "anioSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ped3",
+      "codigo": "PED-3",
+      "nombre": "Políticas e Instituciones Educativas",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Pedagógico-Didáctica",
+      "anioSugerido": 4,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ped4",
+      "codigo": "PED-4",
+      "nombre": "Didáctica General",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Pedagógico-Didáctica",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ped5",
+      "codigo": "PED-5",
+      "nombre": "Seminario de Investigación sobre la Práctica Docente",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Pedagógico-Didáctica",
+      "anioSugerido": 5,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pts-ped6",
+      "codigo": "PED-6",
+      "nombre": "Didáctica Especial y Residencia (Anual)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Pedagógico-Didáctica",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 180,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+          "condicion": "aprobada",
+          "label": "Ciclo de Formación Profesional en Trabajo Social completo"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "pts-ped4",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Ciclo de Formación Profesional en Trabajo Social",
+          "condicion": "aprobada",
+          "label": "Ciclo de Formación Profesional en Trabajo Social completo"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "pts-ped4",
+          "condicion": "aprobada"
+        }
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "idiomas": [
+      {
+        "id": "pts-idioma",
+        "idioma": "Inglés o Portugués",
+        "nivelExigido": "Niveles de la Licenciatura en Trabajo Social"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1283 @@
+{
+  "schemaVersion": 1,
+  "facultad": "Facultad de Ciencias Sociales",
+  "facultadSigla": "FSOC",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "id": "fsoc-trabajo-social-2012",
+  "carrera": "Licenciatura en Trabajo Social",
+  "planNombre": "Plan de Estudios 2012 (Res. CS 5953/12)",
+  "anioPlan": 2012,
+  "fuenteOficial": "https://trabajosocial.sociales.uba.ar/wp-content/uploads/sites/13/2019/03/Plan-de-Estudios-Resoluci%C3%B3n-CS-N%C2%B0-5953-12.pdf",
+  "notasPlan": "Carga horaria total: 2724 horas (CBC 384 hs + CFP 2340 hs en 33 instancias curriculares). Talleres I, II, III y IV son anuales. Además requiere 3 niveles de inglés o portugués, Prácticas Sociales Educativas (en Taller III o IV) y Tesina de grado (requiere Seminario TIF, Taller IV y Antropología Social II aprobadas).",
+  "materias": [
+    {
+      "id": "ts-cbc-1",
+      "codigo": "cbc-1",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ts-cbc-2",
+      "codigo": "cbc-2",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ts-cbc-3",
+      "codigo": "cbc-3",
+      "nombre": "Sociología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ts-cbc-4",
+      "codigo": "cbc-4",
+      "nombre": "Economía",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ts-cbc-5",
+      "codigo": "cbc-5",
+      "nombre": "Psicología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ts-cbc-6",
+      "codigo": "cbc-6",
+      "nombre": "Antropología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ts-1",
+      "codigo": "1",
+      "nombre": "Epistemología de las Ciencias Sociales",
+      "tramo": "carrera",
+      "ciclo": "Trayecto de Formación General",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "ts-2",
+      "codigo": "2",
+      "nombre": "Historia Social Argentina",
+      "tramo": "carrera",
+      "ciclo": "Subtrayecto Socio-histórico-político",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "ts-3",
+      "codigo": "3",
+      "nombre": "Fundamentos e Historia del Trabajo Social I",
+      "tramo": "carrera",
+      "ciclo": "Subtrayecto Fundamentos Teórico-Metodológicos",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "ts-4",
+      "codigo": "4",
+      "nombre": "Sociología II",
+      "tramo": "carrera",
+      "ciclo": "Trayecto de Formación General",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "ts-5",
+      "codigo": "5",
+      "nombre": "Taller I",
+      "tramo": "carrera",
+      "ciclo": "Subtrayecto Prácticas Pre-profesionales",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 2,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "ts-6",
+      "codigo": "6",
+      "nombre": "Economía Política",
+      "tramo": "carrera",
+      "ciclo": "Subtrayecto Socio-histórico-político",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-4",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-4",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ts-7",
+      "codigo": "7",
+      "nombre": "Metodología de la Investigación I",
+      "tramo": "carrera",
+      "ciclo": "Subtrayecto Fundamentos Teórico-Metodológicos",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-1",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-1",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ts-8",
+      "codigo": "8",
+      "nombre": "Fundamentos e Historia del Trabajo Social II",
+      "tramo": "carrera",
+      "ciclo": "Subtrayecto Fundamentos Teórico-Metodológicos",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-3",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-3",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ts-9",
+      "codigo": "9",
+      "nombre": "Estado y Políticas Públicas",
+      "tramo": "carrera",
+      "ciclo": "Subtrayecto Socio-histórico-político",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "ts-10",
+      "codigo": "10",
+      "nombre": "Psicología Institucional",
+      "tramo": "carrera",
+      "ciclo": "Trayecto de Formación General",
+      "anioSugerido": 3,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "ts-11",
+      "codigo": "11",
+      "nombre": "Metodología de la Investigación II",
+      "tramo": "carrera",
+      "ciclo": "Subtrayecto Fundamentos Teórico-Metodológicos",
+      "anioSugerido": 3,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-7",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-7",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ts-12",
+      "codigo": "12",
+      "nombre": "Problemas Sociales Argentinos",
+      "tramo": "carrera",
+      "ciclo": "Subtrayecto Socio-histórico-político",
+      "anioSugerido": 3,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-6",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-6",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ts-13",
+      "codigo": "13",
+      "nombre": "Trabajo Social, Territorio y Comunidad",
+      "tramo": "carrera",
+      "ciclo": "Subtrayecto Fundamentos Teórico-Metodológicos",
+      "anioSugerido": 3,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-8",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-9",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-8",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-9",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ts-14",
+      "codigo": "14",
+      "nombre": "Taller II",
+      "tramo": "carrera",
+      "ciclo": "Subtrayecto Prácticas Pre-profesionales",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 180,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-5",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-3",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-7",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-5",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-7",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ts-15",
+      "codigo": "15",
+      "nombre": "Antropología Social I",
+      "tramo": "carrera",
+      "ciclo": "Trayecto de Formación General",
+      "anioSugerido": 3,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "ts-16",
+      "codigo": "16",
+      "nombre": "Política Social",
+      "tramo": "carrera",
+      "ciclo": "Subtrayecto Socio-histórico-político",
+      "anioSugerido": 3,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-9",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-12",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-9",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-12",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ts-17",
+      "codigo": "17",
+      "nombre": "Trabajo Social y Planificación Social",
+      "tramo": "carrera",
+      "ciclo": "Subtrayecto Fundamentos Teórico-Metodológicos",
+      "anioSugerido": 3,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-8",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-9",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-8",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-9",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ts-18",
+      "codigo": "18",
+      "nombre": "Trabajo Social, Procesos Grupales e Institucionales",
+      "tramo": "carrera",
+      "ciclo": "Subtrayecto Fundamentos Teórico-Metodológicos",
+      "anioSugerido": 3,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-8",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-7",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-8",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-7",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ts-19",
+      "codigo": "19",
+      "nombre": "Teoría Social Latinoamericana",
+      "tramo": "carrera",
+      "ciclo": "Subtrayecto Socio-histórico-político",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-4",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-12",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-4",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-12",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ts-20",
+      "codigo": "20",
+      "nombre": "Estudios Socio-demográficos",
+      "tramo": "carrera",
+      "ciclo": "Subtrayecto Socio-histórico-político",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-11",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-9",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-11",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-9",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ts-21",
+      "codigo": "21",
+      "nombre": "Dimensión Instrumental del Trabajo Social",
+      "tramo": "carrera",
+      "ciclo": "Subtrayecto Fundamentos Teórico-Metodológicos",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-8",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-8",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ts-22",
+      "codigo": "22",
+      "nombre": "Filosofía Social",
+      "tramo": "carrera",
+      "ciclo": "Trayecto de Formación General",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-10",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-10",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ts-23",
+      "codigo": "23",
+      "nombre": "Taller III",
+      "tramo": "carrera",
+      "ciclo": "Subtrayecto Prácticas Pre-profesionales",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 180,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-14",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-13",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-17",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-14",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-13",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-17",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ts-24",
+      "codigo": "24",
+      "nombre": "Psicología del Desarrollo y de la Subjetividad",
+      "tramo": "carrera",
+      "ciclo": "Trayecto de Formación General",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-3",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-3",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ts-25",
+      "codigo": "25",
+      "nombre": "Trabajo Social, Familias y Vida Cotidiana",
+      "tramo": "carrera",
+      "ciclo": "Subtrayecto Fundamentos Teórico-Metodológicos",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-8",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-15",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-8",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-15",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ts-26",
+      "codigo": "26",
+      "nombre": "Planificación en Escenarios Regionales y Nacionales",
+      "tramo": "carrera",
+      "ciclo": "Subtrayecto Fundamentos Teórico-Metodológicos",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-20",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-17",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-20",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-17",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ts-27",
+      "codigo": "27",
+      "nombre": "Asignatura Electiva I",
+      "tramo": "carrera",
+      "ciclo": "Espacio de Formación Optativa",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-12",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-14",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-12",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-14",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ts-28",
+      "codigo": "28",
+      "nombre": "Derecho",
+      "tramo": "carrera",
+      "ciclo": "Trayecto de Formación General",
+      "anioSugerido": 5,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-3",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-14",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-14",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ts-29",
+      "codigo": "29",
+      "nombre": "Seminario de Trabajo de Investigación Final",
+      "tramo": "carrera",
+      "ciclo": "Subtrayecto Prácticas Pre-profesionales",
+      "anioSugerido": 5,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-23",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-20",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-23",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-20",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ts-30",
+      "codigo": "30",
+      "nombre": "Asignatura Optativa",
+      "tramo": "carrera",
+      "ciclo": "Espacio de Formación Optativa",
+      "anioSugerido": 5,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-12",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-14",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-12",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-14",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ts-31",
+      "codigo": "31",
+      "nombre": "Taller IV",
+      "tramo": "carrera",
+      "ciclo": "Subtrayecto Prácticas Pre-profesionales",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 180,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-23",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-16",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-21",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-25",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-23",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-16",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-21",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-25",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ts-32",
+      "codigo": "32",
+      "nombre": "Antropología Social II",
+      "tramo": "carrera",
+      "ciclo": "Subtrayecto Socio-histórico-político",
+      "anioSugerido": 5,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-15",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-15",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ts-33",
+      "codigo": "33",
+      "nombre": "Asignatura Electiva II",
+      "tramo": "carrera",
+      "ciclo": "Espacio de Formación Optativa",
+      "anioSugerido": 5,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-12",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-14",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ts-12",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ts-14",
+          "condicion": "aprobada"
+        }
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 3,
+      "descripcion": "2 asignaturas electivas (nómina fija de 19) y 1 optativa de oferta variable; todas requieren Problemas Sociales Argentinos (12) y Taller II (14).",
+      "sugeridas": [
+        {
+          "id": "ts-el-1",
+          "nombre": "Poder y control social. Análisis e intervención desde el Trabajo Social",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "ts-el-2",
+          "nombre": "Sociedad y envejecimiento. Nuevos desafíos profesionales",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "ts-el-3",
+          "nombre": "Problemática de la salud mental en la Argentina",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "ts-el-4",
+          "nombre": "Introducción a la problemática de la violencia familiar",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "ts-el-5",
+          "nombre": "Situaciones Socio Ambientales",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "ts-el-6",
+          "nombre": "Epidemias y ciudadanía: fundamentos, políticas e intervenciones sociales",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "ts-el-7",
+          "nombre": "Cooperativismo, Trabajo Social y experiencias asociativas",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "ts-el-8",
+          "nombre": "Discapacidad, políticas y ciudadanía",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "ts-el-9",
+          "nombre": "Política criminal, prevención del delito y Trabajo Social",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "ts-el-10",
+          "nombre": "La intervención en espacios microsociales",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "ts-el-11",
+          "nombre": "Niñez, familia y derechos humanos",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "ts-el-12",
+          "nombre": "Cultura popular",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "ts-el-13",
+          "nombre": "La Educación como campo de intervención profesional",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "ts-el-14",
+          "nombre": "Consumo problemático de drogas",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "ts-el-15",
+          "nombre": "Derecho a la Salud",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "ts-el-16",
+          "nombre": "Adopción de Niños en Perspectiva Social",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "ts-el-17",
+          "nombre": "Migraciones y DDHH. Abordaje desde el Trabajo Social",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "ts-el-18",
+          "nombre": "Problemáticas de las juventudes",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "ts-el-19",
+          "nombre": "Intervenciones en Hábitat y Vivienda",
+          "cargaHoraria": 60
+        }
+      ]
+    },
+    "idiomas": [
+      {
+        "id": "ts-idioma",
+        "idioma": "Inglés o Portugués",
+        "nivelExigido": "3 niveles aprobados",
+        "descripcion": "Requisito previo: CBC completo."
+      }
+    ],
+    "otrosRequisitos": [
+      {
+        "id": "ts-tesina",
+        "tipo": "tesis",
+        "nombre": "Tesina de Grado",
+        "descripcion": "Para su entrega se requiere aprobar Seminario de Trabajo de Investigación Final (29), Taller IV (31) y Antropología Social II (32)."
+      },
+      {
+        "id": "ts-pse",
+        "tipo": "practica",
+        "nombre": "Prácticas Sociales Educativas (PSE)",
+        "descripcion": "Se desarrollan en Taller III o Taller IV a elección del estudiante."
+      }
+    ]
+  }
+}

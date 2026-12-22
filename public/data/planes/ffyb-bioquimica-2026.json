@@ -1,0 +1,1928 @@
+{
+  "schemaVersion": 1,
+  "id": "ffyb-bioquimica-2026",
+  "facultad": "Facultad de Farmacia y Bioquímica",
+  "facultadSigla": "FFyB",
+  "carrera": "Bioquímica",
+  "planNombre": "Plan 2026 (vigencia 2027)",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "b26-01",
+      "codigo": "01",
+      "nombre": "Matemática (51)",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° cuatrimestre (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "b26-02",
+      "codigo": "02",
+      "nombre": "Química (5)",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° cuatrimestre (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "b26-03",
+      "codigo": "03",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado (24)",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° cuatrimestre (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "b26-04",
+      "codigo": "04",
+      "nombre": "Biología e Introducción a la Biología Celular (54)",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "2° cuatrimestre (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "b26-05",
+      "codigo": "05",
+      "nombre": "Física e Introducción a la Biofísica (53)",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "2° cuatrimestre (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "b26-06",
+      "codigo": "06",
+      "nombre": "Introducción al Pensamiento Científico (40)",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "2° cuatrimestre (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "b26-07",
+      "codigo": "07",
+      "nombre": "Química General e Inorgánica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 126
+    },
+    {
+      "id": "b26-08",
+      "codigo": "08",
+      "nombre": "Matemática",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 98
+    },
+    {
+      "id": "b26-09",
+      "codigo": "09",
+      "nombre": "Anatomía e Histología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 98
+    },
+    {
+      "id": "b26-10",
+      "codigo": "10",
+      "nombre": "Física",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-08",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "4° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 112
+    },
+    {
+      "id": "b26-11",
+      "codigo": "11",
+      "nombre": "Biología Celular y Molecular",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-09",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "4° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 112
+    },
+    {
+      "id": "b26-12",
+      "codigo": "12",
+      "nombre": "Química Orgánica I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-07",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "b26-07",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "4° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 126
+    },
+    {
+      "id": "b26-13",
+      "codigo": "13",
+      "nombre": "Química Orgánica II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-10",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-12",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "b26-12",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 126
+    },
+    {
+      "id": "b26-14",
+      "codigo": "14",
+      "nombre": "Fisiología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "b26-11",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "b26-11",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 112
+    },
+    {
+      "id": "b26-15",
+      "codigo": "15",
+      "nombre": "Química Analítica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "b26-08",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "b26-08",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 119
+    },
+    {
+      "id": "b26-16",
+      "codigo": "16",
+      "nombre": "Fisicoquímica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "b26-10",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "b26-10",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "6° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 112
+    },
+    {
+      "id": "b26-17",
+      "codigo": "17",
+      "nombre": "Química Analítica Instrumental",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "b26-15",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "b26-15",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "6° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 112
+    },
+    {
+      "id": "b26-18",
+      "codigo": "18",
+      "nombre": "Química Biológica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "b26-13",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "b26-13",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "6° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 112
+    },
+    {
+      "id": "b26-19",
+      "codigo": "19",
+      "nombre": "Fisiopatología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-14",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "b26-14",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "7° cuatrimestre",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 98
+    },
+    {
+      "id": "b26-20",
+      "codigo": "20",
+      "nombre": "Microbiología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-18",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "7° cuatrimestre",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 112
+    },
+    {
+      "id": "b26-21",
+      "codigo": "21",
+      "nombre": "Química Biológica Superior",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-16",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-17",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-18",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "b26-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "b26-18",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "7° cuatrimestre",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 70
+    },
+    {
+      "id": "b26-22",
+      "codigo": "22",
+      "nombre": "Genética Molecular",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-18",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "7° cuatrimestre",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 70
+    },
+    {
+      "id": "b26-23",
+      "codigo": "23",
+      "nombre": "Inmunología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "b26-20",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "b26-18",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "8° cuatrimestre",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 112
+    },
+    {
+      "id": "b26-24",
+      "codigo": "24",
+      "nombre": "Farmacología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "b26-18",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-19",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "b26-18",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "8° cuatrimestre",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 119
+    },
+    {
+      "id": "b26-25",
+      "codigo": "25",
+      "nombre": "Biotecnología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-20",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-22",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "b26-20",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "b26-22",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "8° cuatrimestre",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 49,
+      "descripcion": "Bimestral obligatoria."
+    },
+    {
+      "id": "b26-26",
+      "codigo": "26",
+      "nombre": "Virología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-20",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-22",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "b26-20",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "b26-22",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "8° cuatrimestre",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 56,
+      "descripcion": "Bimestral obligatoria."
+    },
+    {
+      "id": "b26-27",
+      "codigo": "27",
+      "nombre": "Nutrición",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "b26-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "b26-19",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "b26-19",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "8° cuatrimestre",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 63
+    },
+    {
+      "id": "b26-28",
+      "codigo": "28",
+      "nombre": "Microbiología Clínica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-19",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-23",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-26",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "b26-19",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "b26-20",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "b26-23",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "9° cuatrimestre",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 126
+    },
+    {
+      "id": "b26-29",
+      "codigo": "29",
+      "nombre": "Bioquímica Clínica I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "b26-19",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-21",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-23",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "b26-19",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "b26-23",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "9° cuatrimestre",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 126
+    },
+    {
+      "id": "b26-30",
+      "codigo": "30",
+      "nombre": "Práctica Profesional Bioquímica Interna",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "9° cuatrimestre",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 200,
+      "descripcion": "134 h en 9° cuatrimestre + 66 h en 10° cuatrimestre (simultánea con 9° y Bioquímica Clínica II)."
+    },
+    {
+      "id": "b26-31",
+      "codigo": "31",
+      "nombre": "Toxicología y Química Legal",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "b26-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "b26-17",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-24",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "b26-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "b26-24",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "10° cuatrimestre",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 91
+    },
+    {
+      "id": "b26-32",
+      "codigo": "32",
+      "nombre": "Bromatología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-20",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-27",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "b26-20",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "10° cuatrimestre",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 63
+    },
+    {
+      "id": "b26-33",
+      "codigo": "33",
+      "nombre": "Bioquímica de Metabolopatías",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-18",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-19",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "b26-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "b26-19",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "10° cuatrimestre",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 70
+    },
+    {
+      "id": "b26-34",
+      "codigo": "34",
+      "nombre": "Genética Forense",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-22",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "b26-22",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "10° cuatrimestre",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 35,
+      "descripcion": "Bimestral obligatoria."
+    },
+    {
+      "id": "b26-35",
+      "codigo": "35",
+      "nombre": "Bioquímica Clínica II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-19",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "b26-29",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "b26-21",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "10° cuatrimestre",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 126
+    },
+    {
+      "id": "b26-36",
+      "codigo": "36",
+      "nombre": "Práctica Profesional Bioquímica Externa",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-30",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "11° cuatrimestre",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 300
+    },
+    {
+      "id": "b26-37",
+      "codigo": "37",
+      "nombre": "Bioquímica Clínica III",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-01",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-02",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-03",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-04",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-05",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-06",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-07",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-08",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-09",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-10",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-12",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-14",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-15",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-16",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-17",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-18",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-19",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-20",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-21",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-22",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-23",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-24",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-25",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-26",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-27",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-28",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-29",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-30",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-31",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-32",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-33",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-34",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-35",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "11° cuatrimestre",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 70,
+      "descripcion": "Requiere TP de todas las materias hasta 10° cuatrimestre inclusive."
+    },
+    {
+      "id": "b26-38",
+      "codigo": "38",
+      "nombre": "Elementos de Bioinformática y Biología Computacional",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-01",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-02",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-03",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-04",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-05",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-06",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-07",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-08",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-09",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-10",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-12",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-14",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-15",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-16",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-17",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-18",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-19",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-20",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-21",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-22",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-23",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-24",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-25",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-26",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-27",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-28",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-29",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-30",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-31",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-32",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-33",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-34",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-35",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "11° cuatrimestre",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 49,
+      "descripcion": "Bimestral obligatoria. Requiere TP hasta 10° cuatrimestre inclusive."
+    },
+    {
+      "id": "b26-39",
+      "codigo": "39",
+      "nombre": "Atención Bioquímica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-01",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-02",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-03",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-04",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-05",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-06",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-07",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-08",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-09",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-10",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-12",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-14",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-15",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-16",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-17",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-18",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-19",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-20",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-21",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-22",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-23",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-24",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-25",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-26",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-27",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-28",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-29",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-30",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-31",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-32",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-33",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-34",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-35",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "11° cuatrimestre",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 56,
+      "descripcion": "Bimestral obligatoria. Requiere TP hasta 10° cuatrimestre inclusive."
+    },
+    {
+      "id": "b26-40",
+      "codigo": "40",
+      "nombre": "Asignatura Electiva de Orientación",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-01",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-02",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-03",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-04",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-05",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-06",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-07",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-08",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-09",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-10",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-12",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-14",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-15",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-16",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-17",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-18",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-19",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-20",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-21",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-22",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-23",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-24",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-25",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-26",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-27",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-28",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-29",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-30",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-31",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-32",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-33",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-34",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-35",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "11° cuatrimestre",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 35,
+      "descripcion": "Bimestral. Orientaciones: Ambiental (Ambiente y Salud), Microbiología e Inmunología (Inmunología de los Procesos Infecciosos), Investigación Básica (Cinética Enzimática), Industrial (Procesos de Biotecnología), Legal y Forense (Toxicología Forense)."
+    },
+    {
+      "id": "b26-41",
+      "codigo": "41",
+      "nombre": "Asignatura Optativa 1",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-01",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-02",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-03",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-04",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-05",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-06",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-07",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-08",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-09",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-10",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-12",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-14",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-15",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-16",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-17",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-18",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-19",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-20",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-21",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-22",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-23",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-24",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-25",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-26",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-27",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-28",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-29",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-30",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-31",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-32",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-33",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-34",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-35",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "11° cuatrimestre",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 35,
+      "descripcion": "Bimestral."
+    },
+    {
+      "id": "b26-42",
+      "codigo": "42",
+      "nombre": "Asignatura Optativa 2",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-01",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-02",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-03",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-04",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-05",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-06",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-07",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-08",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-09",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-10",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-12",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-14",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-15",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-16",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-17",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-18",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-19",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-20",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-21",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-22",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-23",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-24",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-25",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-26",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-27",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-28",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-29",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-30",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-31",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-32",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-33",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-34",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "b26-35",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "11° cuatrimestre",
+      "anioSugerido": 6,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 35,
+      "descripcion": "Bimestral."
+    },
+    {
+      "id": "b26-43",
+      "codigo": "43",
+      "nombre": "Inglés",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Flexibles",
+      "cargaHorariaTotal": 42,
+      "descripcion": "TP antes del 7° cuatrimestre; Final antes del 9° cuatrimestre."
+    },
+    {
+      "id": "b26-44",
+      "codigo": "44",
+      "nombre": "Bioestadística",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-08",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "b26-08",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Flexibles",
+      "cargaHorariaTotal": 56,
+      "descripcion": "TP antes del 7° cuatrimestre; Final antes del 9° cuatrimestre."
+    },
+    {
+      "id": "b26-45",
+      "codigo": "45",
+      "nombre": "Legislación Bioquímica y Derechos Humanos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "Flexibles",
+      "cargaHorariaTotal": 35,
+      "descripcion": "Bimestral. Requiere estar en condiciones de cursar 7° cuatrimestre."
+    },
+    {
+      "id": "b26-46",
+      "codigo": "46",
+      "nombre": "Salud Pública",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "b26-20",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Flexibles",
+      "cargaHorariaTotal": 35,
+      "descripcion": "Bimestral."
+    },
+    {
+      "id": "b26-47",
+      "codigo": "47",
+      "nombre": "Práctica Social Educativa",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "Flexibles",
+      "cargaHorariaTotal": 42
+    }
+  ],
+  "anioPlan": 2026,
+  "fuenteOficial": "EX-2026-04789109--UBA-DME#SSA_FFYB; RESCS-2026-1699-E-UBA-REC / ACS-2026-329-E-UBA-SG#REC (30/09/2026).",
+  "notasPlan": "Carga horaria total: 4285 h (5 años y 1 cuatrimestre). Título intermedio: Bachiller Universitario en Farmacia y Bioquímica (2007 h).",
+  "requisitosComplementarios": {
+    "idiomas": [
+      {
+        "id": "b26-ing",
+        "idioma": "Inglés",
+        "nivelExigido": "Asignatura 43 (42 h)",
+        "descripcion": "TP antes del 7° cuatrimestre y final antes del 9° cuatrimestre."
+      }
+    ],
+    "otrosRequisitos": [
+      {
+        "id": "b26-lab-int",
+        "tipo": "practica",
+        "nombre": "Laboratorio Integrador",
+        "descripcion": "20 h (5 días), requiere TP de 1–18 antes del 9° cuatrimestre.",
+        "valorObjetivo": 20,
+        "unidad": "horas"
+      },
+      {
+        "id": "b26-talleres",
+        "tipo": "otro",
+        "nombre": "Talleres introductorios al rol profesional y científico",
+        "descripcion": "4 talleres (12 h totales) entre 3° y 6° cuatrimestre.",
+        "valorObjetivo": 12,
+        "unidad": "horas"
+      },
+      {
+        "id": "b26-intermedio",
+        "tipo": "otro",
+        "nombre": "Título intermedio: Bachiller Universitario en Farmacia y Bioquímica",
+        "descripcion": "2007 h (1–18, Inglés, Bioestadística, Laboratorio Integrador y Talleres)."
+      }
+    ]
+  }
+}

@@ -1,0 +1,2305 @@
+{
+  "schemaVersion": 1,
+  "id": "fmed-tu-anestesia-2021",
+  "facultad": "Facultad de Medicina",
+  "facultadSigla": "FMED",
+  "carrera": "Tecnicatura Universitaria en Anestesia",
+  "planNombre": "Plan 2021 (vigencia 2022)",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "anes-01",
+      "codigo": "01",
+      "nombre": "Trabajo y Sociedad",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1
+    },
+    {
+      "id": "anes-02",
+      "codigo": "02",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1
+    },
+    {
+      "id": "anes-03",
+      "codigo": "03",
+      "nombre": "Matemática",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1
+    },
+    {
+      "id": "anes-04",
+      "codigo": "04",
+      "nombre": "Física e Introducción a la Biofísica",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1
+    },
+    {
+      "id": "anes-05",
+      "codigo": "05",
+      "nombre": "Química",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1
+    },
+    {
+      "id": "anes-06",
+      "codigo": "06",
+      "nombre": "Introducción a las Ciencias Biológicas",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "anes-07",
+      "codigo": "07",
+      "nombre": "Fisiología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "anes-08",
+      "codigo": "08",
+      "nombre": "Biofísica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "anes-09",
+      "codigo": "09",
+      "nombre": "Informática",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "anes-10",
+      "codigo": "10",
+      "nombre": "Práctica Profesional de 2° Año",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 2° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "anes-11",
+      "codigo": "11",
+      "nombre": "Inglés Básico",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 2° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "anes-12",
+      "codigo": "12",
+      "nombre": "Diseño y Circulación de Quirófano",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 2° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "anes-13",
+      "codigo": "13",
+      "nombre": "Introducción a la Anestesia",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 2° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "anes-14",
+      "codigo": "14",
+      "nombre": "Bioseguridad",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 2° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "anes-15",
+      "codigo": "15",
+      "nombre": "Equipamiento y Suministros I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 2° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "anes-16",
+      "codigo": "16",
+      "nombre": "Instrumentación",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-10",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-12",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-14",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-15",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-15",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · 1° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "anes-17",
+      "codigo": "17",
+      "nombre": "Equipamiento y Suministros II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-10",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-12",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-14",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-15",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-15",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · 1° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "anes-18",
+      "codigo": "18",
+      "nombre": "Simulación",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-10",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-12",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-14",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-15",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-15",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · 1° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "anes-19",
+      "codigo": "19",
+      "nombre": "Bases Farmacológicas de la Anestesiología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-10",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-12",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-14",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-15",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-15",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · 1° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "anes-20",
+      "codigo": "20",
+      "nombre": "Práctica Profesional de 3° Año",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-15",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-19",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · anual",
+      "anioSugerido": 3,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "anes-21",
+      "codigo": "21",
+      "nombre": "Anestesiología de Alta Complejidad",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-15",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-19",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · anual",
+      "anioSugerido": 3,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "anes-22",
+      "codigo": "22",
+      "nombre": "Inglés Técnico",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-16",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-17",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-18",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-19",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-19",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · 2° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "anes-23",
+      "codigo": "23",
+      "nombre": "Anestesiología para Técnicos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-16",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-17",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-18",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-19",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-19",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · 2° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "anes-24",
+      "codigo": "24",
+      "nombre": "Riesgo Profesional",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-16",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-17",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-18",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-19",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-19",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · 2° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "anes-25",
+      "codigo": "25",
+      "nombre": "Ética y Aspectos Legales",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-16",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-17",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-18",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "anes-19",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "anes-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "anes-19",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · 2° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2
+    }
+  ],
+  "anioPlan": 2021,
+  "fuenteOficial": "RESCS-2021-866-E-UBA-REC (anes_2021_plan.pdf)."
+}

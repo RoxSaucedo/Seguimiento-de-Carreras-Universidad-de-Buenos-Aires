@@ -1,0 +1,818 @@
+{
+  "schemaVersion": 1,
+  "facultad": "Facultad de Ciencias Económicas",
+  "facultadSigla": "FCE",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "aprobada",
+    "paraFinal": "aprobada"
+  },
+  "id": "fce-sistemas-organizaciones",
+  "carrera": "Licenciatura en Sistemas de Información de las Organizaciones",
+  "planNombre": "Plan de Estudios Vigente — Sistemas de Información",
+  "fuenteOficial": "https://www.economicas.uba.ar/wp-content/uploads/2026/02/sistemas.html",
+  "notasPlan": "Carga horaria total: 2736 horas. 30 asignaturas obligatorias (6 Ciclo General + 24 Ciclo Profesional) y 2 asignaturas Optativas.",
+  "materias": [
+    {
+      "id": "sis-241",
+      "codigo": "241",
+      "nombre": "Análisis Matemático I",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "sis-242",
+      "codigo": "242",
+      "nombre": "Economía",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "sis-245",
+      "codigo": "245",
+      "nombre": "Álgebra",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "sis-246",
+      "codigo": "246",
+      "nombre": "Historia Económica y Social General",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "sis-252",
+      "codigo": "252",
+      "nombre": "Administración General",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "sis-254",
+      "codigo": "254",
+      "nombre": "Sociología de las Organizaciones",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "sis-247",
+      "codigo": "247",
+      "nombre": "Teoría Contable",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "sis-248",
+      "codigo": "248",
+      "nombre": "Estadística I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "sis-249",
+      "codigo": "249",
+      "nombre": "Historia Económica y Social Argentina",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "sis-250",
+      "codigo": "250",
+      "nombre": "Microeconomía I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "sis-274",
+      "codigo": "274",
+      "nombre": "Sistemas Administrativos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "sis-276",
+      "codigo": "276",
+      "nombre": "Cálculo Financiero",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "sis-278",
+      "codigo": "278",
+      "nombre": "Macroeconomía y Política Económica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "sis-279",
+      "codigo": "279",
+      "nombre": "Administración Financiera",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-276",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-276",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "sis-464",
+      "codigo": "464",
+      "nombre": "Gestión de Costos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-247",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-247",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "sis-655",
+      "codigo": "655",
+      "nombre": "Tecnología de las Comunicaciones",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-1653",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-1653",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "sis-658",
+      "codigo": "658",
+      "nombre": "Metodología de los Sistemas de Información",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-1601",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-1601",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "sis-661",
+      "codigo": "661",
+      "nombre": "Lógica Simbólica y Fundamentos de la Decisión",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "sis-662",
+      "codigo": "662",
+      "nombre": "Seguridad Informática y Principios de Auditoría",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-663",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-663",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "sis-663",
+      "codigo": "663",
+      "nombre": "Sistemas de Datos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-661",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-661",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "sis-740",
+      "codigo": "740",
+      "nombre": "Redes Informáticas",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-655",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-655",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "sis-1275",
+      "codigo": "1275",
+      "nombre": "Introducción a la Tecnología de la Información y las Comunicaciones",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "sis-1601",
+      "codigo": "1601",
+      "nombre": "Ingeniería de Software",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-1275",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-1275",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "sis-1603",
+      "codigo": "1603",
+      "nombre": "Derecho Informático I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-1275",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-1275",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "sis-1604",
+      "codigo": "1604",
+      "nombre": "Derecho Informático II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-1603",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-1603",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "sis-1652",
+      "codigo": "1652",
+      "nombre": "Teoría de los Lenguajes y Algoritmos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-661",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-661",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "sis-1653",
+      "codigo": "1653",
+      "nombre": "Tecnología de los Computadores y Sistemas Operativos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-1275",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-1275",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "sis-1654",
+      "codigo": "1654",
+      "nombre": "Construcción de Aplicaciones Informáticas",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-1652",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-1652",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "sis-1660",
+      "codigo": "1660",
+      "nombre": "Actuación Profesional del Licenciado en Sistemas de las Organizaciones",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-740",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "sis-1654",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-740",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "sis-1654",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "sis-1799",
+      "codigo": "1799",
+      "nombre": "Gestión de Recursos Informáticos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-658",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "sis-662",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "sis-658",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "sis-662",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "sis-op1",
+      "codigo": "OPT-1",
+      "nombre": "Asignatura Optativa I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "sis-op2",
+      "codigo": "OPT-2",
+      "nombre": "Asignatura Optativa II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 2,
+      "descripcion": "2 asignaturas Optativas (oferta variable anual Res. CS 2210/03).",
+      "sugeridas": [
+        {
+          "id": "sis-op-470",
+          "codigo": "470",
+          "nombre": "[Optativa 2026] Ciencias de la Decisión (6 hs sem - req. 661)",
+          "cargaHoraria": 108
+        },
+        {
+          "id": "sis-op-485",
+          "codigo": "485",
+          "nombre": "[Optativa 2026] Fintech, Pagos Digitales y Criptoactivos",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "sis-op-700",
+          "codigo": "700",
+          "nombre": "[Optativa 2026] Economía y Negocios Digitales",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "sis-op-701",
+          "codigo": "701",
+          "nombre": "[Optativa 2026] Analítica de Datos",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "sis-op-702",
+          "codigo": "702",
+          "nombre": "[Optativa 2026] Auditoría de Sistemas de Información (req. 662)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "sis-op-716",
+          "codigo": "716",
+          "nombre": "[Optativa 2026] Gestión de la Innovación y Tecnología Informática",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "sis-op-1711",
+          "codigo": "1711",
+          "nombre": "[Optativa 2026] Gestión de la Inteligencia Artificial",
+          "cargaHoraria": 72
+        }
+      ]
+    }
+  }
+}

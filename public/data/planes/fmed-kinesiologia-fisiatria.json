@@ -1,0 +1,1269 @@
+{
+  "schemaVersion": 1,
+  "id": "fmed-kinesiologia-fisiatria",
+  "facultad": "Facultad de Medicina",
+  "facultadSigla": "FMED",
+  "carrera": "Licenciatura en Kinesiología y Fisiatría",
+  "planNombre": "Plan vigente",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "kine-cbc1",
+      "codigo": "CBC1",
+      "nombre": "Química",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1
+    },
+    {
+      "id": "kine-cbc2",
+      "codigo": "CBC2",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1
+    },
+    {
+      "id": "kine-cbc3",
+      "codigo": "CBC3",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1
+    },
+    {
+      "id": "kine-cbc4",
+      "codigo": "CBC4",
+      "nombre": "Matemática",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1
+    },
+    {
+      "id": "kine-cbc5",
+      "codigo": "CBC5",
+      "nombre": "Física e Introducción a la Biofísica",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1
+    },
+    {
+      "id": "kine-cbc6",
+      "codigo": "CBC6",
+      "nombre": "Biología e Introducción a la Biología Celular",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1
+    },
+    {
+      "id": "kine-21",
+      "codigo": "201",
+      "nombre": "Anatomía",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 180
+    },
+    {
+      "id": "kine-22",
+      "codigo": "202",
+      "nombre": "Biofísica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 120
+    },
+    {
+      "id": "kine-23",
+      "codigo": "203",
+      "nombre": "Biología Celular, Histología, Embriología y Genética",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 180
+    },
+    {
+      "id": "kine-24",
+      "codigo": "204",
+      "nombre": "Fisiología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 180
+    },
+    {
+      "id": "kine-25",
+      "codigo": "205",
+      "nombre": "Módulo de Introducción a la Kinesiología y Fisiatría",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 30
+    },
+    {
+      "id": "kine-26",
+      "codigo": "206",
+      "nombre": "Psicología Médica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 75
+    },
+    {
+      "id": "kine-31",
+      "codigo": "301",
+      "nombre": "Biomecánica y Anatomía Funcional",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "kine-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-23",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 120
+    },
+    {
+      "id": "kine-32",
+      "codigo": "302",
+      "nombre": "Técnicas Kinésicas I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "kine-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-23",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "kine-22",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 180
+    },
+    {
+      "id": "kine-33",
+      "codigo": "303",
+      "nombre": "Semiología / Semiopatología Médica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "kine-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-23",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-26",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 180
+    },
+    {
+      "id": "kine-34",
+      "codigo": "304",
+      "nombre": "Evaluaciones Kinefisiátricas",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "kine-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-23",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "kine-22",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 75
+    },
+    {
+      "id": "kine-35",
+      "codigo": "305",
+      "nombre": "Fisioterapia I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "kine-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-23",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 75
+    },
+    {
+      "id": "kine-36",
+      "codigo": "306",
+      "nombre": "Química Biológica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "kine-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-23",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 75
+    },
+    {
+      "id": "kine-41",
+      "codigo": "401",
+      "nombre": "Semiopatología Quirúrgica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "kine-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-23",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-26",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-31",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-33",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "kine-34",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "4° año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 180
+    },
+    {
+      "id": "kine-42",
+      "codigo": "402",
+      "nombre": "Técnicas Kinésicas II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "kine-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-23",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-26",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-31",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-32",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "kine-33",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "kine-34",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "4° año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 180
+    },
+    {
+      "id": "kine-43",
+      "codigo": "403",
+      "nombre": "Farmacología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "kine-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-23",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-26",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-36",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-33",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "4° año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 75
+    },
+    {
+      "id": "kine-44",
+      "codigo": "404",
+      "nombre": "Fisioterapia II y Climatoterapia",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "kine-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-23",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-26",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-35",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-33",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-36",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "4° año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 75
+    },
+    {
+      "id": "kine-45",
+      "codigo": "405",
+      "nombre": "Kinefilaxia",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "kine-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-23",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-26",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-31",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-34",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-32",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "4° año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 90
+    },
+    {
+      "id": "kine-46",
+      "codigo": "406",
+      "nombre": "Metodología de la Investigación Científica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "kine-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-23",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-26",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-31",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-33",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-32",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-36",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "4° año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 30
+    },
+    {
+      "id": "kine-47",
+      "codigo": "407",
+      "nombre": "Módulo de Atención Primaria",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "kine-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-23",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-26",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-31",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-33",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-32",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-34",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "kine-35",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "4° año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 75
+    },
+    {
+      "id": "kine-51",
+      "codigo": "501",
+      "nombre": "Clínica Fisiátrica Médica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "kine-31",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-32",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-33",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-34",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-35",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-36",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-42",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-43",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "5° año",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 480
+    },
+    {
+      "id": "kine-52",
+      "codigo": "502",
+      "nombre": "Psicomotricidad y Neurodesarrollo",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "kine-31",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-32",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-33",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-34",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-35",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-36",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-42",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-46",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "kine-41",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "kine-45",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "5° año",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 120
+    },
+    {
+      "id": "kine-53",
+      "codigo": "503",
+      "nombre": "Técnicas Kinésicas III",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "kine-31",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-32",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-33",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-34",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-35",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-36",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-41",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-46",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "kine-42",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "kine-45",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "5° año",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 180
+    },
+    {
+      "id": "kine-54",
+      "codigo": "504",
+      "nombre": "Kinesiología Deportiva",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "kine-31",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-32",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-33",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-34",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-35",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-36",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-46",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-45",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-41",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "5° año",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 75
+    },
+    {
+      "id": "kine-55",
+      "codigo": "505",
+      "nombre": "Ortesis y Prótesis",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "kine-31",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-32",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-33",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-34",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-35",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-36",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-46",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-41",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "5° año",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 60
+    },
+    {
+      "id": "kine-61",
+      "codigo": "601",
+      "nombre": "Clínica Kinefisiátrica Quirúrgica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "kine-41",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-42",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-43",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-44",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-45",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-46",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-47",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-51",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "kine-52",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "kine-53",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "6° año",
+      "anioSugerido": 6,
+      "cargaHorariaTotal": 480
+    },
+    {
+      "id": "kine-62",
+      "codigo": "602",
+      "nombre": "Bioinformática y Rehabilitación Computacional",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "kine-41",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-42",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-43",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-44",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-45",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-46",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-47",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-55",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "6° año",
+      "anioSugerido": 6,
+      "cargaHorariaTotal": 75
+    },
+    {
+      "id": "kine-63",
+      "codigo": "603",
+      "nombre": "Kinefisiatría Estética",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "kine-41",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-42",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-43",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-44",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-45",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-46",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-47",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-51",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "6° año",
+      "anioSugerido": 6,
+      "cargaHorariaTotal": 75
+    },
+    {
+      "id": "kine-64",
+      "codigo": "604",
+      "nombre": "Kinesiología Ocupacional y Laboral",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "kine-41",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-42",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-43",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-44",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-45",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-46",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-47",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-51",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "kine-55",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "6° año",
+      "anioSugerido": 6,
+      "cargaHorariaTotal": 75
+    },
+    {
+      "id": "kine-65",
+      "codigo": "605",
+      "nombre": "Kinefisiatría Legal y Deontología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "kine-41",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-42",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-43",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-44",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-45",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-46",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-47",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-51",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "6° año",
+      "anioSugerido": 6,
+      "cargaHorariaTotal": 60
+    },
+    {
+      "id": "kine-66",
+      "codigo": "606",
+      "nombre": "Organización Hospitalaria, Institucional y de Centro de Rehabilitación",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "kine-41",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-42",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-43",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-44",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-45",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-46",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-47",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "kine-51",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "6° año",
+      "anioSugerido": 6,
+      "cargaHorariaTotal": 60
+    }
+  ],
+  "fuenteOficial": "Plan de estudios oficial FMED (kine_plan.pdf)."
+}

@@ -1,0 +1,779 @@
+{
+  "schemaVersion": 1,
+  "id": "ffyb-tu-optica-contactologia-2022",
+  "facultad": "Facultad de Farmacia y Bioquímica",
+  "facultadSigla": "FFyB",
+  "carrera": "Tecnicatura Universitaria en Óptica y Contactología",
+  "planNombre": "Plan 2022 (vigencia 2023)",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "tuoc-01",
+      "codigo": "01",
+      "nombre": "Trabajo y Sociedad (70)",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° cuatrimestre (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "tuoc-02",
+      "codigo": "02",
+      "nombre": "Matemática (51)",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° cuatrimestre (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "tuoc-03",
+      "codigo": "03",
+      "nombre": "Biología e Introducción a la Biología Celular (54)",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° cuatrimestre (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "tuoc-04",
+      "codigo": "04",
+      "nombre": "Matemática Aplicada",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 3 aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 56
+    },
+    {
+      "id": "tuoc-05",
+      "codigo": "05",
+      "nombre": "Óptica Geométrica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 3 aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 56
+    },
+    {
+      "id": "tuoc-06",
+      "codigo": "06",
+      "nombre": "Laboratorio de Calibrado I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 3 aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 56
+    },
+    {
+      "id": "tuoc-07",
+      "codigo": "07",
+      "nombre": "Química General e Inorgánica Aplicada",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 3 aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 56
+    },
+    {
+      "id": "tuoc-08",
+      "codigo": "08",
+      "nombre": "Anatomía y Fisiología del Sistema Visual",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 3 aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 56
+    },
+    {
+      "id": "tuoc-09",
+      "codigo": "09",
+      "nombre": "Óptica Física",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tuoc-04",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tuoc-05",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tuoc-06",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "tuoc-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-06",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 56,
+      "descripcion": "Bimestral."
+    },
+    {
+      "id": "tuoc-10",
+      "codigo": "10",
+      "nombre": "Óptica Oftálmica I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tuoc-08",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tuoc-09",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "tuoc-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-09",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 56,
+      "descripcion": "Bimestral."
+    },
+    {
+      "id": "tuoc-11",
+      "codigo": "11",
+      "nombre": "Laboratorio de Calibrado II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tuoc-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-05",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "tuoc-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-08",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 56
+    },
+    {
+      "id": "tuoc-12",
+      "codigo": "12",
+      "nombre": "Legislación y Derechos Humanos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 3 aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 70
+    },
+    {
+      "id": "tuoc-13",
+      "codigo": "13",
+      "nombre": "Inglés",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 3 aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 42
+    },
+    {
+      "id": "tuoc-14",
+      "codigo": "14",
+      "nombre": "Óptica Oftálmica II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tuoc-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-10",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "tuoc-10",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "4° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 56
+    },
+    {
+      "id": "tuoc-15",
+      "codigo": "15",
+      "nombre": "Laboratorio de Calibrado III",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tuoc-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-09",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tuoc-10",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "tuoc-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-10",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "4° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 56
+    },
+    {
+      "id": "tuoc-16",
+      "codigo": "16",
+      "nombre": "Microbiología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tuoc-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-09",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tuoc-10",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "tuoc-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-10",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "4° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 63
+    },
+    {
+      "id": "tuoc-17",
+      "codigo": "17",
+      "nombre": "Patología Ocular",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tuoc-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-09",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tuoc-10",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "tuoc-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-10",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "4° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 56
+    },
+    {
+      "id": "tuoc-18",
+      "codigo": "18",
+      "nombre": "Contactología I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tuoc-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-14",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tuoc-16",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tuoc-17",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "tuoc-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-17",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 84
+    },
+    {
+      "id": "tuoc-19",
+      "codigo": "19",
+      "nombre": "Laboratorio de Calibrado IV",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tuoc-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-14",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "tuoc-14",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 56
+    },
+    {
+      "id": "tuoc-20",
+      "codigo": "20",
+      "nombre": "Farmacología Aplicada",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tuoc-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-14",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tuoc-16",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tuoc-17",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "tuoc-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-17",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 42
+    },
+    {
+      "id": "tuoc-21",
+      "codigo": "21",
+      "nombre": "Prótesis Oculares",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tuoc-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-14",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tuoc-16",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tuoc-17",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "tuoc-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-17",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 56
+    },
+    {
+      "id": "tuoc-22",
+      "codigo": "22",
+      "nombre": "Práctica Social Educativa",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tuoc-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-14",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tuoc-16",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tuoc-17",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "tuoc-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-17",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 50
+    },
+    {
+      "id": "tuoc-23",
+      "codigo": "23",
+      "nombre": "Contactología II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tuoc-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-19",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-18",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tuoc-20",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tuoc-21",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "tuoc-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-20",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tuoc-21",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "6° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 84
+    },
+    {
+      "id": "tuoc-24",
+      "codigo": "24",
+      "nombre": "Práctica Profesional",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tuoc-18",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tuoc-19",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tuoc-20",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tuoc-21",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tuoc-22",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "carrera",
+          "excludeIds": [
+            "tuoc-24"
+          ],
+          "label": "Final de todas las asignaturas"
+        }
+      ],
+      "ciclo": "6° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 300
+    }
+  ],
+  "anioPlan": 2022,
+  "fuenteOficial": "RESCS-2022-591-E-UBA-REC / ACS-2022-356-E-UBA-SG#REC (EX-2022-06398914--UBA-DME#SSA_FFYB).",
+  "notasPlan": "Duración: 3 años (6 cuatrimestres). Carga horaria total: 1719 h. 24 asignaturas obligatorias."
+}

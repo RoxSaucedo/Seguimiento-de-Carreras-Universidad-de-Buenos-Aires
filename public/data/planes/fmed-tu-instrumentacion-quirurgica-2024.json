@@ -1,0 +1,861 @@
+{
+  "schemaVersion": 1,
+  "id": "fmed-tu-instrumentacion-quirurgica-2024",
+  "facultad": "Facultad de Medicina",
+  "facultadSigla": "FMED",
+  "carrera": "Tecnicatura Universitaria en Instrumentación Quirúrgica",
+  "planNombre": "Plan 2024",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "iq-01",
+      "codigo": "01",
+      "nombre": "Trabajo y Sociedad",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "iq-02",
+      "codigo": "02",
+      "nombre": "Física e Introducción a la Biofísica",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "iq-03",
+      "codigo": "03",
+      "nombre": "Química",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "iq-04",
+      "codigo": "04",
+      "nombre": "Anatomía",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "ciclo": "1° año",
+      "anioSugerido": 1
+    },
+    {
+      "id": "iq-05",
+      "codigo": "05",
+      "nombre": "Fisiología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "ciclo": "1° año",
+      "anioSugerido": 1
+    },
+    {
+      "id": "iq-06",
+      "codigo": "06",
+      "nombre": "Fundamentos de Instrumentación Quirúrgica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "ciclo": "1° año",
+      "anioSugerido": 1,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "iq-07",
+      "codigo": "07",
+      "nombre": "Microbiología y Parasitología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "ciclo": "1° año",
+      "anioSugerido": 1
+    },
+    {
+      "id": "iq-08",
+      "codigo": "08",
+      "nombre": "Procedimientos Quirúrgicos I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "iq-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-07",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "iq-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-07",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año",
+      "anioSugerido": 2,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "iq-09",
+      "codigo": "09",
+      "nombre": "Informática",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "iq-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-07",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "iq-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-07",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año",
+      "anioSugerido": 2
+    },
+    {
+      "id": "iq-10",
+      "codigo": "10",
+      "nombre": "Psicología Social e Institucional",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "iq-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-07",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "iq-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-07",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año",
+      "anioSugerido": 2
+    },
+    {
+      "id": "iq-11",
+      "codigo": "11",
+      "nombre": "Prácticas Quirúrgicas I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "iq-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-07",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "iq-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-07",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año",
+      "anioSugerido": 2,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "iq-12",
+      "codigo": "12",
+      "nombre": "Procedimientos Quirúrgicos II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "iq-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-11",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "iq-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-11",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "iq-13",
+      "codigo": "13",
+      "nombre": "Inglés Técnico",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "iq-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-07",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "iq-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-07",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año",
+      "anioSugerido": 3
+    },
+    {
+      "id": "iq-14",
+      "codigo": "14",
+      "nombre": "Ética y Deontología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "iq-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-10",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "iq-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-10",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año",
+      "anioSugerido": 3
+    },
+    {
+      "id": "iq-15",
+      "codigo": "15",
+      "nombre": "Organización y Gestión de Instituciones de Salud",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "iq-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-10",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "iq-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-10",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año",
+      "anioSugerido": 3
+    },
+    {
+      "id": "iq-16",
+      "codigo": "16",
+      "nombre": "Prácticas Quirúrgicas II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "iq-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-11",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "iq-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "iq-11",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "descripcion": "Anual."
+    }
+  ],
+  "anioPlan": 2024,
+  "fuenteOficial": "RESCS-2024-1383-E-UBA-REC (inst_2025_corr.pdf).",
+  "notasPlan": "Régimen de correlatividades oficial FMED. Todas las correlatividades exigidas son en condición de aprobada."
+}

@@ -1,0 +1,940 @@
+{
+  "schemaVersion": 1,
+  "facultad": "Facultad de Ciencias Económicas",
+  "facultadSigla": "FCE",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "aprobada",
+    "paraFinal": "aprobada"
+  },
+  "id": "fce-actuario",
+  "carrera": "Actuario",
+  "planNombre": "Plan de Estudios Vigente — Actuario",
+  "fuenteOficial": "https://www.economicas.uba.ar/wp-content/uploads/2026/02/actuario.html",
+  "notasPlan": "Carga horaria total: 2628 horas. 29 asignaturas obligatorias (6 Ciclo General + 23 Ciclo Profesional) y 2 asignaturas Electivas u Optativas.",
+  "materias": [
+    {
+      "id": "act-241",
+      "codigo": "241",
+      "nombre": "Análisis Matemático I",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "act-242",
+      "codigo": "242",
+      "nombre": "Economía",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "act-245",
+      "codigo": "245",
+      "nombre": "Álgebra",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "act-246",
+      "codigo": "246",
+      "nombre": "Historia Económica y Social General",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "act-255",
+      "codigo": "255",
+      "nombre": "Análisis Contable",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "act-256",
+      "codigo": "256",
+      "nombre": "Instituciones de Gobierno y Economía Política",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "act-262",
+      "codigo": "262",
+      "nombre": "Macroeconomía I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "act-274",
+      "codigo": "274",
+      "nombre": "Sistemas Administrativos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "act-279",
+      "codigo": "279",
+      "nombre": "Administración Financiera",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-601",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-601",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "act-291",
+      "codigo": "291",
+      "nombre": "Microeconomía para Economistas",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-542",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-542",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "act-462",
+      "codigo": "462",
+      "nombre": "Derecho Empresarial",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "act-540",
+      "codigo": "540",
+      "nombre": "Análisis Estadístico I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "act-542",
+      "codigo": "542",
+      "nombre": "Matemática Aplicada I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "act-544",
+      "codigo": "544",
+      "nombre": "Matemática Aplicada II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-542",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-542",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "act-548",
+      "codigo": "548",
+      "nombre": "Dinero y Bancos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-279",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-602",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-279",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-602",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "act-601",
+      "codigo": "601",
+      "nombre": "Matemática Financiera y Actuarial",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-540",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-542",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-540",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-542",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "act-602",
+      "codigo": "602",
+      "nombre": "Análisis Estadístico II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-540",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-542",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-540",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-542",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "act-603",
+      "codigo": "603",
+      "nombre": "Derecho Financiero, Seguros y Seguridad Social",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-462",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-462",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "act-717",
+      "codigo": "717",
+      "nombre": "Modelos y Proyecciones Actuariales",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-746",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-757",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-758",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-746",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-757",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-758",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "act-746",
+      "codigo": "746",
+      "nombre": "Computación Científica Actuarial",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-540",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-542",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-540",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-542",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "act-751",
+      "codigo": "751",
+      "nombre": "Estadística Actuarial",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-544",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-602",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-544",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-602",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "act-752",
+      "codigo": "752",
+      "nombre": "Análisis Numérico",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-544",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-544",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "act-753",
+      "codigo": "753",
+      "nombre": "Biometría Actuarial",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-601",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-751",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-752",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-601",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-751",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-752",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "act-754",
+      "codigo": "754",
+      "nombre": "Teoría Actuarial de los Seguros Personales",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-753",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-753",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "act-755",
+      "codigo": "755",
+      "nombre": "Teoría Actuarial de los Seguros Patrimoniales",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-601",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-751",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-752",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-601",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-751",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-752",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "act-756",
+      "codigo": "756",
+      "nombre": "Teoría Actuarial de los Fondos y Planes de Jubilaciones, Pensiones y Salud",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-754",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-754",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "act-757",
+      "codigo": "757",
+      "nombre": "Teoría de Equilibrio Actuarial",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-754",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-755",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-754",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-755",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "act-758",
+      "codigo": "758",
+      "nombre": "Bases Actuariales de las Inversiones y Financiaciones",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-601",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-751",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-601",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-751",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "act-728",
+      "codigo": "728",
+      "nombre": "Práctica Profesional del Actuario",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-754",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-755",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-756",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "act-754",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-755",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "act-756",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "act-el1",
+      "codigo": "ELEC/OPT-1",
+      "nombre": "Asignatura Electiva u Optativa I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "act-el2",
+      "codigo": "ELEC/OPT-2",
+      "nombre": "Asignatura Electiva u Optativa II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 2,
+      "descripcion": "2 asignaturas Electivas u Optativas.",
+      "sugeridas": [
+        {
+          "id": "act-el-283",
+          "codigo": "283",
+          "nombre": "[Electiva] Macroeconomía II (6 hs sem - req. 262-544)",
+          "cargaHoraria": 108
+        },
+        {
+          "id": "act-el-464",
+          "codigo": "464",
+          "nombre": "[Electiva] Gestión de Costos (req. Ciclo General)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "act-el-541",
+          "codigo": "541",
+          "nombre": "[Electiva] História de la Economía y las Políticas Económicas en Argentina (req. Ciclo General)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "act-el-543",
+          "codigo": "543",
+          "nombre": "[Electiva] Econometría I (6 hs sem - req. 540-544)",
+          "cargaHoraria": 108
+        },
+        {
+          "id": "act-el-546",
+          "codigo": "546",
+          "nombre": "[Electiva] Econometría II (6 hs sem - req. 543)",
+          "cargaHoraria": 108
+        },
+        {
+          "id": "act-el-720",
+          "codigo": "720",
+          "nombre": "[Electiva] Demografía y Seguridad Social (req. 753)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "act-el-721",
+          "codigo": "721",
+          "nombre": "[Electiva] Poder Económico y Derechos Humanos (req. 754)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "act-el-784",
+          "codigo": "784",
+          "nombre": "[Electiva] Análisis Numérico Avanzado (req. 752-746)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "act-el-741",
+          "codigo": "741",
+          "nombre": "[Optativa 2026] Elementos de Topología para Economía y Gestión (2 hs sem - req. 544)",
+          "cargaHoraria": 36
+        },
+        {
+          "id": "act-el-750",
+          "codigo": "750",
+          "nombre": "[Optativa 2026] Métodos Cuantitativos",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "act-el-763",
+          "codigo": "763",
+          "nombre": "[Optativa 2026] Teoría de los Juegos",
+          "cargaHoraria": 72
+        }
+      ]
+    }
+  }
+}

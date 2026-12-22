@@ -1,0 +1,845 @@
+{
+  "schemaVersion": 1,
+  "facultad": "Facultad de Ciencias Sociales",
+  "facultadSigla": "FSOC",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "id": "fsoc-prof-comunicacion-2004",
+  "carrera": "Profesorado de Enseñanza Media y Superior en Ciencias de la Comunicación Social",
+  "planNombre": "Plan de Estudios 2004 (Res. CS 3647/04)",
+  "anioPlan": 2004,
+  "fuenteOficial": "https://www.sociales.uba.ar/carreras/profesorados/prof-cs-de-la-comunicacion/",
+  "notasPlan": "Carga horaria total: 2880 horas (CBC 540 hs + Materias Comunes 1500 hs + Formación Pedagógico-Didáctica 660 hs + Idiomas 180 hs). Los Licenciados en Ciencias de la Comunicación (UBA) reciben reconocimiento del CBC, Materias Comunes e Idiomas y cursan las unidades del Área Pedagógico-Didáctica.",
+  "materias": [
+    {
+      "id": "pcc-cbc-1",
+      "codigo": "cbc-1",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "pcc-cbc-2",
+      "codigo": "cbc-2",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "pcc-cbc-3",
+      "codigo": "cbc-3",
+      "nombre": "Semiología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "pcc-cbc-4",
+      "codigo": "cbc-4",
+      "nombre": "Sociología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "pcc-cbc-5",
+      "codigo": "cbc-5",
+      "nombre": "Economía",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "pcc-cbc-6",
+      "codigo": "cbc-6",
+      "nombre": "Psicología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "pcc-com-1",
+      "codigo": "COM-1",
+      "nombre": "Teorías y Prácticas de la Comunicación I",
+      "tramo": "carrera",
+      "ciclo": "II. Materias Comunes",
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 120,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcc-com-2",
+      "codigo": "COM-2",
+      "nombre": "Semiótica I",
+      "tramo": "carrera",
+      "ciclo": "II. Materias Comunes",
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 120,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcc-com-3",
+      "codigo": "COM-3",
+      "nombre": "Principales Corrientes del Pensamiento Contemporáneo",
+      "tramo": "carrera",
+      "ciclo": "II. Materias Comunes",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcc-com-4",
+      "codigo": "COM-4",
+      "nombre": "Metodología y Técnicas de la Investigación Social",
+      "tramo": "carrera",
+      "ciclo": "II. Materias Comunes",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcc-com-5",
+      "codigo": "COM-5",
+      "nombre": "Historia Social General",
+      "tramo": "carrera",
+      "ciclo": "II. Materias Comunes",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcc-com-6",
+      "codigo": "COM-6",
+      "nombre": "Antropología Social y Cultural",
+      "tramo": "carrera",
+      "ciclo": "II. Materias Comunes",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcc-com-7",
+      "codigo": "COM-7",
+      "nombre": "Taller de Expresión I",
+      "tramo": "carrera",
+      "ciclo": "II. Materias Comunes",
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 120,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcc-com-8",
+      "codigo": "COM-8",
+      "nombre": "Taller de Radiofonía",
+      "tramo": "carrera",
+      "ciclo": "II. Materias Comunes",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcc-com-9",
+      "codigo": "COM-9",
+      "nombre": "Historia Social Argentina y Latinoamericana",
+      "tramo": "carrera",
+      "ciclo": "II. Materias Comunes",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcc-com-10",
+      "codigo": "COM-10",
+      "nombre": "Teorías y Prácticas de la Comunicación II",
+      "tramo": "carrera",
+      "ciclo": "II. Materias Comunes",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcc-com-11",
+      "codigo": "COM-11",
+      "nombre": "Semiótica II",
+      "tramo": "carrera",
+      "ciclo": "II. Materias Comunes",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcc-com-12",
+      "codigo": "COM-12",
+      "nombre": "Derecho a la Información",
+      "tramo": "carrera",
+      "ciclo": "II. Materias Comunes",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcc-com-13",
+      "codigo": "COM-13",
+      "nombre": "Historia General de los Medios y Sistemas de Comunicación",
+      "tramo": "carrera",
+      "ciclo": "II. Materias Comunes",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcc-com-14",
+      "codigo": "COM-14",
+      "nombre": "Taller de Introducción a la Informática, Telemática y Procesamientos de Datos",
+      "tramo": "carrera",
+      "ciclo": "II. Materias Comunes",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcc-com-15",
+      "codigo": "COM-15",
+      "nombre": "Taller de Expresión II",
+      "tramo": "carrera",
+      "ciclo": "II. Materias Comunes",
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 120,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcc-com-16",
+      "codigo": "COM-16",
+      "nombre": "Teorías y Prácticas de la Comunicación III",
+      "tramo": "carrera",
+      "ciclo": "II. Materias Comunes",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcc-com-17",
+      "codigo": "COM-17",
+      "nombre": "Políticas y Planificación de la Comunicación",
+      "tramo": "carrera",
+      "ciclo": "II. Materias Comunes",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcc-com-18",
+      "codigo": "COM-18",
+      "nombre": "Optativa Disciplinar (Elementos de Economía y Concepciones del Desarrollo o Psicología y Comunicación)",
+      "tramo": "carrera",
+      "ciclo": "II. Materias Comunes",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "opciones": [
+        "Elementos de Economía y Concepciones del Desarrollo",
+        "Psicología y Comunicación"
+      ]
+    },
+    {
+      "id": "pcc-com-19",
+      "codigo": "COM-19",
+      "nombre": "Seminario Electivo (Diseño Gráfico y Publicidad / Informática y Sociedad / Cultura Popular y Cultura Masiva)",
+      "tramo": "carrera",
+      "ciclo": "II. Materias Comunes",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "opciones": [
+        "Diseño Gráfico y Publicidad",
+        "Informática y Sociedad",
+        "Cultura Popular y Cultura Masiva"
+      ]
+    },
+    {
+      "id": "pcc-com-20",
+      "codigo": "COM-20",
+      "nombre": "Taller de Expresión III (Anual) o Dos Talleres de Especialización (Publicitaria / Comunitaria / Periodística)",
+      "tramo": "carrera",
+      "ciclo": "II. Materias Comunes",
+      "cuatrimestreSugerido": "Anual / 2 Cuatr.",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 120,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "opciones": [
+        "Taller de Expresión III",
+        "Taller de Comunicación Publicitaria",
+        "Taller de Comunicación Comunitaria",
+        "Taller de Comunicación Periodística"
+      ]
+    },
+    {
+      "id": "pcc-ped1",
+      "codigo": "PED-1",
+      "nombre": "Sociología de la Educación",
+      "tramo": "carrera",
+      "ciclo": "III. Área de Formación Pedagógico-Didáctica",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcc-ped2",
+      "codigo": "PED-2",
+      "nombre": "Políticas e Instituciones Educativas",
+      "tramo": "carrera",
+      "ciclo": "III. Área de Formación Pedagógico-Didáctica",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcc-ped3",
+      "codigo": "PED-3",
+      "nombre": "Teorías del Aprendizaje del Adolescente, Joven y Adulto",
+      "tramo": "carrera",
+      "ciclo": "III. Área de Formación Pedagógico-Didáctica",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcc-ped4",
+      "codigo": "PED-4",
+      "nombre": "Didáctica General",
+      "tramo": "carrera",
+      "ciclo": "III. Área de Formación Pedagógico-Didáctica",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "pcc-ped5",
+      "codigo": "PED-5",
+      "nombre": "Didáctica Especial y Residencia (Anual)",
+      "tramo": "carrera",
+      "ciclo": "III. Área de Formación Pedagógico-Didáctica",
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 180,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "pcc-ped4",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "pcc-ped4",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "pcc-ped6",
+      "codigo": "PED-6",
+      "nombre": "Opción Comunicación y Educación + Tecnologías Educativas o Taller Orientación Com. y Procesos Educativos",
+      "tramo": "carrera",
+      "ciclo": "III. Área de Formación Pedagógico-Didáctica",
+      "cuatrimestreSugerido": "2 Cuatr. o Anual",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 120,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "opciones": [
+        "Comunicación y Educación + Tecnologías Educativas (2 cuatrimestres, 60 hs c/u)",
+        "Taller de la Orientación en Comunicación y Procesos Educativos (Anual, 120 hs)"
+      ]
+    },
+    {
+      "id": "pcc-ped7",
+      "codigo": "PED-7",
+      "nombre": "Materia Electiva de Orientación (Análisis Institucional / Técnicas de Actividad Grupal / etc.)",
+      "tramo": "carrera",
+      "ciclo": "III. Área de Formación Pedagógico-Didáctica",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "opciones": [
+        "Análisis Institucional",
+        "Técnicas de la Actividad Grupal",
+        "Metodología del Planeamiento de la Comunicación",
+        "Historia de la Educación Argentina",
+        "Cualquier otra materia de las orientaciones de la Licenciatura (excluida Comunicación y Procesos Educativos)"
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "idiomas": [
+      {
+        "id": "pcc-idioma",
+        "idioma": "Inglés, Francés, Italiano o Alemán",
+        "nivelExigido": "3 niveles aprobados (4 hs/cuat, 180 hs totales)"
+      }
+    ]
+  }
+}

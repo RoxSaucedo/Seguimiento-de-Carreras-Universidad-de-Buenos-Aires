@@ -1,0 +1,817 @@
+{
+  "schemaVersion": 1,
+  "facultad": "Facultad de Psicología",
+  "facultadSigla": "PSI",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "aprobada",
+    "paraFinal": "aprobada"
+  },
+  "id": "psi-profesorado-psicologia-2004",
+  "carrera": "Profesorado de Enseñanza Media y Superior en Psicología",
+  "planNombre": "Plan de Estudios 2004 (vigente)",
+  "anioPlan": 2004,
+  "fuenteOficial": "https://www.psi.uba.ar/academica.php?var=profesorado/index.php",
+  "notasPlan": "6 materias del CBC + Área de Formación Psicológica (15 obligatorias CFG + Psicología Institucional + Psicología Educacional + Idioma Módulo I) + Área de Formación Pedagógica (450 hs: 901, 902, 903, 904). Para cursar el Área Pedagógica es requisito tener aprobadas las 6 del CBC y la totalidad del Área Psicológica. Res. CD 1055/04 permite cursado simultáneo de 903 y 904.",
+  "materias": [
+    {
+      "id": "ppsi-cbc-ipc",
+      "codigo": "CBC-IPC",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ppsi-cbc-icse",
+      "codigo": "CBC-ICSE",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ppsi-cbc-psi",
+      "codigo": "CBC-PSI",
+      "nombre": "Psicología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ppsi-cbc-bio",
+      "codigo": "CBC-BIO",
+      "nombre": "Biología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ppsi-cbc-mat",
+      "codigo": "CBC-MAT",
+      "nombre": "Matemática",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ppsi-cbc-sem",
+      "codigo": "CBC-SEM",
+      "nombre": "Semiología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "ppsi-544",
+      "codigo": "544",
+      "nombre": "Psicología General (Procesos Psicológicos Básicos)",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Psicológica — CFG",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ]
+    },
+    {
+      "id": "ppsi-060",
+      "codigo": "060",
+      "nombre": "Estadística",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Psicológica — CFG",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ]
+    },
+    {
+      "id": "ppsi-035",
+      "codigo": "035",
+      "nombre": "Psicología Social",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Psicológica — CFG",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ]
+    },
+    {
+      "id": "ppsi-049",
+      "codigo": "049",
+      "nombre": "Psicoanálisis: Freud (Anual)",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Psicológica — CFG",
+      "cuatrimestreSugerido": "Anual",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ]
+    },
+    {
+      "id": "ppsi-045",
+      "codigo": "045",
+      "nombre": "Psicología y Epistemología Genética (Psicología del Aprendizaje)",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Psicológica — CFG",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ]
+    },
+    {
+      "id": "ppsi-048",
+      "codigo": "048",
+      "nombre": "Neurofisiología",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Psicológica — CFG",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ]
+    },
+    {
+      "id": "ppsi-118",
+      "codigo": "118",
+      "nombre": "Historia de la Psicología",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Psicológica — CFG",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-544",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-544",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ppsi-061",
+      "codigo": "061",
+      "nombre": "Metodología de la Investigación",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Psicológica — CFG",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-544",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-060",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-544",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-060",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ppsi-065",
+      "codigo": "065",
+      "nombre": "Salud Pública y Salud Mental",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Psicológica — CFG",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-061",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-035",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-061",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-035",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ppsi-063",
+      "codigo": "063",
+      "nombre": "Teoría y Técnica de Grupos",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Psicológica — CFG",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-035",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-049",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-035",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-049",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ppsi-553",
+      "codigo": "553",
+      "nombre": "Psicología del Desarrollo: Niñez",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Psicológica — CFG",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-049",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-045",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-049",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-045",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ppsi-555",
+      "codigo": "555",
+      "nombre": "Psicología del Desarrollo: Adolescencia",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Psicológica — CFG",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-049",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-045",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-553",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-049",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-045",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-553",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ppsi-037",
+      "codigo": "037",
+      "nombre": "Psicopatología (Anual)",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Psicológica — CFG",
+      "cuatrimestreSugerido": "Anual",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-048",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-555",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-048",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-555",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ppsi-059",
+      "codigo": "059",
+      "nombre": "Teoría y Técnica de Exploración y Diagnóstico Psicológico. Módulo I",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Psicológica — CFG",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-037",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-061",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-037",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-061",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ppsi-113",
+      "codigo": "113",
+      "nombre": "Teoría y Técnica de Exploración y Diagnóstico Psicológico. Módulo II",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Psicológica — CFG",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-037",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-061",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-037",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-061",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ppsi-644",
+      "codigo": "644",
+      "nombre": "Psicología Institucional (Psicología Organizacional e Institucional)",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Psicológica — CFP",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-065",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-063",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-065",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-063",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ppsi-083",
+      "codigo": "083",
+      "nombre": "Psicología Educacional",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Psicológica — CFP",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-065",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-063",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-065",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-063",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ppsi-901",
+      "codigo": "901",
+      "nombre": "Teorías de la Educación y Sistema Educativo Argentino",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Pedagógica",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC aprobado"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área de Formación Psicológica — CFG",
+          "condicion": "aprobada",
+          "label": "CFG completo aprobado"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área de Formación Psicológica — CFP",
+          "condicion": "aprobada",
+          "label": "CFP completo aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC aprobado"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área de Formación Psicológica — CFG",
+          "condicion": "aprobada",
+          "label": "CFG completo aprobado"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área de Formación Psicológica — CFP",
+          "condicion": "aprobada",
+          "label": "CFP completo aprobado"
+        }
+      ]
+    },
+    {
+      "id": "ppsi-902",
+      "codigo": "902",
+      "nombre": "Didáctica General",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Pedagógica",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC aprobado"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área de Formación Psicológica — CFG",
+          "condicion": "aprobada",
+          "label": "CFG completo aprobado"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área de Formación Psicológica — CFP",
+          "condicion": "aprobada",
+          "label": "CFP completo aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC aprobado"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área de Formación Psicológica — CFG",
+          "condicion": "aprobada",
+          "label": "CFG completo aprobado"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área de Formación Psicológica — CFP",
+          "condicion": "aprobada",
+          "label": "CFP completo aprobado"
+        }
+      ]
+    },
+    {
+      "id": "ppsi-903",
+      "codigo": "903",
+      "nombre": "Didáctica Especial de la Psicología",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Pedagógica",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC aprobado"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área de Formación Psicológica — CFG",
+          "condicion": "aprobada",
+          "label": "CFG completo aprobado"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área de Formación Psicológica — CFP",
+          "condicion": "aprobada",
+          "label": "CFP completo aprobado"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-901",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-902",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC aprobado"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área de Formación Psicológica — CFG",
+          "condicion": "aprobada",
+          "label": "CFG completo aprobado"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área de Formación Psicológica — CFP",
+          "condicion": "aprobada",
+          "label": "CFP completo aprobado"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-901",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-902",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ppsi-904",
+      "codigo": "904",
+      "nombre": "Didáctica Especial y Práctica de la Enseñanza (Anual)",
+      "tramo": "carrera",
+      "ciclo": "Área de Formación Pedagógica",
+      "cuatrimestreSugerido": "Anual",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC aprobado"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área de Formación Psicológica — CFG",
+          "condicion": "aprobada",
+          "label": "CFG completo aprobado"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área de Formación Psicológica — CFP",
+          "condicion": "aprobada",
+          "label": "CFP completo aprobado"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-903",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC aprobado"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área de Formación Psicológica — CFG",
+          "condicion": "aprobada",
+          "label": "CFG completo aprobado"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "ciclo": "Área de Formación Psicológica — CFP",
+          "condicion": "aprobada",
+          "label": "CFP completo aprobado"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ppsi-903",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Res. CD 1055/04: inscripción simultánea habilitada entre 903 y 904. Promoción directa."
+    }
+  ],
+  "requisitosComplementarios": {
+    "idiomas": [
+      {
+        "id": "ppsi-idioma",
+        "idioma": "Inglés o Francés (Módulo I)",
+        "nivelExigido": "Módulo I aprobado",
+        "descripcion": "Requisito para cursar: Psicología General (544) y Psicoanálisis: Freud (049) aprobadas."
+      }
+    ]
+  }
+}

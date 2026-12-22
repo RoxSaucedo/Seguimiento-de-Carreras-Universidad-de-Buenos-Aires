@@ -1,0 +1,1165 @@
+{
+  "schemaVersion": 1,
+  "id": "fcen-fisicas-2026",
+  "facultad": "Facultad de Ciencias Exactas y Naturales",
+  "facultadSigla": "FCEN",
+  "carrera": "Licenciatura en Ciencias Físicas",
+  "planNombre": "Plan 2026",
+  "anioPlan": 2026,
+  "esEjemplo": false,
+  "fuenteOficial": "Plan de estudios 2026 — Departamento de Física 'Juan José Giambiagi', FCEN-UBA (aprobado por CS el 26/11/2025, vigencia 1°C 2026).",
+  "ultimaActualizacion": "2026-12-16",
+  "notasPlan": "Carga horaria total: 3904 h (CBC 608 h + Ciclo Inicial 1344 h + Ciclo Avanzado 1952 h). Título intermedio: Bachiller Universitario/a en Ciencias Físicas al completar el Ciclo Inicial (1952 h). El plan anterior (Res. CS 1886/87) caduca en los complementarios de 2033. Para rendir el examen final de una materia se requieren finales aprobados de todas sus correlativas.",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "fis-cbc1",
+      "codigo": "CBC1",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "fis-cbc2",
+      "codigo": "CBC2",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "fis-cbc3",
+      "codigo": "CBC3",
+      "nombre": "Análisis Matemático A",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 144
+    },
+    {
+      "id": "fis-cbc4",
+      "codigo": "CBC4",
+      "nombre": "Álgebra",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 144
+    },
+    {
+      "id": "fis-cbc5",
+      "codigo": "CBC5",
+      "nombre": "Química",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "fis-cbc6",
+      "codigo": "CBC6",
+      "nombre": "Física",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "fis-f1",
+      "codigo": "F1",
+      "nombre": "Física 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Inicial",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "fis-a1",
+      "codigo": "A1",
+      "nombre": "Análisis 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Inicial",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "fis-l1",
+      "codigo": "L1",
+      "nombre": "Laboratorio 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Inicial",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "fis-ma1",
+      "codigo": "MA1",
+      "nombre": "Matemática Aplicada 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Inicial",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-a1",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-a1",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "fis-f2",
+      "codigo": "F2",
+      "nombre": "Física 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Inicial",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f1",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f1",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "fis-a2",
+      "codigo": "A2",
+      "nombre": "Análisis 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Inicial",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-a1",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-a1",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "fis-l2",
+      "codigo": "L2",
+      "nombre": "Laboratorio 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Inicial",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-l1",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-l1",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "fis-f3",
+      "codigo": "F3",
+      "nombre": "Física 3",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Inicial",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-l1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-a2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f1",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-l1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-a2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f1",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "fis-l3",
+      "codigo": "L3",
+      "nombre": "Laboratorio 3",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Inicial",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-l2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f3",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-l2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f3",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "fis-f4",
+      "codigo": "F4",
+      "nombre": "Física 4",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Inicial",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2,
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f3",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f2",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f2",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "fis-a3",
+      "codigo": "A3",
+      "nombre": "Análisis 3",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Avanzado",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-a1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-a2",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-a1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-a2",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "fis-mc",
+      "codigo": "MC",
+      "nombre": "Mecánica Clásica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Avanzado",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2,
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f3",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-a2",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-a2",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "fis-ma2",
+      "codigo": "MA2",
+      "nombre": "Matemática Aplicada 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Avanzado",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-ma1",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-ma1",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "fis-el",
+      "codigo": "ED",
+      "nombre": "Electrodinámica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Avanzado",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-l3",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-ma1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-a3",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-mc",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-l3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-ma1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-a3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-mc",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "fis-qc",
+      "codigo": "MCU",
+      "nombre": "Mecánica Cuántica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Avanzado",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 2,
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f4",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-mc",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-l3",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-ma1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-a3",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f4",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-mc",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-l3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-ma1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-a3",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "fis-me",
+      "codigo": "ME",
+      "nombre": "Mecánica Estadística",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Avanzado",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 2,
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f4",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-mc",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-l3",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-ma1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-ma2",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f4",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-mc",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-l3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-ma1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-ma2",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "fis-l4",
+      "codigo": "L4",
+      "nombre": "Laboratorio 4",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Avanzado",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f4",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-l3",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-ma1",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f4",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-l3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-ma1",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "fis-l5",
+      "codigo": "L5",
+      "nombre": "Laboratorio 5",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Avanzado",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-l4",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-ma2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-a2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f1",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-l4",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-ma2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-a2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f1",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "fis-l6",
+      "codigo": "L6",
+      "nombre": "Laboratorio 6",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Avanzado",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-l5",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-l5",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "fis-eflu",
+      "codigo": "E1",
+      "nombre": "Física de Fluidos",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "Ciclo Inicial",
+          "condicion": "regular",
+          "label": "Ciclo Inicial regularizado"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-mc",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-ma1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-a2",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-mc",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-ma1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-a2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f2",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "fis-esol",
+      "codigo": "E2",
+      "nombre": "Física del Sólido",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "Ciclo Inicial",
+          "condicion": "regular",
+          "label": "Ciclo Inicial regularizado"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-qc",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-me",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-qc",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-me",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f2",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "fis-eato",
+      "codigo": "E3",
+      "nombre": "Física Atómica y Molecular",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "Ciclo Inicial",
+          "condicion": "regular",
+          "label": "Ciclo Inicial regularizado"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-qc",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-me",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-qc",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-me",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f2",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "fis-eint",
+      "codigo": "E4",
+      "nombre": "Física de Interacciones Fundamentales",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "Ciclo Inicial",
+          "condicion": "regular",
+          "label": "Ciclo Inicial regularizado"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-qc",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-el",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-qc",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-el",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-f2",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "fis-tesis",
+      "codigo": "Tesis",
+      "nombre": "Tesis de Licenciatura",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Avanzado",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 2,
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 320,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-el",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-qc",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-me",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-l6",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "fis-el",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-qc",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-me",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "fis-l6",
+          "condicion": "aprobada"
+        }
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 2,
+      "descripcion": "Elegir 2 materias electivas (96 h c/u) y cursar optativas por un total de 192 h (entre 2 y 4 materias; requiere Ciclo Inicial regularizado + Física 1 y Física 2 aprobadas)."
+    },
+    "otrosRequisitos": [
+      {
+        "id": "fis-bachiller",
+        "tipo": "otro",
+        "nombre": "Título intermedio: Bachiller Universitario/a en Ciencias Físicas",
+        "descripcion": "Se obtiene al completar CBC + Ciclo Inicial (1952 h)."
+      }
+    ]
+  }
+}

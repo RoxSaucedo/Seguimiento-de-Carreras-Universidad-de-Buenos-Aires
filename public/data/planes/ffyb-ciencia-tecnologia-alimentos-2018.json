@@ -1,0 +1,956 @@
+{
+  "schemaVersion": 1,
+  "id": "ffyb-ciencia-tecnologia-alimentos-2018",
+  "facultad": "Facultad de Farmacia y Bioquímica",
+  "facultadSigla": "FFyB",
+  "carrera": "Licenciatura en Ciencia y Tecnología de Alimentos",
+  "planNombre": "Plan 2018 (compartida FFyB / FCEN)",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "alim-01",
+      "codigo": "01",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "alim-02",
+      "codigo": "02",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "alim-03",
+      "codigo": "03",
+      "nombre": "Química",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "alim-04",
+      "codigo": "04",
+      "nombre": "Análisis Matemático A",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 144
+    },
+    {
+      "id": "alim-05",
+      "codigo": "05",
+      "nombre": "Biología e Introducción a la Biología Celular",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "alim-06",
+      "codigo": "06",
+      "nombre": "Física",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "alim-07",
+      "codigo": "07",
+      "nombre": "Análisis Matemático 1 (FCEN)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Formación General",
+      "cargaHorariaTotal": 144
+    },
+    {
+      "id": "alim-08",
+      "codigo": "08",
+      "nombre": "Biología Celular e Introducción a la Biología Molecular (FFyB)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Formación General",
+      "cargaHorariaTotal": 84
+    },
+    {
+      "id": "alim-09",
+      "codigo": "09",
+      "nombre": "Química General (FCEN)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Formación General",
+      "cargaHorariaTotal": 168
+    },
+    {
+      "id": "alim-10",
+      "codigo": "10",
+      "nombre": "Física 1 (FFyB)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-07",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "alim-07",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Formación General",
+      "cargaHorariaTotal": 112
+    },
+    {
+      "id": "alim-11",
+      "codigo": "11",
+      "nombre": "Química Orgánica (FCEN)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-09",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "alim-09",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Formación General",
+      "cargaHorariaTotal": 240,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "alim-12",
+      "codigo": "12",
+      "nombre": "Química Analítica (FFyB)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-09",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "alim-07",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "alim-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "alim-07",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Formación General",
+      "cargaHorariaTotal": 119
+    },
+    {
+      "id": "alim-13",
+      "codigo": "13",
+      "nombre": "Química Biológica General (FFyB)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-08",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "alim-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "alim-08",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Formación General",
+      "cargaHorariaTotal": 98,
+      "descripcion": "Para cursar requiere también TP 11 (Química Orgánica) o cursado simultáneo."
+    },
+    {
+      "id": "alim-14",
+      "codigo": "14",
+      "nombre": "Fisicoquímica de Alimentos (FCEN)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "alim-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "alim-10",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "alim-10",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Formación General",
+      "cargaHorariaTotal": 128
+    },
+    {
+      "id": "alim-15",
+      "codigo": "15",
+      "nombre": "Estadística (FFyB)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-07",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Formación Específica",
+      "cargaHorariaTotal": 56
+    },
+    {
+      "id": "alim-16",
+      "codigo": "16",
+      "nombre": "Química de Alimentos (FCEN)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "alim-12",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "alim-13",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "alim-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "alim-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "alim-13",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Formación Específica",
+      "cargaHorariaTotal": 128
+    },
+    {
+      "id": "alim-17",
+      "codigo": "17",
+      "nombre": "Microbiología General (FFyB)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "alim-13",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "alim-13",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Formación Específica",
+      "cargaHorariaTotal": 64,
+      "descripcion": "Bimestral. Para cursar requiere también TP 16 o cursado simultáneo."
+    },
+    {
+      "id": "alim-18",
+      "codigo": "18",
+      "nombre": "Microbiología de Alimentos (FCEN)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-17",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "alim-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "alim-17",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Formación Específica",
+      "cargaHorariaTotal": 64,
+      "descripcion": "Bimestral. Para cursar requiere también TP 16 o cursado simultáneo."
+    },
+    {
+      "id": "alim-19",
+      "codigo": "19",
+      "nombre": "Operaciones Unitarias I (FCEN)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-14",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "alim-14",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Formación Específica",
+      "cargaHorariaTotal": 128
+    },
+    {
+      "id": "alim-20",
+      "codigo": "20",
+      "nombre": "Nutrición (FFyB)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "alim-16",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "alim-16",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Formación Específica",
+      "cargaHorariaTotal": 84
+    },
+    {
+      "id": "alim-21",
+      "codigo": "21",
+      "nombre": "Toxicología de Alimentos I (FFyB)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "alim-16",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "alim-16",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Formación Específica",
+      "cargaHorariaTotal": 56,
+      "descripcion": "Bimestral."
+    },
+    {
+      "id": "alim-22",
+      "codigo": "22",
+      "nombre": "Toxicología de Alimentos II (FCEN)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-21",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "alim-21",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Formación Específica",
+      "cargaHorariaTotal": 32,
+      "descripcion": "Bimestral."
+    },
+    {
+      "id": "alim-23",
+      "codigo": "23",
+      "nombre": "Legislación Alimentaria (FFyB)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [
+        {
+          "materiaId": "alim-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "alim-20",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Formación Específica",
+      "cargaHorariaTotal": 56,
+      "descripcion": "Para cursar requiere TP 20 y TP 21 o cursado simultáneo."
+    },
+    {
+      "id": "alim-24",
+      "codigo": "24",
+      "nombre": "Operaciones Unitarias II (FCEN)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "alim-19",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "alim-19",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Formación Específica",
+      "cargaHorariaTotal": 128
+    },
+    {
+      "id": "alim-25",
+      "codigo": "25",
+      "nombre": "Fundamentos de Preservación de Alimentos I (FCEN)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-18",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "alim-24",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Formación Específica",
+      "cargaHorariaTotal": 128,
+      "descripcion": "Para cursar requiere también TP 24 o cursado simultáneo."
+    },
+    {
+      "id": "alim-26",
+      "codigo": "26",
+      "nombre": "Análisis Avanzado de Alimentos (FCEN)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-16",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Formación Específica",
+      "cargaHorariaTotal": 128
+    },
+    {
+      "id": "alim-27",
+      "codigo": "27",
+      "nombre": "Fundamentos de Preservación de Alimentos II (FCEN)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-25",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "alim-25",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Formación Específica",
+      "cargaHorariaTotal": 128
+    },
+    {
+      "id": "alim-28",
+      "codigo": "28",
+      "nombre": "Biotecnología de Alimentos I (FCEN)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "alim-24",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "alim-24",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Formación Específica",
+      "cargaHorariaTotal": 56,
+      "descripcion": "Bimestral."
+    },
+    {
+      "id": "alim-29",
+      "codigo": "29",
+      "nombre": "Biotecnología de Alimentos II (FFyB)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "Formación Específica",
+      "cargaHorariaTotal": 56,
+      "descripcion": "Bimestral. Nota: la Res. CS 919/18 imprime por errata 'TP 29 / Final 29' en lugar de 28 (Biotecnología de Alimentos I)."
+    },
+    {
+      "id": "alim-30",
+      "codigo": "30",
+      "nombre": "Tecnología de Alimentos I (FCEN/FFyB)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-25",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "alim-25",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Formación Específica",
+      "cargaHorariaTotal": 112
+    },
+    {
+      "id": "alim-31",
+      "codigo": "31",
+      "nombre": "Tecnología de Alimentos II (FCEN/FFyB)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-25",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "alim-25",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Formación Específica",
+      "cargaHorariaTotal": 56,
+      "descripcion": "Bimestral."
+    },
+    {
+      "id": "alim-32",
+      "codigo": "32",
+      "nombre": "Tecnología de Alimentos III (FCEN/FFyB)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-25",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "alim-25",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Formación Específica",
+      "cargaHorariaTotal": 56,
+      "descripcion": "Bimestral."
+    },
+    {
+      "id": "alim-33",
+      "codigo": "33",
+      "nombre": "Procesamiento de Alimentos en Planta Piloto (FCEN)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "Formación Específica",
+      "cargaHorariaTotal": 60,
+      "descripcion": "Anual. Requiere TP 30, 31 y 32 o cursado simultáneo."
+    },
+    {
+      "id": "alim-34",
+      "codigo": "34",
+      "nombre": "Gestión, Control y Garantía de la Calidad (FFyB)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-25",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "alim-25",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Formación Específica",
+      "cargaHorariaTotal": 56
+    },
+    {
+      "id": "alim-35",
+      "codigo": "35",
+      "nombre": "Economía de la Empresa Alimentaria (FCEN)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-24",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "alim-24",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Formación Específica",
+      "cargaHorariaTotal": 64,
+      "descripcion": "Bimestral."
+    },
+    {
+      "id": "alim-36",
+      "codigo": "36",
+      "nombre": "Práctica Profesional (FCEN/FFyB)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "Formación Específica",
+      "cargaHorariaTotal": 300
+    },
+    {
+      "id": "alim-37",
+      "codigo": "37",
+      "nombre": "Análisis Sensorial",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "alim-25",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "alim-25",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "alim-38",
+      "codigo": "38",
+      "nombre": "Protección Ambiental e Higiene Industrial",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-24",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "alim-24",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "alim-39",
+      "codigo": "39",
+      "nombre": "Organización y Gerenciamiento Empresarial",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-35",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "alim-35",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 64,
+      "descripcion": "Bimestral."
+    },
+    {
+      "id": "alim-40",
+      "codigo": "40",
+      "nombre": "Desarrollo de Nuevos Productos",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-27",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "alim-27",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "alim-41",
+      "codigo": "41",
+      "nombre": "Control Microbiológico de Alimentos",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-18",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "alim-18",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 72,
+      "descripcion": "Bimestral."
+    },
+    {
+      "id": "alim-42",
+      "codigo": "42",
+      "nombre": "Materiales para Envases Alimentarios (FFyB)",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "alim-18",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 63
+    },
+    {
+      "id": "alim-43",
+      "codigo": "43",
+      "nombre": "Componentes Bioactivos en Alimentos de Origen Vegetal (FFyB)",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "alim-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "alim-20",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "alim-20",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 40,
+      "descripcion": "Bimestral."
+    },
+    {
+      "id": "alim-44",
+      "codigo": "44",
+      "nombre": "Especies Vegetales de Importancia en Alimentos (FFyB)",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "alim-26",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "alim-34",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "alim-26",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "alim-34",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 40,
+      "descripcion": "Bimestral."
+    }
+  ],
+  "anioPlan": 2018,
+  "fuenteOficial": "Res. CS 919/18 (15/08/2018, EXP-UBA 87.537/2017).",
+  "notasPlan": "Carrera compartida entre FFyB y FCEN. Carga horaria total: 3774 h (5 años; CBC 560 h, Formación General 1093 h, Formación Específica 2121 h incl. 125 h electivas). Se deben aprobar al menos 2 electivas (125 h).",
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 2,
+      "descripcion": "Mínimo 2 asignaturas electivas (al menos 125 h totales)."
+    },
+    "otrosRequisitos": [
+      {
+        "id": "alim-pse",
+        "tipo": "practica",
+        "nombre": "Práctica Social Educativa",
+        "descripcion": "Requisito obligatorio para la obtención del título."
+      }
+    ]
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 1,
+  "id": "fcen-geologia-1993",
+  "facultad": "Facultad de Ciencias Exactas y Naturales",
+  "facultadSigla": "FCEN",
+  "carrera": "Licenciatura en Ciencias Geológicas",
+  "planNombre": "Plan 1993 (Res. CS 3739/93)",
+  "anioPlan": 1993,
+  "esEjemplo": false,
+  "fuenteOficial": "Resolución CS N° 3739/93 (y listado de Ciclo Básico coincidente en Anexo de Res. CS 4462/99).",
+  "ultimaActualizacion": "2026-12-16",
+  "notasPlan": "Incluye las 6 materias del CBC, las 21 asignaturas del Ciclo Básico (verificadas en Anexo de Res. CS 4462/99) con sus correlatividades de cursada (TP) publicadas, y el Trabajo Final de Licenciatura. No se incluyen cargas horarias.",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "geo-cbc1",
+      "codigo": "CBC1",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC"
+    },
+    {
+      "id": "geo-cbc2",
+      "codigo": "CBC2",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC"
+    },
+    {
+      "id": "geo-cbc3",
+      "codigo": "CBC3",
+      "nombre": "Análisis Matemático A",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC"
+    },
+    {
+      "id": "geo-cbc4",
+      "codigo": "CBC4",
+      "nombre": "Álgebra",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC"
+    },
+    {
+      "id": "geo-cbc5",
+      "codigo": "CBC5",
+      "nombre": "Física",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC"
+    },
+    {
+      "id": "geo-cbc6",
+      "codigo": "CBC6",
+      "nombre": "Química",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC"
+    },
+    {
+      "id": "geo-am1",
+      "codigo": "G1",
+      "nombre": "Análisis Matemático I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico",
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "geo-qgi",
+      "codigo": "G2",
+      "nombre": "Química General e Inorgánica I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico",
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "geo-ti",
+      "codigo": "G3",
+      "nombre": "Taller de Informática",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico",
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "geo-f1",
+      "codigo": "G4",
+      "nombre": "Física I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico",
+      "correlativasCursar": [
+        "geo-am1"
+      ]
+    },
+    {
+      "id": "geo-f2",
+      "codigo": "G5",
+      "nombre": "Física II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico",
+      "correlativasCursar": [
+        "geo-f1",
+        "geo-am1"
+      ]
+    },
+    {
+      "id": "geo-ig",
+      "codigo": "G6",
+      "nombre": "Introducción a la Geología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico",
+      "correlativasCursar": [
+        "geo-qgi"
+      ]
+    },
+    {
+      "id": "geo-min",
+      "codigo": "G7",
+      "nombre": "Mineralogía",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico",
+      "correlativasCursar": [
+        "geo-ig"
+      ]
+    },
+    {
+      "id": "geo-geoe",
+      "codigo": "G8",
+      "nombre": "Geoestadística",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico",
+      "correlativasCursar": [
+        "geo-ig"
+      ]
+    },
+    {
+      "id": "geo-pet",
+      "codigo": "G9",
+      "nombre": "Petrografía",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico",
+      "correlativasCursar": [
+        "geo-min"
+      ]
+    },
+    {
+      "id": "geo-sed",
+      "codigo": "G10",
+      "nombre": "Sedimentología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico",
+      "correlativasCursar": [
+        "geo-min"
+      ]
+    },
+    {
+      "id": "geo-lg",
+      "codigo": "G11",
+      "nombre": "Levantamiento Geológico",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico",
+      "correlativasCursar": [
+        "geo-ig"
+      ]
+    },
+    {
+      "id": "geo-geoq",
+      "codigo": "G12",
+      "nombre": "Geoquímica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico",
+      "correlativasCursar": [
+        "geo-qgi"
+      ]
+    },
+    {
+      "id": "geo-est",
+      "codigo": "G13",
+      "nombre": "Geología Estructural",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico",
+      "correlativasCursar": [
+        "geo-sed",
+        "geo-pet",
+        "geo-lg"
+      ]
+    },
+    {
+      "id": "geo-amb",
+      "codigo": "G14",
+      "nombre": "Ambientes Sedimentarios",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico",
+      "correlativasCursar": [
+        "geo-sed"
+      ]
+    },
+    {
+      "id": "geo-pal",
+      "codigo": "G15",
+      "nombre": "Paleontología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico",
+      "correlativasCursar": [
+        "geo-ig"
+      ]
+    },
+    {
+      "id": "geo-geom",
+      "codigo": "G16",
+      "nombre": "Geomorfología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico",
+      "correlativasCursar": [
+        "geo-est",
+        "geo-amb"
+      ]
+    },
+    {
+      "id": "geo-pg",
+      "codigo": "G17",
+      "nombre": "Prospección Geofísica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico",
+      "correlativasCursar": [
+        "geo-est",
+        "geo-f2"
+      ]
+    },
+    {
+      "id": "geo-gh",
+      "codigo": "G18",
+      "nombre": "Geología Histórica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico",
+      "correlativasCursar": [
+        "geo-sed",
+        "geo-pal",
+        "geo-est"
+      ]
+    },
+    {
+      "id": "geo-gy",
+      "codigo": "G19",
+      "nombre": "Geología de Yacimientos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico",
+      "correlativasCursar": [
+        "geo-est"
+      ]
+    },
+    {
+      "id": "geo-gt",
+      "codigo": "G20",
+      "nombre": "Geotectónica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico",
+      "correlativasCursar": [
+        "geo-pg"
+      ]
+    },
+    {
+      "id": "geo-gr",
+      "codigo": "G21",
+      "nombre": "Geología Regional",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico",
+      "correlativasCursar": [
+        "geo-gh",
+        "geo-gt"
+      ]
+    },
+    {
+      "id": "geo-tfl",
+      "codigo": "TFL",
+      "nombre": "Trabajo Final de Licenciatura",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Superior"
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "descripcion": "Asignaturas optativas/electivas del Ciclo Superior según reglamento vigente de Ciencias Geológicas."
+    }
+  }
+}

@@ -1,0 +1,1266 @@
+{
+  "schemaVersion": 1,
+  "id": "fmed-tu-cosmetologia-2022",
+  "facultad": "Facultad de Medicina",
+  "facultadSigla": "FMED",
+  "carrera": "Tecnicatura Universitaria en Cosmetología Facial y Corporal",
+  "planNombre": "Plan 2022",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "cosm-01",
+      "codigo": "01",
+      "nombre": "Trabajo y Sociedad",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 1° cuatrimestre (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "cosm-02",
+      "codigo": "02",
+      "nombre": "Química",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 1° cuatrimestre (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "cosm-03",
+      "codigo": "03",
+      "nombre": "Física e Introducción a la Biofísica",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 1° cuatrimestre (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "cosm-04",
+      "codigo": "04",
+      "nombre": "Historia de la Cosmetología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 3 aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 60
+    },
+    {
+      "id": "cosm-05",
+      "codigo": "05",
+      "nombre": "Anatomía",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 3 aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 75
+    },
+    {
+      "id": "cosm-06",
+      "codigo": "06",
+      "nombre": "Biología, Histología y Genética",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 3 aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 75
+    },
+    {
+      "id": "cosm-07",
+      "codigo": "07",
+      "nombre": "Fisiología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 3 aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 60
+    },
+    {
+      "id": "cosm-08",
+      "codigo": "08",
+      "nombre": "Cosmetología Facial y Anexos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 3 aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 75
+    },
+    {
+      "id": "cosm-09",
+      "codigo": "09",
+      "nombre": "Práctica Profesional 2° Año",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "cosm-04",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-05",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-06",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-07",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-08",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año · anual",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 300,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "cosm-10",
+      "codigo": "10",
+      "nombre": "Maquillaje Básico",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "cosm-04",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-05",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-06",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-07",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-08",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 60
+    },
+    {
+      "id": "cosm-11",
+      "codigo": "11",
+      "nombre": "Psicología General y Aplicada",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "cosm-04",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-05",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-06",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-07",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-08",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 45
+    },
+    {
+      "id": "cosm-12",
+      "codigo": "12",
+      "nombre": "Dermatología Básica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "cosm-04",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-05",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-06",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-07",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-08",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 75
+    },
+    {
+      "id": "cosm-13",
+      "codigo": "13",
+      "nombre": "Inglés Básico",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "cosm-04",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-05",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-06",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-07",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-08",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 45
+    },
+    {
+      "id": "cosm-14",
+      "codigo": "14",
+      "nombre": "Cosmetología Corporal",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "cosm-04",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-05",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-06",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-07",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-08",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 75
+    },
+    {
+      "id": "cosm-15",
+      "codigo": "15",
+      "nombre": "Microbiología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "cosm-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-10",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-12",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-14",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año · 2° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 45
+    },
+    {
+      "id": "cosm-16",
+      "codigo": "16",
+      "nombre": "Bioestadística y Epidemiología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "cosm-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-10",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-12",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-14",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año · 2° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 60
+    },
+    {
+      "id": "cosm-17",
+      "codigo": "17",
+      "nombre": "Química Cosmética",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "cosm-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-10",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-12",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-14",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año · 2° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 75
+    },
+    {
+      "id": "cosm-18",
+      "codigo": "18",
+      "nombre": "Introducción a la Nutrición",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "cosm-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-10",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-12",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-14",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año · 2° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 45
+    },
+    {
+      "id": "cosm-19",
+      "codigo": "19",
+      "nombre": "Práctica Profesional 3° Año",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "cosm-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-15",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-16",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-17",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-18",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año · anual",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 150,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "cosm-20",
+      "codigo": "20",
+      "nombre": "Dermatología y Semiología Cosmetológica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "cosm-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-15",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-16",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-17",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-18",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año · 1° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 75
+    },
+    {
+      "id": "cosm-21",
+      "codigo": "21",
+      "nombre": "Marketing Cosmetológico",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "cosm-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-15",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-16",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-17",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-18",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año · 1° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 45
+    },
+    {
+      "id": "cosm-22",
+      "codigo": "22",
+      "nombre": "Maquillaje Terapéutico",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "cosm-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-15",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-16",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-17",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-18",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año · 1° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 60
+    },
+    {
+      "id": "cosm-23",
+      "codigo": "23",
+      "nombre": "Salud Pública",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "cosm-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-15",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-16",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-17",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-18",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año · 1° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 45
+    },
+    {
+      "id": "cosm-24",
+      "codigo": "24",
+      "nombre": "Bioética y Deontología Cosmetológica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "cosm-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-20",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-21",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-22",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-23",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año · 2° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 45
+    },
+    {
+      "id": "cosm-25",
+      "codigo": "25",
+      "nombre": "Tecnología Cosmetológica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "cosm-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-20",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-21",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-22",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-23",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año · 2° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 75
+    },
+    {
+      "id": "cosm-26",
+      "codigo": "26",
+      "nombre": "Inglés Técnico",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "cosm-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-20",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-21",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-22",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-23",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año · 2° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 45
+    },
+    {
+      "id": "cosm-27",
+      "codigo": "27",
+      "nombre": "Informática",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "cosm-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-20",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-21",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-22",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-23",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año · 2° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 45
+    },
+    {
+      "id": "cosm-e1",
+      "codigo": "E1",
+      "nombre": "Caracterización Teatral y Maquillaje Artístico",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "cosm-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-09",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-10",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-12",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-14",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año · electivas",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 60
+    },
+    {
+      "id": "cosm-e2",
+      "codigo": "E2",
+      "nombre": "Dermopigmentación",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "cosm-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-09",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-10",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-12",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-14",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año · electivas",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 60
+    },
+    {
+      "id": "cosm-e3",
+      "codigo": "E3",
+      "nombre": "Seminario: Manicuría Estética y Reparadora",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "cosm-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-09",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-10",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-12",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-14",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año · electivas",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 60
+    },
+    {
+      "id": "cosm-e4",
+      "codigo": "E4",
+      "nombre": "Seminario: Depilación y Epilación",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "cosm-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "cosm-09",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-10",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-12",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "cosm-14",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año · electivas",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 60
+    }
+  ],
+  "anioPlan": 2022,
+  "fuenteOficial": "RESCS-2022-620-E-UBA-REC / ACS-2022-187-UBA-SG#REC (EX-2022-03335487--UBA-DMEA#FMED).",
+  "notasPlan": "Duración: 3 años (6 cuatrimestres). Carga horaria total: 2071 h (3 CBC + 24 obligatorias + 1 electiva de 60 h).",
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 1,
+      "descripcion": "Elegir 1 asignatura electiva (60 h) en 3° año."
+    }
+  }
+}

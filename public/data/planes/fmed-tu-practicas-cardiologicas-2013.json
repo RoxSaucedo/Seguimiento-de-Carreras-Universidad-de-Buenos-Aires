@@ -1,0 +1,1713 @@
+{
+  "schemaVersion": 1,
+  "id": "fmed-tu-practicas-cardiologicas-2013",
+  "facultad": "Facultad de Medicina",
+  "facultadSigla": "FMED",
+  "carrera": "Tecnicatura Universitaria en Prácticas Cardiológicas",
+  "planNombre": "Plan 2013 (Res. CS 8070/13)",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "card-01",
+      "codigo": "01",
+      "nombre": "Trabajo y Sociedad",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "card-02",
+      "codigo": "02",
+      "nombre": "Biología e Introducción a la Biología Celular",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "card-03",
+      "codigo": "03",
+      "nombre": "Física e Introducción a la Biofísica",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "card-04",
+      "codigo": "04",
+      "nombre": "Anatomía y Fisiología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "1° año · 2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "card-05",
+      "codigo": "05",
+      "nombre": "Práctica Profesional I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "1° año · 2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "card-06",
+      "codigo": "06",
+      "nombre": "Inglés Básico",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "1° año · 2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 32
+    },
+    {
+      "id": "card-07",
+      "codigo": "07",
+      "nombre": "Cardiología Clínica I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-04",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "1° año · 2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "card-08",
+      "codigo": "08",
+      "nombre": "Electrocardiografía",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-04",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "1° año · 2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 128
+    },
+    {
+      "id": "card-09",
+      "codigo": "09",
+      "nombre": "Práctica Profesional II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-05",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-08",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · anual",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 256,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "card-10",
+      "codigo": "10",
+      "nombre": "Ergometría y Consumo de O2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-07",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "card-08",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-08",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "card-11",
+      "codigo": "11",
+      "nombre": "Electrofisiología No Invasiva",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-07",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "card-08",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-08",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 80
+    },
+    {
+      "id": "card-12",
+      "codigo": "12",
+      "nombre": "Inglés Técnico",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-06",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-06",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 32
+    },
+    {
+      "id": "card-13",
+      "codigo": "13",
+      "nombre": "Cardiología Clínica II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-07",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "card-08",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-08",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "card-14",
+      "codigo": "14",
+      "nombre": "Electrofisiología Invasiva",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "card-13",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-11",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 2° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "card-15",
+      "codigo": "15",
+      "nombre": "Ecocardiografía y Doppler Cardiovascular",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-13",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-08",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 2° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 112
+    },
+    {
+      "id": "card-16",
+      "codigo": "16",
+      "nombre": "Informática en Medicina",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-12",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-08",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 2° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 32
+    },
+    {
+      "id": "card-17",
+      "codigo": "17",
+      "nombre": "Práctica Profesional III",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-09",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "card-15",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-15",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · anual",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 256,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "card-18",
+      "codigo": "18",
+      "nombre": "Cardiología Nuclear",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-15",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "card-16",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-16",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · 1° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 80
+    },
+    {
+      "id": "card-19",
+      "codigo": "19",
+      "nombre": "Cardiología Intervencionista",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-11",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-15",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · 1° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "card-20",
+      "codigo": "20",
+      "nombre": "Estadística",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-09",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "card-16",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-16",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · 1° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 32
+    },
+    {
+      "id": "card-21",
+      "codigo": "21",
+      "nombre": "Cirugía Cardíaca, Recuperación y Rehabilitación",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-18",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "card-19",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-16",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · 2° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 80
+    },
+    {
+      "id": "card-22",
+      "codigo": "22",
+      "nombre": "Salud Pública",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-20",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-16",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · 2° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 48
+    },
+    {
+      "id": "card-23",
+      "codigo": "23",
+      "nombre": "Bioética",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-14",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-16",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · 2° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 48
+    },
+    {
+      "id": "card-24",
+      "codigo": "24",
+      "nombre": "Cardiología Clínica III",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-18",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "card-19",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "card-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "card-16",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · 2° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 96
+    }
+  ],
+  "anioPlan": 2013,
+  "fuenteOficial": "Res. CS 8070/13 (card_corr.pdf)."
+}

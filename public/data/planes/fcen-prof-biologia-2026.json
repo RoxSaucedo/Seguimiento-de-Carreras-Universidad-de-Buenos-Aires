@@ -1,0 +1,527 @@
+{
+  "schemaVersion": 1,
+  "id": "fcen-prof-biologia-2026",
+  "facultad": "Facultad de Ciencias Exactas y Naturales",
+  "facultadSigla": "FCEN",
+  "carrera": "Profesorado Universitario en Biología",
+  "planNombre": "Plan 2026",
+  "anioPlan": 2026,
+  "esEjemplo": false,
+  "fuenteOficial": "https://codigo.rec.uba.ar/profesorado-universitario-en-biologia/",
+  "ultimaActualizacion": "2026-12-16",
+  "notasPlan": "Carga horaria por bloques según tabla oficial: CBC 560 h, Formación Pedagógica/General 832 h (incluye 256 h optativas), Bloque Biología Secundario 700 h, Materias específicas (22–24) y Nivel Superior 880 h. Las correlativas marcadas con (*) remiten a requisitos disciplinares específicos del texto oficial.",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "pbi-1",
+      "codigo": "1",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "descripcion": "Código CBC (24)."
+    },
+    {
+      "id": "pbi-2",
+      "codigo": "2",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "descripcion": "Código CBC (40)."
+    },
+    {
+      "id": "pbi-3",
+      "codigo": "3",
+      "nombre": "Química",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "descripcion": "Código CBC (05)."
+    },
+    {
+      "id": "pbi-4",
+      "codigo": "4",
+      "nombre": "Biología",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "descripcion": "Código CBC (08)."
+    },
+    {
+      "id": "pbi-5",
+      "codigo": "5",
+      "nombre": "Física",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "descripcion": "Código CBC (03)."
+    },
+    {
+      "id": "pbi-6",
+      "codigo": "6",
+      "nombre": "Matemática",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 144,
+      "descripcion": "Código CBC (61)."
+    },
+    {
+      "id": "pbi-7",
+      "codigo": "7",
+      "nombre": "Sistema Educativo, Sociedad y Política",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Formación Pedagógica y General",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pbi-8",
+      "codigo": "8",
+      "nombre": "Psicología y Aprendizaje",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Formación Pedagógica y General",
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pbi-9",
+      "codigo": "9",
+      "nombre": "Didáctica General",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Formación Pedagógica y General",
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80,
+      "correlativasCursar": [
+        "pbi-7",
+        "pbi-8"
+      ],
+      "correlativasFinal": [
+        "pbi-7",
+        "pbi-8"
+      ]
+    },
+    {
+      "id": "pbi-10",
+      "codigo": "10",
+      "nombre": "Prácticas Sociales Educativas",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Formación Pedagógica y General",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pbi-11",
+      "codigo": "11",
+      "nombre": "Epistemología e Historia de la Ciencia",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Formación Pedagógica y General",
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80,
+      "correlativasCursar": [
+        "pbi-9"
+      ],
+      "correlativasFinal": [
+        "pbi-9"
+      ]
+    },
+    {
+      "id": "pbi-12",
+      "codigo": "12",
+      "nombre": "Estadística para las Ciencias Naturales",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Formación Pedagógica y General",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pbi-13",
+      "codigo": "13",
+      "nombre": "Integración Disciplinar para la Enseñanza de las Ciencias",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Formación Pedagógica y General",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "correlativasCursar": [
+        "pbi-9"
+      ],
+      "correlativasFinal": [
+        "pbi-9"
+      ],
+      "descripcion": "La tabla oficial indica correlativa N° 9 y requisito adicional (*)."
+    },
+    {
+      "id": "pbi-14",
+      "codigo": "14",
+      "nombre": "Ambiente y Salud",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Formación Pedagógica y General",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "correlativasCursar": [
+        "pbi-9"
+      ],
+      "correlativasFinal": [
+        "pbi-9"
+      ]
+    },
+    {
+      "id": "pbi-15",
+      "codigo": "15",
+      "nombre": "Introducción a la Biología Molecular y Celular",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Biología (Nivel Secundario)",
+      "cargaHoraria": 12,
+      "cargaHorariaTotal": 192,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pbi-16",
+      "codigo": "16",
+      "nombre": "Ecología y Evolución",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Biología (Nivel Secundario)",
+      "cargaHoraria": 3.75,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        "pbi-18"
+      ],
+      "correlativasFinal": [
+        "pbi-18"
+      ]
+    },
+    {
+      "id": "pbi-17",
+      "codigo": "17",
+      "nombre": "Tópicos Contemporáneos de la Biología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Biología (Nivel Secundario)",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "correlativasCursar": [
+        "pbi-16"
+      ],
+      "correlativasFinal": [
+        "pbi-16"
+      ]
+    },
+    {
+      "id": "pbi-18",
+      "codigo": "18",
+      "nombre": "Genética",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Biología (Nivel Secundario)",
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        "pbi-12",
+        "pbi-15"
+      ],
+      "correlativasFinal": [
+        "pbi-12",
+        "pbi-15"
+      ]
+    },
+    {
+      "id": "pbi-19",
+      "codigo": "19",
+      "nombre": "Fisiología y Bioquímica Humana",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Biología (Nivel Secundario)",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "correlativasCursar": [
+        "pbi-15"
+      ],
+      "correlativasFinal": [
+        "pbi-15"
+      ]
+    },
+    {
+      "id": "pbi-20",
+      "codigo": "20",
+      "nombre": "Didáctica de la Biología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Biología (Nivel Secundario)",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "correlativasCursar": [
+        "pbi-13"
+      ],
+      "correlativasFinal": [
+        "pbi-13"
+      ]
+    },
+    {
+      "id": "pbi-21",
+      "codigo": "21",
+      "nombre": "Prácticas de Enseñanza de la Biología en el Nivel Secundario",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Biología (Nivel Secundario)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        "pbi-20"
+      ],
+      "correlativasFinal": [
+        "pbi-20"
+      ]
+    },
+    {
+      "id": "pbi-22",
+      "codigo": "22",
+      "nombre": "Química Biológica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Biología (Formación Específica)",
+      "cargaHoraria": 11,
+      "cargaHorariaTotal": 176,
+      "correlativasCursar": [
+        "pbi-15"
+      ],
+      "correlativasFinal": [
+        "pbi-15"
+      ]
+    },
+    {
+      "id": "pbi-23",
+      "codigo": "23",
+      "nombre": "Introducción a la Botánica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Biología (Formación Específica)",
+      "cargaHoraria": 12,
+      "cargaHorariaTotal": 192,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pbi-24",
+      "codigo": "24",
+      "nombre": "Introducción a la Zoología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Biología (Formación Específica)",
+      "cargaHoraria": 12,
+      "cargaHorariaTotal": 192,
+      "correlativasCursar": [
+        "pbi-15"
+      ],
+      "correlativasFinal": [
+        "pbi-15"
+      ]
+    },
+    {
+      "id": "pbi-25",
+      "codigo": "25",
+      "nombre": "Astronomía y Ciencias de la Tierra",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel Superior",
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pbi-26",
+      "codigo": "26",
+      "nombre": "Tópicos de Física para la Enseñanza de la Biología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel Superior",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pbi-27",
+      "codigo": "27",
+      "nombre": "Didáctica Avanzada de la Biología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel Superior",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        "pbi-20"
+      ],
+      "correlativasFinal": [
+        "pbi-20"
+      ]
+    },
+    {
+      "id": "pbi-28",
+      "codigo": "28",
+      "nombre": "Prácticas de Enseñanza en el Nivel Superior",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel Superior",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        "pbi-27"
+      ],
+      "correlativasFinal": [
+        "pbi-27"
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "descripcion": "Asignaturas optativas por un total de 256 horas."
+    }
+  }
+}

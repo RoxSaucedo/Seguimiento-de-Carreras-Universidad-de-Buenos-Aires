@@ -1,0 +1,908 @@
+{
+  "schemaVersion": 1,
+  "id": "fmed-lic-enfermeria-ccc",
+  "facultad": "Facultad de Medicina",
+  "facultadSigla": "FMED",
+  "carrera": "Licenciatura en Enfermería (CCC)",
+  "planNombre": "Plan 076 (Ciclo de Complementación Curricular)",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "enf76-650",
+      "codigo": "650",
+      "nombre": "Sociología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 1° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "enf76-651",
+      "codigo": "651",
+      "nombre": "Antropología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 1° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "enf76-652",
+      "codigo": "652",
+      "nombre": "Psicología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 1° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "enf76-653",
+      "codigo": "653",
+      "nombre": "Filosofía",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 1° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "enf76-657",
+      "codigo": "657",
+      "nombre": "Metodología de la Enseñanza",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "enf76-650",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-651",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-652",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-653",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "enf76-650",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-651",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-652",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-653",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "1° año · 2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "enf76-658",
+      "codigo": "658",
+      "nombre": "Bioestadística",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "enf76-650",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-651",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-652",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-653",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "enf76-650",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-651",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-652",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-653",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "1° año · 2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "enf76-654",
+      "codigo": "654",
+      "nombre": "Investigación en Enfermería",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "enf76-650",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-651",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-652",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-653",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "enf76-650",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-651",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-652",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-653",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "1° año · 2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "enf76-656",
+      "codigo": "656",
+      "nombre": "Liderazgo y Dinámica de Grupos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "enf76-650",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-651",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-652",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-653",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "enf76-650",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-651",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-652",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-653",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "enf76-655",
+      "codigo": "655",
+      "nombre": "Enfermería en Cuidados Críticos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "enf76-650",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-651",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-652",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-653",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "enf76-650",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-651",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-652",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-653",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "enf76-659",
+      "codigo": "659",
+      "nombre": "Ética y Socialización Profesional",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "enf76-650",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-651",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-652",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-653",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "enf76-650",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-651",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-652",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-653",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "enf76-660",
+      "codigo": "660",
+      "nombre": "Práctica Integrada",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "enf76-650",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-651",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-652",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-653",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "enf76-650",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-651",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-652",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-653",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "enf76-661",
+      "codigo": "661",
+      "nombre": "Gestión en Enfermería",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "enf76-650",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-651",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-652",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-653",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-657",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-658",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-654",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-656",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-655",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-659",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-660",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "enf76-650",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-651",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-652",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-653",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-657",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-658",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-654",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-656",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-655",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-659",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-660",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 2° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "enf76-662",
+      "codigo": "662",
+      "nombre": "Seminario en Salud Pública",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "enf76-650",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-651",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-652",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-653",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-657",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-658",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-654",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-656",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-655",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-659",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-660",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "enf76-650",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-651",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-652",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-653",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-657",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-658",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-654",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-656",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-655",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-659",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-660",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 2° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "enf76-663",
+      "codigo": "663",
+      "nombre": "Inglés Técnico",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "enf76-650",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-651",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-652",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-653",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-657",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-658",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-654",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-656",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-655",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-659",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-660",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "enf76-650",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-651",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-652",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-653",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-657",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-658",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-654",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-656",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-655",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-659",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-660",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 2° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "enf76-664",
+      "codigo": "664",
+      "nombre": "Informática",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "enf76-650",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-651",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-652",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-653",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-657",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-658",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-654",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-656",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-655",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-659",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-660",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "enf76-650",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-651",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-652",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-653",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-657",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-658",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-654",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-656",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-655",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-659",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-660",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 2° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "enf76-665",
+      "codigo": "665",
+      "nombre": "Taller de Investigación",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "enf76-650",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-651",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-652",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-653",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-657",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-658",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-654",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-656",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-655",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-659",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf76-660",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "enf76-650",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-651",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-652",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-653",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-657",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-658",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-654",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-656",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-655",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-659",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf76-660",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 2° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2
+    }
+  ],
+  "fuenteOficial": "Infografías oficiales FMED – Escuela de Enfermería (Plan 076 CCC).",
+  "notasPlan": "Duración: 2 años.",
+  "requisitosComplementarios": {
+    "otrosRequisitos": [
+      {
+        "id": "enf76-tesis",
+        "tipo": "tesis",
+        "nombre": "Trabajo Científico",
+        "descripcion": "Defensa del trabajo científico para la obtención del título de grado."
+      }
+    ]
+  }
+}

@@ -1,0 +1,1133 @@
+{
+  "schemaVersion": 1,
+  "facultad": "Facultad de Psicología",
+  "facultadSigla": "PSI",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "aprobada",
+    "paraFinal": "aprobada"
+  },
+  "id": "psi-psicologia-1985",
+  "carrera": "Licenciatura en Psicología",
+  "planNombre": "Plan de Estudios 1985 (vigente)",
+  "anioPlan": 1985,
+  "fuenteOficial": "https://www.psi.uba.ar/academica.php?var=psicologia/index.php",
+  "notasPlan": "Estructura curricular vigente: CBC (6 materias) + Ciclo de Formación General (15 materias obligatorias + 2 electivas CFG) + Ciclo de Formación Profesional (7 materias obligatorias + Práctica Profesional o de Investigación obligatoria + 3 electivas CFP) + Requisito de Idioma (2 módulos) + Tesis de Licenciatura (ingresantes desde 2011, Res. CS 6768/13).",
+  "materias": [
+    {
+      "id": "psi-cbc-ipc",
+      "codigo": "CBC-IPC",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "psi-cbc-icse",
+      "codigo": "CBC-ICSE",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "psi-cbc-psi",
+      "codigo": "CBC-PSI",
+      "nombre": "Psicología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "psi-cbc-bio",
+      "codigo": "CBC-BIO",
+      "nombre": "Biología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "psi-cbc-mat",
+      "codigo": "CBC-MAT",
+      "nombre": "Matemática",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "psi-cbc-sem",
+      "codigo": "CBC-SEM",
+      "nombre": "Semiología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "psi-544",
+      "codigo": "544",
+      "nombre": "Procesos Psicológicos Básicos (Cát. II: 034 Psicología General)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ]
+    },
+    {
+      "id": "psi-060",
+      "codigo": "060",
+      "nombre": "Estadística",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ]
+    },
+    {
+      "id": "psi-035",
+      "codigo": "035",
+      "nombre": "Psicología Social",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ]
+    },
+    {
+      "id": "psi-049",
+      "codigo": "049",
+      "nombre": "Psicoanálisis: Freud (Anual)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cuatrimestreSugerido": "Anual",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "descripcion": "Asignatura anual (no se inscribe en el 2° cuatrimestre)."
+    },
+    {
+      "id": "psi-546",
+      "codigo": "546",
+      "nombre": "Psicología del Aprendizaje (Cát. II: 045 Psicología y Epistemología Genética)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ]
+    },
+    {
+      "id": "psi-048",
+      "codigo": "048",
+      "nombre": "Neurofisiología",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ]
+    },
+    {
+      "id": "psi-118",
+      "codigo": "118",
+      "nombre": "Historia de la Psicología",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-544",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-544",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "psi-061",
+      "codigo": "061",
+      "nombre": "Metodología de la Investigación",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-544",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-060",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-544",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-060",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "psi-065",
+      "codigo": "065",
+      "nombre": "Salud Pública y Salud Mental",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-061",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-035",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-061",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-035",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "psi-063",
+      "codigo": "063",
+      "nombre": "Teoría y Técnica de Grupos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-035",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-049",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-035",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-049",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "psi-553",
+      "codigo": "553",
+      "nombre": "Psicología del Desarrollo: Niñez",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-049",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-546",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-049",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-546",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "psi-555",
+      "codigo": "555",
+      "nombre": "Psicología del Desarrollo: Adolescencia",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-049",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-546",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-049",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-546",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "psi-037",
+      "codigo": "037",
+      "nombre": "Psicopatología (Anual)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "cuatrimestreSugerido": "Anual",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-048",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-555",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-048",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-555",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Asignatura anual."
+    },
+    {
+      "id": "psi-059",
+      "codigo": "059",
+      "nombre": "Teoría y Técnica de Exploración y Diagnóstico Psicológico. Módulo I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-037",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-061",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-037",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-061",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Permite cursado simultáneo con Psicopatología (037 regular para cursar; aprobada para rendir final). Módulo I y II no son correlativos entre sí."
+    },
+    {
+      "id": "psi-113",
+      "codigo": "113",
+      "nombre": "Teoría y Técnica de Exploración y Diagnóstico Psicológico. Módulo II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-037",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-061",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-037",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-061",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Permite cursado simultáneo con Psicopatología (037 regular para cursar; aprobada para rendir final). Módulo I y II no son correlativos entre sí."
+    },
+    {
+      "id": "psi-cfg-el1",
+      "codigo": "ELEC-CFG-1",
+      "nombre": "Electiva I (Ciclo de Formación General)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "descripcion": "Se deben aprobar 2 electivas del CFG respetando las correlatividades de la asignatura elegida."
+    },
+    {
+      "id": "psi-cfg-el2",
+      "codigo": "ELEC-CFG-2",
+      "nombre": "Electiva II (Ciclo de Formación General)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación General (CFG)",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ]
+    },
+    {
+      "id": "psi-577",
+      "codigo": "577",
+      "nombre": "Ética, Deontología y Derechos Humanos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional (CFP)",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-035",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-118",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-035",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-118",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "psi-644",
+      "codigo": "644",
+      "nombre": "Psicología Organizacional e Institucional",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional (CFP)",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-065",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-063",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-065",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-063",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "psi-083",
+      "codigo": "083",
+      "nombre": "Psicología Educacional",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional (CFP)",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-065",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-063",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-555",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-065",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-063",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-555",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "psi-040",
+      "codigo": "040",
+      "nombre": "Psicología del Trabajo",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional (CFP)",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-065",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-063",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-059",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-113",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-065",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-063",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-059",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-113",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "psi-574",
+      "codigo": "574",
+      "nombre": "Psicología Clínica y Psicoterapias I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional (CFP)",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-037",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-059",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-113",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-037",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-059",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-113",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Clínica I y II no son correlativas entre sí."
+    },
+    {
+      "id": "psi-768",
+      "codigo": "768",
+      "nombre": "Psicología Jurídica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional (CFP)",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-037",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-059",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-113",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-037",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-059",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-113",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "psi-570",
+      "codigo": "570",
+      "nombre": "Psicología Clínica y Psicoterapias II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional (CFP)",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-037",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-059",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-113",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-037",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-059",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psi-113",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Clínica I y II no son correlativas entre sí."
+    },
+    {
+      "id": "psi-prac",
+      "codigo": "PP/PI",
+      "nombre": "Práctica Profesional o Práctica de Investigación (Obligatoria)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional (CFP)",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-065",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "psi-065",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Mínimo requerido: Salud Pública y Salud Mental (065), más correlativas específicas según la Práctica elegida."
+    },
+    {
+      "id": "psi-cfp-el1",
+      "codigo": "ELEC-CFP-1",
+      "nombre": "Electiva I (Ciclo de Formación Profesional)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional (CFP)",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "descripcion": "Se deben aprobar 3 electivas del CFP (una de ellas puede ser una segunda Práctica Profesional o de Investigación)."
+    },
+    {
+      "id": "psi-cfp-el2",
+      "codigo": "ELEC-CFP-2",
+      "nombre": "Electiva II (Ciclo de Formación Profesional)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional (CFP)",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ]
+    },
+    {
+      "id": "psi-cfp-el3",
+      "codigo": "ELEC-CFP-3",
+      "nombre": "Electiva III (Ciclo de Formación Profesional)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Formación Profesional (CFP)",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 5,
+      "descripcion": "2 materias electivas del CFG y 3 materias electivas del CFP (una del CFP puede ser una segunda Práctica Profesional o de Investigación).",
+      "sugeridas": [
+        {
+          "id": "psi-el-051",
+          "codigo": "051",
+          "nombre": "[CFG] Psicoanálisis: Escuela Inglesa (req. Psicoanálisis: Freud)"
+        },
+        {
+          "id": "psi-el-057",
+          "codigo": "057",
+          "nombre": "[CFG] Psicoanálisis: Escuela Francesa (req. Psicoanálisis: Freud)"
+        },
+        {
+          "id": "psi-el-078",
+          "codigo": "078",
+          "nombre": "[CFG] Psicología Fenomenológica y Existencial (req. Freud + Historia)"
+        },
+        {
+          "id": "psi-el-079",
+          "codigo": "079",
+          "nombre": "[CFG] Psicoanálisis: Psicología del Yo (req. Psicoanálisis: Freud)"
+        },
+        {
+          "id": "psi-el-080",
+          "codigo": "080",
+          "nombre": "[CFG] Psicología de la Tercera Edad y Vejez (req. Psicopatología)"
+        },
+        {
+          "id": "psi-el-082",
+          "codigo": "082",
+          "nombre": "[CFG] Psicodiagnóstico: Rorschach (req. T.T.E.D.P. Mód. II)"
+        },
+        {
+          "id": "psi-el-087",
+          "codigo": "087",
+          "nombre": "[CFG] Problemas Sociológicos en Psicología (req. CBC)"
+        },
+        {
+          "id": "psi-el-148",
+          "codigo": "148",
+          "nombre": "[CFG] Problemas Antropológicos en Psicología (req. CBC)"
+        },
+        {
+          "id": "psi-el-149",
+          "codigo": "149",
+          "nombre": "[CFG] Problemas Filosóficos en Psicología (req. CBC)"
+        },
+        {
+          "id": "psi-el-153",
+          "codigo": "153",
+          "nombre": "[CFG] Psicología Experimental (req. Procesos Psicológicos Básicos)"
+        },
+        {
+          "id": "psi-el-154",
+          "codigo": "154",
+          "nombre": "[CFG] Epistemología Genética (req. Psicología del Aprendizaje)"
+        },
+        {
+          "id": "psi-el-155",
+          "codigo": "155",
+          "nombre": "[CFG] Psicolingüística (req. Procesos Psicológicos Básicos)"
+        },
+        {
+          "id": "psi-el-625",
+          "codigo": "625",
+          "nombre": "[CFG] Clínica Psicológica de Niños y Adolescentes (req. Psicopatología + Niñez + Adolescencia)"
+        },
+        {
+          "id": "psi-el-053",
+          "codigo": "053",
+          "nombre": "[CFP] Clínica Psicológica y Psicoterapias: Psicoterapias, Emergencias e Interconsultas (req. Clínica II)"
+        },
+        {
+          "id": "psi-el-067",
+          "codigo": "067",
+          "nombre": "[CFP] Clínica de Adultos (req. Psicopatología + T.T.E.D.P. I y II)"
+        },
+        {
+          "id": "psi-el-069",
+          "codigo": "069",
+          "nombre": "[CFP] Teoría y Técnica de Exploración y Diagnóstico Psicológico: Niños y Adolescentes (req. Psicopatología + T.T.E.D.P. I y II)"
+        },
+        {
+          "id": "psi-el-073",
+          "codigo": "073",
+          "nombre": "[CFP] Clínica de la Discapacidad y Problemas en el Desarrollo Infantil (req. Niñez + Adolescencia + Psicopatología)"
+        },
+        {
+          "id": "psi-el-081",
+          "codigo": "081",
+          "nombre": "[CFP] Informática, Educación y Sociedad (req. Educacional)"
+        },
+        {
+          "id": "psi-el-086",
+          "codigo": "086",
+          "nombre": "[CFP] Orientación Vocacional y Ocupacional (req. T.T.E.D.P. I y II + Trabajo o Educacional)"
+        },
+        {
+          "id": "psi-el-089",
+          "codigo": "089",
+          "nombre": "[CFP] Musicoterapia en Medicina (req. Neurofisiología + Psicopatología)"
+        },
+        {
+          "id": "psi-el-096",
+          "codigo": "096",
+          "nombre": "[CFP] Psicoanálisis: Orientación Lacaniana (req. Psicopatología + Clínica I)"
+        },
+        {
+          "id": "psi-el-110",
+          "codigo": "110",
+          "nombre": "[CFP] Clínica de las Toxicomanías y el Alcoholismo (req. Psicopatología)"
+        },
+        {
+          "id": "psi-el-159",
+          "codigo": "159",
+          "nombre": "[CFP] Niños en Situación de Riesgo Social (req. Salud Pública + Jurídica)"
+        },
+        {
+          "id": "psi-el-178",
+          "codigo": "178",
+          "nombre": "[CFP] Intervenciones Psicoeducativas y Contextos Comunitarios (req. Educacional)"
+        },
+        {
+          "id": "psi-el-183",
+          "codigo": "183",
+          "nombre": "[CFP] Prevención Primaria y Secundaria en Psicología (req. Salud Pública + Grupos)"
+        },
+        {
+          "id": "psi-el-194",
+          "codigo": "194",
+          "nombre": "[CFP] Psicología Preventiva (req. Salud Pública)"
+        },
+        {
+          "id": "psi-el-196",
+          "codigo": "196",
+          "nombre": "[CFP] Abordajes Familiares (req. Grupos + Psicopatología)"
+        },
+        {
+          "id": "psi-el-202",
+          "codigo": "202",
+          "nombre": "[CFP] Psicología Política (req. Psicología Social)"
+        },
+        {
+          "id": "psi-el-219",
+          "codigo": "219",
+          "nombre": "[CFP] Psicología Ambiental (req. Psicología Social)"
+        },
+        {
+          "id": "psi-el-626",
+          "codigo": "626",
+          "nombre": "[CFP] Clínica de la Urgencia (req. Psicopatología + Clínica I)"
+        },
+        {
+          "id": "psi-el-651",
+          "codigo": "651",
+          "nombre": "[CFP] Psicología Forense (req. Jurídica)"
+        },
+        {
+          "id": "psi-el-659",
+          "codigo": "659",
+          "nombre": "[CFP] Victimología (req. Jurídica)"
+        },
+        {
+          "id": "psi-el-741",
+          "codigo": "741",
+          "nombre": "[CFP] Derechos Humanos y Salud Mental (req. Ética)"
+        }
+      ]
+    },
+    "idiomas": [
+      {
+        "id": "psi-idioma",
+        "idioma": "Inglés o Francés (Módulos I y II)",
+        "nivelExigido": "Módulos I y II aprobados",
+        "descripcion": "Requisito para cursar: Procesos Psicológicos Básicos (544) y Psicoanálisis: Freud (049) aprobadas (Res. CD 17/99)."
+      }
+    ],
+    "otrosRequisitos": [
+      {
+        "id": "psi-tesis",
+        "tipo": "tesis",
+        "nombre": "Tesis de Licenciatura",
+        "descripcion": "Requisito de egreso para ingresantes a partir del ciclo lectivo 2011 (Res. CS 6768/13)."
+      }
+    ]
+  }
+}

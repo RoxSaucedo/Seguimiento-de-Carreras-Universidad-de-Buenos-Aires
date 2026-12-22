@@ -1,0 +1,315 @@
+{
+  "schemaVersion": 1,
+  "id": "fcen-prof-atmosfera-2012",
+  "facultad": "Facultad de Ciencias Exactas y Naturales",
+  "facultadSigla": "FCEN",
+  "carrera": "Profesorado de Enseñanza Media y Superior en Ciencias de la Atmósfera",
+  "planNombre": "Res. CS 4576/89, 4306/00, 6688/01 y 5653/12 (RM 1862/2014)",
+  "anioPlan": 2012,
+  "esEjemplo": false,
+  "fuenteOficial": "Resolución Ministerial N° 1862/2014 (Expte. 0245604/12), Anexo II (Resol. CS 4576/89, 4306/00, 6688/01 y 5653/12).",
+  "ultimaActualizacion": "2026-12-16",
+  "notasPlan": "Carga horaria total oficial: 3584 horas (30 asignaturas cuatrimestrales presenciales). La resolución ministerial no incluye cuadro de correlatividades.",
+  "materias": [
+    {
+      "id": "patm-1",
+      "codigo": "1",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "patm-2",
+      "codigo": "2",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "patm-3",
+      "codigo": "3",
+      "nombre": "Análisis Matemático",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 144
+    },
+    {
+      "id": "patm-4",
+      "codigo": "4",
+      "nombre": "Álgebra",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 144
+    },
+    {
+      "id": "patm-5",
+      "codigo": "5",
+      "nombre": "Química",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "patm-6",
+      "codigo": "6",
+      "nombre": "Física",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "patm-7",
+      "codigo": "7",
+      "nombre": "Matemática 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Disciplinar",
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 144
+    },
+    {
+      "id": "patm-8",
+      "codigo": "8",
+      "nombre": "Matemática 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Disciplinar",
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 144
+    },
+    {
+      "id": "patm-9",
+      "codigo": "9",
+      "nombre": "Matemática 3",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Disciplinar",
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 144
+    },
+    {
+      "id": "patm-10",
+      "codigo": "10",
+      "nombre": "Matemática 4",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Disciplinar",
+      "cargaHoraria": 11,
+      "cargaHorariaTotal": 176
+    },
+    {
+      "id": "patm-11",
+      "codigo": "11",
+      "nombre": "Cálculo Numérico",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Disciplinar",
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 144
+    },
+    {
+      "id": "patm-12",
+      "codigo": "12",
+      "nombre": "Probabilidades y Estadísticas",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Disciplinar",
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 128
+    },
+    {
+      "id": "patm-13",
+      "codigo": "13",
+      "nombre": "Física 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Disciplinar",
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 144
+    },
+    {
+      "id": "patm-14",
+      "codigo": "14",
+      "nombre": "Física 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Disciplinar",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "patm-15",
+      "codigo": "15",
+      "nombre": "Física 3",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Disciplinar",
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 144
+    },
+    {
+      "id": "patm-16",
+      "codigo": "16",
+      "nombre": "Laboratorio 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Disciplinar",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "patm-17",
+      "codigo": "17",
+      "nombre": "Laboratorio 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Disciplinar",
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 144
+    },
+    {
+      "id": "patm-18",
+      "codigo": "18",
+      "nombre": "Meteorología General",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Disciplinar",
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 128
+    },
+    {
+      "id": "patm-19",
+      "codigo": "19",
+      "nombre": "Meteorología Teórica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Disciplinar",
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 144
+    },
+    {
+      "id": "patm-20",
+      "codigo": "20",
+      "nombre": "Meteorología Sinóptica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Disciplinar",
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160
+    },
+    {
+      "id": "patm-21",
+      "codigo": "21",
+      "nombre": "Dinámica de la Atmósfera 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Disciplinar",
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 144
+    },
+    {
+      "id": "patm-22",
+      "codigo": "22",
+      "nombre": "Convección y Microfísica de Nubes",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Disciplinar",
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 144
+    },
+    {
+      "id": "patm-23",
+      "codigo": "23",
+      "nombre": "Climatología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Disciplinar",
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 144
+    },
+    {
+      "id": "patm-24",
+      "codigo": "24",
+      "nombre": "Problemática Educativa",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Bloque de Formación Pedagógica",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "patm-25",
+      "codigo": "25",
+      "nombre": "Didáctica General",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Bloque de Formación Pedagógica",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "patm-26",
+      "codigo": "26",
+      "nombre": "Didáctica Especial y Práctica de la Enseñanza 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Bloque de Formación Pedagógica",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "patm-27",
+      "codigo": "27",
+      "nombre": "Didáctica Especial y Práctica de la Enseñanza 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Bloque de Formación Pedagógica",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "patm-28",
+      "codigo": "28",
+      "nombre": "Psicología y Aprendizaje",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Bloque de Formación Pedagógica",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "patm-29",
+      "codigo": "29",
+      "nombre": "Historia de la Ciencia",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Bloque de Formación Pedagógica",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "patm-30",
+      "codigo": "30",
+      "nombre": "Informática Educativa",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Bloque de Formación Pedagógica",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96
+    }
+  ]
+}

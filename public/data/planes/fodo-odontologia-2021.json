@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "id": "odo-odontologia-2021",
+  "id": "fodo-odontologia-2021",
   "facultad": "Facultad de Odontología",
   "facultadSigla": "FODO",
   "carrera": "Odontología",
   "planNombre": "Plan 2021 (texto ordenado)",
   "anioPlan": 2021,
   "esEjemplo": false,
-  "fuenteOficial": "Texto ordenado del plan 2021 (EX-2021-04547284-UBA-DMEDA#FODON; ACS-2021-299-UBA-SG#REC). Vigencia: 2022 (1º y 2º año), 2023 (3º año), 2024 (4º año). El plan anterior (Res. CS 2985/99 y 1253/10) caduca al cierre del ciclo 2026.",
-  "ultimaActualizacion": "2026-12-07",
-  "notasPlan": "Total: 5740 h (obligatorias 5652 h, 56 asignaturas: 6 del CBC y 50 del ciclo profesional; optativas 20 h; electiva 68 h). Según el régimen de correlatividades, todas las correlativas para cursar exigen materia aprobada. El texto no distingue correlatividades para rendir final, así que no se cargan. Regularidad: mínimo 3 asignaturas aprobadas en 2 años académicos consecutivos; plan completo en máximo 10 años. Ingreso: secundario completo, con excepción para mayores de 25 años con evaluación.",
+  "fuenteOficial": "Texto ordenado Plan 2021 (EX-2021-04547284-UBA-DMEDA#FODON; ACS-2021-299-UBA-SG#REC), actualizado por RESCS-2024-1828-E-UBA-REC / ACS-2024-342-UBA-SG#REC y modificatoria RESCD-2026-433-E-UBA-DCT#FODON.",
+  "ultimaActualizacion": "2026-12-16",
+  "notasPlan": "Carga horaria total: 5572 h (56 obligatorias: 6 CBC + 50 ciclo profesional; 1 electiva de 68 h del Módulo Electivo Asistencial Orientado N601–N610; 1 optativa de 20 h). Las asignaturas N406, N408 y N505 pasaron a ser electivas (N609, N608 y N610).",
   "reglaCorrelativasPorDefecto": {
     "paraCursar": "aprobada",
     "paraFinal": "aprobada"
@@ -826,26 +826,6 @@
       "correlativasFinal": []
     },
     {
-      "id": "odo-n406",
-      "codigo": "N406",
-      "nombre": "Nuevas Tecnologías en Odontología Rehabilitadora",
-      "tramo": "carrera",
-      "ciclo": "5º año",
-      "cargaHorariaTotal": 68,
-      "esObligatoria": true,
-      "correlativasCursar": [
-        {
-          "materiaId": "odo-n302",
-          "condicion": "aprobada"
-        },
-        {
-          "materiaId": "odo-n407",
-          "condicion": "aprobada"
-        }
-      ],
-      "correlativasFinal": []
-    },
-    {
       "id": "odo-n407",
       "codigo": "N407",
       "nombre": "Diagnóstico por Imágenes II",
@@ -856,26 +836,6 @@
       "correlativasCursar": [
         {
           "materiaId": "odo-n311",
-          "condicion": "aprobada"
-        }
-      ],
-      "correlativasFinal": []
-    },
-    {
-      "id": "odo-n408",
-      "codigo": "N408",
-      "nombre": "Módulo Asistencial Integrado de Baja Complejidad",
-      "tramo": "carrera",
-      "ciclo": "5º año",
-      "cargaHorariaTotal": 68,
-      "esObligatoria": true,
-      "correlativasCursar": [
-        {
-          "materiaId": "odo-n308",
-          "condicion": "aprobada"
-        },
-        {
-          "materiaId": "odo-n310",
           "condicion": "aprobada"
         }
       ],
@@ -921,10 +881,6 @@
         {
           "materiaId": "odo-n405",
           "condicion": "aprobada"
-        },
-        {
-          "materiaId": "odo-n406",
-          "condicion": "aprobada"
         }
       ],
       "correlativasFinal": []
@@ -963,10 +919,6 @@
           "condicion": "aprobada"
         },
         {
-          "materiaId": "odo-n408",
-          "condicion": "aprobada"
-        },
-        {
           "materiaId": "odo-n409",
           "condicion": "aprobada"
         }
@@ -990,30 +942,6 @@
       "correlativasFinal": []
     },
     {
-      "id": "odo-n505",
-      "codigo": "N505",
-      "nombre": "Módulo Asistencial de Urgencias Odontológicas",
-      "tramo": "carrera",
-      "ciclo": "6º año",
-      "cargaHorariaTotal": 32,
-      "esObligatoria": true,
-      "correlativasCursar": [
-        {
-          "materiaId": "odo-n304",
-          "condicion": "aprobada"
-        },
-        {
-          "materiaId": "odo-n308",
-          "condicion": "aprobada"
-        },
-        {
-          "materiaId": "odo-n402",
-          "condicion": "aprobada"
-        }
-      ],
-      "correlativasFinal": []
-    },
-    {
       "id": "odo-n506",
       "codigo": "N506",
       "nombre": "Ortodoncia I",
@@ -1029,10 +957,6 @@
         {
           "materiaId": "odo-n407",
           "condicion": "aprobada"
-        },
-        {
-          "materiaId": "odo-n409",
-          "condicion": "aprobada"
         }
       ],
       "correlativasFinal": []
@@ -1040,7 +964,7 @@
     {
       "id": "odo-n507",
       "codigo": "N507",
-      "nombre": "Odontología Legal y Forense",
+      "nombre": "Odontología Forense",
       "tramo": "carrera",
       "ciclo": "6º año",
       "cargaHorariaTotal": 32,
@@ -1185,7 +1109,7 @@
       "esObligatoria": false,
       "correlativasCursar": [
         {
-          "materiaId": "odo-n406",
+          "materiaId": "odo-n609",
           "condicion": "aprobada"
         },
         {
@@ -1210,6 +1134,66 @@
         }
       ],
       "correlativasFinal": []
+    },
+    {
+      "id": "odo-n608",
+      "codigo": "N608",
+      "nombre": "Módulo Asistencial Integrado de Baja Complejidad",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n308",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n310",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Módulo Electivo Asistencial Orientado",
+      "cargaHorariaTotal": 68
+    },
+    {
+      "id": "odo-n609",
+      "codigo": "N609",
+      "nombre": "Nuevas Tecnologías en Odontología Rehabilitadora",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n302",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n407",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Módulo Electivo Asistencial Orientado",
+      "cargaHorariaTotal": 68
+    },
+    {
+      "id": "odo-n610",
+      "codigo": "N610",
+      "nombre": "Módulo Asistencial de Urgencias Odontológicas",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "odo-n304",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "odo-n308",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Módulo Electivo Asistencial Orientado",
+      "cargaHorariaTotal": 68
     }
   ],
   "requisitosComplementarios": {

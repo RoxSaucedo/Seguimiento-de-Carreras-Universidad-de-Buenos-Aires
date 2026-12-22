@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "id": "fcen-prof-geologia-1999",
+  "facultad": "Facultad de Ciencias Exactas y Naturales",
+  "facultadSigla": "FCEN",
+  "carrera": "Profesorado de Enseñanza Media y Superior en Ciencias Geológicas",
+  "planNombre": "Res. CS 4462/99",
+  "anioPlan": 1999,
+  "esEjemplo": false,
+  "fuenteOficial": "Resolución CS N° 4462/99 (Expte. 463.126/99), Anexo.",
+  "ultimaActualizacion": "2026-12-16",
+  "notasPlan": "El Ciclo Básico coincide con la Licenciatura en Ciencias Geológicas (Res. CS 3739/93 y modificatorias). El Bloque de Formación Pedagógica coincide con el Profesorado en Física (Res. CS 4932/93). La resolución no detalla carga horaria ni correlatividades.",
+  "materias": [
+    {
+      "id": "pgeo-cbc1",
+      "codigo": "CBC1",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC"
+    },
+    {
+      "id": "pgeo-cbc2",
+      "codigo": "CBC2",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC"
+    },
+    {
+      "id": "pgeo-cbc3",
+      "codigo": "CBC3",
+      "nombre": "Análisis Matemático A",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC"
+    },
+    {
+      "id": "pgeo-cbc4",
+      "codigo": "CBC4",
+      "nombre": "Álgebra",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC"
+    },
+    {
+      "id": "pgeo-cbc5",
+      "codigo": "CBC5",
+      "nombre": "Física",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC"
+    },
+    {
+      "id": "pgeo-cbc6",
+      "codigo": "CBC6",
+      "nombre": "Química",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC"
+    },
+    {
+      "id": "pgeo-b1",
+      "codigo": "B1",
+      "nombre": "Análisis Matemático I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico"
+    },
+    {
+      "id": "pgeo-b2",
+      "codigo": "B2",
+      "nombre": "Química General e Inorgánica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico"
+    },
+    {
+      "id": "pgeo-b3",
+      "codigo": "B3",
+      "nombre": "Física I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico"
+    },
+    {
+      "id": "pgeo-b4",
+      "codigo": "B4",
+      "nombre": "Introducción a la Geología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico"
+    },
+    {
+      "id": "pgeo-b5",
+      "codigo": "B5",
+      "nombre": "Taller de Informática",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico"
+    },
+    {
+      "id": "pgeo-b6",
+      "codigo": "B6",
+      "nombre": "Física II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico"
+    },
+    {
+      "id": "pgeo-b7",
+      "codigo": "B7",
+      "nombre": "Mineralogía",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico"
+    },
+    {
+      "id": "pgeo-b8",
+      "codigo": "B8",
+      "nombre": "Geoestadística",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico"
+    },
+    {
+      "id": "pgeo-b9",
+      "codigo": "B9",
+      "nombre": "Petrografía",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico"
+    },
+    {
+      "id": "pgeo-b10",
+      "codigo": "B10",
+      "nombre": "Sedimentología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico"
+    },
+    {
+      "id": "pgeo-b11",
+      "codigo": "B11",
+      "nombre": "Geoquímica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico"
+    },
+    {
+      "id": "pgeo-b12",
+      "codigo": "B12",
+      "nombre": "Geología Estructural",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico"
+    },
+    {
+      "id": "pgeo-b13",
+      "codigo": "B13",
+      "nombre": "Ambientes Sedimentarios",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico"
+    },
+    {
+      "id": "pgeo-b14",
+      "codigo": "B14",
+      "nombre": "Paleontología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico"
+    },
+    {
+      "id": "pgeo-b15",
+      "codigo": "B15",
+      "nombre": "Geomorfología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico"
+    },
+    {
+      "id": "pgeo-b16",
+      "codigo": "B16",
+      "nombre": "Geología Histórica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico"
+    },
+    {
+      "id": "pgeo-b17",
+      "codigo": "B17",
+      "nombre": "Prospección Geofísica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico"
+    },
+    {
+      "id": "pgeo-b18",
+      "codigo": "B18",
+      "nombre": "Geología de Yacimientos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico"
+    },
+    {
+      "id": "pgeo-b19",
+      "codigo": "B19",
+      "nombre": "Geotectónica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico"
+    },
+    {
+      "id": "pgeo-b20",
+      "codigo": "B20",
+      "nombre": "Geología Regional",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico"
+    },
+    {
+      "id": "pgeo-b21",
+      "codigo": "B21",
+      "nombre": "Levantamiento Geológico",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Básico"
+    },
+    {
+      "id": "pgeo-p1",
+      "codigo": "P1",
+      "nombre": "Problemática Educativa",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Bloque de Formación Pedagógica"
+    },
+    {
+      "id": "pgeo-p2",
+      "codigo": "P2",
+      "nombre": "Didáctica General",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Bloque de Formación Pedagógica"
+    },
+    {
+      "id": "pgeo-p3",
+      "codigo": "P3",
+      "nombre": "Didáctica Especial y Práctica de la Enseñanza I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Bloque de Formación Pedagógica"
+    },
+    {
+      "id": "pgeo-p4",
+      "codigo": "P4",
+      "nombre": "Didáctica Especial y Práctica de la Enseñanza II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Bloque de Formación Pedagógica"
+    },
+    {
+      "id": "pgeo-p5",
+      "codigo": "P5",
+      "nombre": "Psicología y Aprendizaje",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Bloque de Formación Pedagógica"
+    },
+    {
+      "id": "pgeo-p6",
+      "codigo": "P6",
+      "nombre": "Historia de la Ciencia",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Bloque de Formación Pedagógica"
+    },
+    {
+      "id": "pgeo-p7",
+      "codigo": "P7",
+      "nombre": "Informática Educativa",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Bloque de Formación Pedagógica"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "facultad": "Facultad de Ciencias Sociales",
+  "facultadSigla": "FSOC",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "id": "fsoc-prof-sociologia-1988",
+  "carrera": "Profesorado de Enseñanza Secundaria, Normal y Especial en Sociología",
+  "planNombre": "Plan de Estudios 1988 (Res. CS 2282/88)",
+  "anioPlan": 1988,
+  "fuenteOficial": "https://sociologia.sociales.uba.ar/profesorado/",
+  "notasPlan": "Trayecto optativo para Licenciados en Sociología (FSOC-UBA). Requiere aprobar la Licenciatura en Sociología más las tres asignaturas específicas: Pedagogía, Didáctica o Coordinación de Grupos de Aprendizaje (Cód. 268) y Práctica de la Enseñanza (Cód. 269, correlativa de Pedagogía y Didáctica).",
+  "materias": [
+    {
+      "id": "psoc-lic",
+      "codigo": "LIC-SOC",
+      "nombre": "Licenciatura en Sociología (FSOC-UBA)",
+      "tramo": "carrera",
+      "ciclo": "Licenciatura en Sociología (requisito de grado)",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "descripcion": "Según Res. CS 2282/88, para aspirar al título de Profesor/a en Sociología es requisito haber obtenido la Licenciatura en Sociología de la UBA."
+    },
+    {
+      "id": "psoc-ped",
+      "codigo": "PED",
+      "nombre": "Pedagogía",
+      "tramo": "carrera",
+      "ciclo": "Ciclo del Profesorado en Sociología",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "psoc-lic",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "psoc-lic",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "psoc-268",
+      "codigo": "268",
+      "nombre": "Didáctica o Coordinación de Grupos de Aprendizaje",
+      "tramo": "carrera",
+      "ciclo": "Ciclo del Profesorado en Sociología",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "psoc-lic",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "psoc-lic",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "psoc-269",
+      "codigo": "269",
+      "nombre": "Práctica de la Enseñanza",
+      "tramo": "carrera",
+      "ciclo": "Ciclo del Profesorado en Sociología",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "psoc-lic",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psoc-ped",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psoc-268",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "psoc-lic",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psoc-ped",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "psoc-268",
+          "condicion": "aprobada"
+        }
+      ]
+    }
+  ]
+}

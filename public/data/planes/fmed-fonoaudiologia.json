@@ -1,0 +1,1515 @@
+{
+  "schemaVersion": 1,
+  "id": "fmed-fonoaudiologia",
+  "facultad": "Facultad de Medicina",
+  "facultadSigla": "FMED",
+  "carrera": "Licenciatura en Fonoaudiología",
+  "planNombre": "Plan vigente",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "fono-01",
+      "codigo": "01",
+      "nombre": "Sociedad y Estado",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1
+    },
+    {
+      "id": "fono-02",
+      "codigo": "02",
+      "nombre": "Pensamiento Científico",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1
+    },
+    {
+      "id": "fono-03",
+      "codigo": "03",
+      "nombre": "Física",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1
+    },
+    {
+      "id": "fono-04",
+      "codigo": "04",
+      "nombre": "Biología",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1
+    },
+    {
+      "id": "fono-05",
+      "codigo": "05",
+      "nombre": "Química",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1
+    },
+    {
+      "id": "fono-06",
+      "codigo": "06",
+      "nombre": "Matemática",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1
+    },
+    {
+      "id": "fono-07",
+      "codigo": "07",
+      "nombre": "Introducción a la Fonoaudiología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "fono-08",
+      "codigo": "08",
+      "nombre": "Anatomía",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "fono-09",
+      "codigo": "09",
+      "nombre": "Biología Celular, Histología, Embriología y Genética",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "fono-10",
+      "codigo": "10",
+      "nombre": "Física Acústica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "fono-11",
+      "codigo": "11",
+      "nombre": "Lingüística I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "fono-12",
+      "codigo": "12",
+      "nombre": "Psicología I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "fono-13",
+      "codigo": "13",
+      "nombre": "Fisiología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-08",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-09",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-10",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 2° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "fono-14",
+      "codigo": "14",
+      "nombre": "Neurología y Neurofisiología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-08",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-09",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-13",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 2° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "fono-15",
+      "codigo": "15",
+      "nombre": "Fisiopatología y Clínica de la Voz",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-07",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-08",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-09",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-10",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-13",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 2° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "fono-16",
+      "codigo": "16",
+      "nombre": "Fisiopatología y Clínica de la Audición",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-07",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-08",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-09",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-10",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-13",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 2° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "fono-17",
+      "codigo": "17",
+      "nombre": "Lingüística II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-11",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-11",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 2° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "fono-18",
+      "codigo": "18",
+      "nombre": "Psicología II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-07",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-12",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-12",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 2° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "fono-19",
+      "codigo": "19",
+      "nombre": "Adquisición de la Lengua Materna y el Lenguaje",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-14",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-17",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-08",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-17",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · anual",
+      "anioSugerido": 3,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "fono-20",
+      "codigo": "20",
+      "nombre": "Audiología Funcional",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-14",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-16",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-10",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-16",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · anual",
+      "anioSugerido": 3,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "fono-21",
+      "codigo": "21",
+      "nombre": "Neurodesarrollo",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-14",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-09",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-14",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · 1° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "fono-22",
+      "codigo": "22",
+      "nombre": "Psicología III",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-18",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-12",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-18",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · 1° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "fono-23",
+      "codigo": "23",
+      "nombre": "Metodología de la Investigación y Estadística I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-12",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-07",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-12",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · 1° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "fono-24",
+      "codigo": "24",
+      "nombre": "Psicomotricidad y Fonoaudiología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-21",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-18",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-21",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · 2° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "fono-25",
+      "codigo": "25",
+      "nombre": "Educación Vocal",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-15",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-16",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-18",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-11",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-18",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · 2° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "fono-26",
+      "codigo": "26",
+      "nombre": "Epistemología Genética",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-21",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-22",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-18",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · 2° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "fono-27",
+      "codigo": "27",
+      "nombre": "Seminario 3er. Año",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "3° año · 2° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2,
+      "descripcion": "Requiere cursar 2 materias de 3° año."
+    },
+    {
+      "id": "fono-28",
+      "codigo": "28",
+      "nombre": "Terapéutica Vocal",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-24",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-25",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-22",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-25",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "4° año · anual",
+      "anioSugerido": 4,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "fono-29",
+      "codigo": "29",
+      "nombre": "Atención Primaria de la Salud",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-21",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-23",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-16",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-23",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "4° año · 1° cuatrimestre",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "fono-30",
+      "codigo": "30",
+      "nombre": "Patología del Lenguaje I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-19",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-21",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-24",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-16",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-19",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-24",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "4° año · 1° cuatrimestre",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "fono-31",
+      "codigo": "31",
+      "nombre": "Audiología y Equilibrio",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-20",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-24",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-21",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-20",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-24",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "4° año · 1° cuatrimestre",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "fono-32",
+      "codigo": "32",
+      "nombre": "Audiología Infantil",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-20",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-24",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-25",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-26",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-22",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-20",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-26",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "4° año · 1° cuatrimestre",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "fono-33",
+      "codigo": "33",
+      "nombre": "Metodología de la Investigación y Estadística II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-25",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-29",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-23",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-30",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-29",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "4° año · 2° cuatrimestre",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "fono-34",
+      "codigo": "34",
+      "nombre": "Terapéutica del Lenguaje I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-30",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-32",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-19",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-20",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-23",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-30",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-32",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "4° año · 2° cuatrimestre",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "fono-35",
+      "codigo": "35",
+      "nombre": "Terapéutica Audiológica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-29",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-31",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-32",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-23",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-24",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-29",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-31",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-32",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "4° año · 2° cuatrimestre",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "fono-36",
+      "codigo": "36",
+      "nombre": "Seminario 4to. Año",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "4° año · 2° cuatrimestre",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 2,
+      "descripcion": "Requiere cursar 2 materias de 4° año."
+    },
+    {
+      "id": "fono-37",
+      "codigo": "37",
+      "nombre": "Deontología y Ejercicio Profesional",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-28",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-33",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-34",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-35",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-29",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-28",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-33",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-34",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-35",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° año · 1° cuatrimestre",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "fono-38",
+      "codigo": "38",
+      "nombre": "Sanitarismo",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-28",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-33",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-34",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-35",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-29",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-28",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-33",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-34",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-35",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° año · 1° cuatrimestre",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "fono-39",
+      "codigo": "39",
+      "nombre": "Bioinformática y Rehabilitación Computacional",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-28",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-33",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-34",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-35",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-26",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-30",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-28",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-33",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-34",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-35",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° año · 1° cuatrimestre",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "fono-40",
+      "codigo": "40",
+      "nombre": "Odontoestomatología y Fonoaudiología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-28",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-30",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-34",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-35",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-25",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-28",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-30",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-34",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-35",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° año · 1° cuatrimestre",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "fono-41",
+      "codigo": "41",
+      "nombre": "Patología del Lenguaje II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-28",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-34",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-35",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-30",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-31",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-28",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-34",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-35",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° año · 1° cuatrimestre",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "fono-42",
+      "codigo": "42",
+      "nombre": "Seminario 5to. Año",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-28",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-33",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-34",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-35",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-28",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-33",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-34",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-35",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° año · 1° cuatrimestre",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "fono-43",
+      "codigo": "43",
+      "nombre": "Fonoaudiología Preventiva",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-37",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-38",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-40",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-29",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-37",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-38",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-40",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° año · 2° cuatrimestre",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "fono-44",
+      "codigo": "44",
+      "nombre": "Terapéutica del Lenguaje II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-33",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-39",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-41",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-28",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-24",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "fono-33",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-39",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-41",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° año · 2° cuatrimestre",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "fono-45",
+      "codigo": "45",
+      "nombre": "Capacitación Práctica Asistencial Hospitalaria",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "fono-37",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-38",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-39",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-40",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-41",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "fono-28",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-33",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-34",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "fono-35",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "5° año · 2° cuatrimestre",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "fono-46",
+      "codigo": "46",
+      "nombre": "Idioma",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "Optativa · anual",
+      "descripcion": "Asignatura optativa anual."
+    }
+  ],
+  "fuenteOficial": "Cuadro oficial de correlatividades FMED – Licenciatura en Fonoaudiología."
+}

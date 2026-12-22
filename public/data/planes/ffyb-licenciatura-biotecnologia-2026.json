@@ -1,0 +1,1455 @@
+{
+  "schemaVersion": 1,
+  "id": "ffyb-licenciatura-biotecnologia-2026",
+  "facultad": "Facultad de Farmacia y Bioquímica",
+  "facultadSigla": "FFyB",
+  "carrera": "Licenciatura en Biotecnología",
+  "planNombre": "Plan 2026 (interfacultad FFyB / FAUBA / FCEN / FCV)",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "bt26-01",
+      "codigo": "01",
+      "nombre": "Matemática (61)",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° cuatrimestre (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 144
+    },
+    {
+      "id": "bt26-02",
+      "codigo": "02",
+      "nombre": "Química (5)",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° cuatrimestre (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "bt26-03",
+      "codigo": "03",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado (24)",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° cuatrimestre (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "bt26-04",
+      "codigo": "04",
+      "nombre": "Biología e Introducción a la Biología Celular (54)",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "2° cuatrimestre (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "bt26-05",
+      "codigo": "05",
+      "nombre": "Física e Introducción a la Biofísica (53)",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "2° cuatrimestre (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "bt26-06",
+      "codigo": "06",
+      "nombre": "Introducción al Pensamiento Científico (40)",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "2° cuatrimestre (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "bt26-07",
+      "codigo": "07",
+      "nombre": "Química General e Inorgánica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 126
+    },
+    {
+      "id": "bt26-08",
+      "codigo": "08",
+      "nombre": "Matemática",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 98
+    },
+    {
+      "id": "bt26-09",
+      "codigo": "09",
+      "nombre": "Biología Celular y Molecular",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 112
+    },
+    {
+      "id": "bt26-10",
+      "codigo": "10",
+      "nombre": "Física",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-08",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-08",
+          "condicion": "regular"
+        }
+      ],
+      "ciclo": "4° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 112
+    },
+    {
+      "id": "bt26-11",
+      "codigo": "11",
+      "nombre": "Introducción a la Biotecnología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "4° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 56,
+      "descripcion": "Bimestral."
+    },
+    {
+      "id": "bt26-12",
+      "codigo": "12",
+      "nombre": "Química Orgánica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-07",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-07",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "4° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 126
+    },
+    {
+      "id": "bt26-13",
+      "codigo": "13",
+      "nombre": "Ecología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "4° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 56
+    },
+    {
+      "id": "bt26-14",
+      "codigo": "14",
+      "nombre": "Química Analítica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-08",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-08",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 84
+    },
+    {
+      "id": "bt26-15",
+      "codigo": "15",
+      "nombre": "Química Biológica I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-12",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-12",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 112
+    },
+    {
+      "id": "bt26-16",
+      "codigo": "16",
+      "nombre": "Microbiología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-12",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-13",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-13",
+          "condicion": "regular"
+        }
+      ],
+      "ciclo": "5° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 84
+    },
+    {
+      "id": "bt26-17",
+      "codigo": "17",
+      "nombre": "Genética Molecular",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-13",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-13",
+          "condicion": "regular"
+        }
+      ],
+      "ciclo": "5° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 70
+    },
+    {
+      "id": "bt26-18",
+      "codigo": "18",
+      "nombre": "Fisicoquímica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-10",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-10",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "6° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 112
+    },
+    {
+      "id": "bt26-19",
+      "codigo": "19",
+      "nombre": "Química Analítica Instrumental",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-14",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-14",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "6° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 112
+    },
+    {
+      "id": "bt26-20",
+      "codigo": "20",
+      "nombre": "Biotecnología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-16",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-17",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-17",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "6° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 49,
+      "descripcion": "Bimestral."
+    },
+    {
+      "id": "bt26-21",
+      "codigo": "21",
+      "nombre": "Fisiología Vegetal",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-15",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-15",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "6° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 70
+    },
+    {
+      "id": "bt26-22",
+      "codigo": "22",
+      "nombre": "Química Biológica II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-15",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-15",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "7° cuatrimestre",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 70
+    },
+    {
+      "id": "bt26-23",
+      "codigo": "23",
+      "nombre": "Ingeniería Genética",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-16",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-17",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-17",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "7° cuatrimestre",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 98
+    },
+    {
+      "id": "bt26-24",
+      "codigo": "24",
+      "nombre": "Microbiología Industrial",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-16",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-16",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "7° cuatrimestre",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 56
+    },
+    {
+      "id": "bt26-25",
+      "codigo": "25",
+      "nombre": "Fisiología Animal",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-15",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-15",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "7° cuatrimestre",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 70
+    },
+    {
+      "id": "bt26-26",
+      "codigo": "26",
+      "nombre": "Bioinformática Aplicada a la Biotecnología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-17",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-17",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "7° cuatrimestre",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 42,
+      "descripcion": "Bimestral."
+    },
+    {
+      "id": "bt26-27",
+      "codigo": "27",
+      "nombre": "Inmunología Básica y Técnicas Inmunológicas",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-22",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-25",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-25",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "8° cuatrimestre",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 84
+    },
+    {
+      "id": "bt26-28",
+      "codigo": "28",
+      "nombre": "Gestión de Calidad en Biotecnología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-19",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-19",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "8° cuatrimestre",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 84
+    },
+    {
+      "id": "bt26-29",
+      "codigo": "29",
+      "nombre": "Nanobiotecnología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-20",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-20",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "8° cuatrimestre",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 49
+    },
+    {
+      "id": "bt26-30",
+      "codigo": "30",
+      "nombre": "Desarrollo Emprendedor",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-20",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-20",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "8° cuatrimestre",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 42
+    },
+    {
+      "id": "bt26-31",
+      "codigo": "31",
+      "nombre": "Legislación en Biotecnología y Bioética",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-20",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-20",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "8° cuatrimestre",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 49,
+      "descripcion": "Bimestral."
+    },
+    {
+      "id": "bt26-32",
+      "codigo": "32",
+      "nombre": "Inglés",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Flexibles",
+      "cargaHorariaTotal": 42,
+      "descripcion": "TP antes del 7° cuatrimestre; Final antes del 9° cuatrimestre."
+    },
+    {
+      "id": "bt26-33",
+      "codigo": "33",
+      "nombre": "Bioestadística",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-08",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-08",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Flexibles",
+      "cargaHorariaTotal": 56,
+      "descripcion": "TP antes del 7° cuatrimestre; Final antes del 9° cuatrimestre."
+    },
+    {
+      "id": "bt26-34",
+      "codigo": "34",
+      "nombre": "Tesis de Grado o Práctica Profesional",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-01",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-02",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-03",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-04",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-05",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-06",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-07",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-08",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-09",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-10",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-12",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-14",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-15",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-16",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-17",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-18",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-19",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-20",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-21",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-22",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-23",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-24",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-25",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-26",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-27",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-28",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-29",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-30",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-31",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Flexibles",
+      "cargaHorariaTotal": 300,
+      "descripcion": "Requiere TP de todas las materias hasta 8° cuatrimestre inclusive."
+    },
+    {
+      "id": "bt26-35h",
+      "codigo": "35H",
+      "nombre": "Procesos de Biotecnología",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-20",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-23",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-24",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-20",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-23",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-24",
+          "condicion": "regular"
+        }
+      ],
+      "ciclo": "9° cuatrimestre · Orientación Salud Humana (FFyB)",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 112
+    },
+    {
+      "id": "bt26-36h",
+      "codigo": "36H",
+      "nombre": "Fisiopatología Humana",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-25",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-25",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "9° cuatrimestre · Orientación Salud Humana (FFyB)",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 84
+    },
+    {
+      "id": "bt26-37h",
+      "codigo": "37H",
+      "nombre": "Aspectos Farmacológicos de la Terapia Biológica",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-27",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-29",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-27",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-29",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "9° cuatrimestre · Orientación Salud Humana (FFyB)",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 56
+    },
+    {
+      "id": "bt26-38h",
+      "codigo": "38H",
+      "nombre": "Avances en Biotecnología Aplicada a la Salud Humana",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-20",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-23",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-24",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-20",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-23",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-24",
+          "condicion": "regular"
+        }
+      ],
+      "ciclo": "9° cuatrimestre · Orientación Salud Humana (FFyB)",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 98
+    },
+    {
+      "id": "bt26-35a",
+      "codigo": "35A",
+      "nombre": "Biotecnología de la Reproducción y Criopreservación de Gametas y Embriones",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-20",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-25",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-20",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-25",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "9° cuatrimestre · Orientación Animal (FCV)",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 98
+    },
+    {
+      "id": "bt26-36a",
+      "codigo": "36A",
+      "nombre": "Técnicas de Diagnóstico Molecular",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-25",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-25",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "9° cuatrimestre · Orientación Animal (FCV)",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 84
+    },
+    {
+      "id": "bt26-37a",
+      "codigo": "37A",
+      "nombre": "Aspectos Farmacológicos e Inmunológicos de la Terapia Biotecnológica",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-27",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-27",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "9° cuatrimestre · Orientación Animal (FCV)",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 84
+    },
+    {
+      "id": "bt26-38a",
+      "codigo": "38A",
+      "nombre": "Biotecnología Aplicada a la Producción Animal",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-20",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-23",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-24",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-20",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-23",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "bt26-24",
+          "condicion": "regular"
+        }
+      ],
+      "ciclo": "9° cuatrimestre · Orientación Animal (FCV)",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 84
+    },
+    {
+      "id": "bt26-35v",
+      "codigo": "35V",
+      "nombre": "Producción Vegetal",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-21",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-21",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "9° cuatrimestre · Orientación Vegetal (FAUBA)",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 56,
+      "descripcion": "Bimestral."
+    },
+    {
+      "id": "bt26-36v",
+      "codigo": "36V",
+      "nombre": "Microbiología Agrícola y Ambiental",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-24",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-24",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "9° cuatrimestre · Orientación Vegetal (FAUBA)",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 56,
+      "descripcion": "Bimestral."
+    },
+    {
+      "id": "bt26-37v",
+      "codigo": "37V",
+      "nombre": "Bioinsumos Microbianos Aplicados a la Producción Vegetal",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-36v",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-36v",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "9° cuatrimestre · Orientación Vegetal (FAUBA)",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 56,
+      "descripcion": "Bimestral."
+    },
+    {
+      "id": "bt26-38v",
+      "codigo": "38V",
+      "nombre": "Mejoramiento Genético Vegetal",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-23",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-23",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "9° cuatrimestre · Orientación Vegetal (FAUBA)",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 98
+    },
+    {
+      "id": "bt26-39v",
+      "codigo": "39V",
+      "nombre": "Biotecnología Agrícola",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-23",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-23",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "9° cuatrimestre · Orientación Vegetal (FAUBA)",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 84
+    },
+    {
+      "id": "bt26-35d",
+      "codigo": "35D",
+      "nombre": "Desarrollo Sostenible",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "bt26-23",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-24",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "bt26-23",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "bt26-24",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "9° cuatrimestre · Orientación Desarrollo Sostenible (FCEN)",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 32,
+      "descripcion": "Bimestral. Completar 350 h totales de la orientación con electivas/optativas ofrecidas por FCEN (Biotecnología microbiana ambiental, Economía circular, Biotecnología Vegetal, Botánica económica, Genómica aplicada, Ingeniería genética avanzada, Fisiología animal comparada, Intro. a la bioinformática molecular, etc.)."
+    }
+  ],
+  "anioPlan": 2026,
+  "fuenteOficial": "EX-2026-05162901--UBA-DME#SSA_FFYB; ACS-2026-453-E-UBA-SG#REC (25/11/2026).",
+  "notasPlan": "Carrera compartida entre FAUBA, FCEN, FCV y FFyB. Carga horaria total: 3382 h (4 años y medio / 9 cuatrimestres). En 9° cuatrimestre se elige una orientación (350 h). Título intermedio: Bachiller Universitario en Biotecnología (1752 h).",
+  "requisitosComplementarios": {
+    "idiomas": [
+      {
+        "id": "bt26-ing",
+        "idioma": "Inglés",
+        "nivelExigido": "Asignatura 32 (42 h)",
+        "descripcion": "TP antes del 7° cuatrimestre y final antes del 9° cuatrimestre."
+      }
+    ],
+    "otrosRequisitos": [
+      {
+        "id": "bt26-act",
+        "tipo": "otro",
+        "nombre": "Actividades complementarias de intro. al rol profesional y científico",
+        "descripcion": "3 actividades (9 h) entre 3° y 6° cuatrimestre.",
+        "valorObjetivo": 9,
+        "unidad": "horas"
+      },
+      {
+        "id": "bt26-pse",
+        "tipo": "practica",
+        "nombre": "Práctica Social Educativa",
+        "descripcion": "42 h a partir del 7° cuatrimestre.",
+        "valorObjetivo": 42,
+        "unidad": "horas"
+      },
+      {
+        "id": "bt26-intermedio",
+        "tipo": "otro",
+        "nombre": "Título intermedio: Bachiller Universitario en Biotecnología",
+        "descripcion": "1752 h."
+      }
+    ]
+  }
+}

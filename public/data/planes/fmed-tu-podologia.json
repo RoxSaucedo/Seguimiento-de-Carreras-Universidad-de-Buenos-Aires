@@ -1,0 +1,1250 @@
+{
+  "schemaVersion": 1,
+  "id": "fmed-tu-podologia",
+  "facultad": "Facultad de Medicina",
+  "facultadSigla": "FMED",
+  "carrera": "Tecnicatura Universitaria en Podología",
+  "planNombre": "Plan vigente",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "podo-cbc1",
+      "codigo": "CBC1",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 72
+    },
+    {
+      "id": "podo-cbc2",
+      "codigo": "CBC2",
+      "nombre": "Filosofía",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 72
+    },
+    {
+      "id": "podo-cbc3",
+      "codigo": "CBC3",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 72
+    },
+    {
+      "id": "podo-03",
+      "codigo": "03",
+      "nombre": "Biología, Histología y Embriología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año · anual",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 120,
+      "descripcion": "Anual (70 T + 50 P). Requiere inscripción al CBC."
+    },
+    {
+      "id": "podo-04",
+      "codigo": "04",
+      "nombre": "Introducción a la Terapéutica Podológica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año · anual",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 120,
+      "descripcion": "Anual (50 T + 70 P). Requiere inscripción al CBC."
+    },
+    {
+      "id": "podo-05",
+      "codigo": "05",
+      "nombre": "Anatomía",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 1° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "podo-06",
+      "codigo": "06",
+      "nombre": "Historia de la Podología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 1° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 48
+    },
+    {
+      "id": "podo-07",
+      "codigo": "07",
+      "nombre": "Psicología General y Aplicada",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 1° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 60
+    },
+    {
+      "id": "podo-08",
+      "codigo": "08",
+      "nombre": "Físico-Química",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 1° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 48
+    },
+    {
+      "id": "podo-09",
+      "codigo": "09",
+      "nombre": "Onicología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "podo-05",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "podo-05",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "1° año · 2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 60
+    },
+    {
+      "id": "podo-10",
+      "codigo": "10",
+      "nombre": "Primeros Auxilios",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "podo-05",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "podo-05",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "1° año · 2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 50
+    },
+    {
+      "id": "podo-11",
+      "codigo": "11",
+      "nombre": "Fisiología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "podo-05",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "podo-05",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "1° año · 2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 50
+    },
+    {
+      "id": "podo-12",
+      "codigo": "12",
+      "nombre": "Patología Médica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "podo-05",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "podo-05",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "1° año · 2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 40
+    },
+    {
+      "id": "podo-13",
+      "codigo": "13",
+      "nombre": "Terapéutica Podológica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "podo-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-03",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "podo-04",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "podo-09",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "podo-11",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "podo-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-11",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · anual",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 140,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "podo-14",
+      "codigo": "14",
+      "nombre": "Patología Podológica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "podo-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-08",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "podo-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "podo-12",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "podo-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-12",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · anual",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 180,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "podo-15",
+      "codigo": "15",
+      "nombre": "Ortopodología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "podo-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-09",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "podo-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "podo-12",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "podo-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-12",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · anual",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 128,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "podo-16",
+      "codigo": "16",
+      "nombre": "Biomecánica del Miembro Inferior",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "podo-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-11",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "podo-11",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 60
+    },
+    {
+      "id": "podo-17",
+      "codigo": "17",
+      "nombre": "Microbiología y Parasitología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "podo-03",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "podo-03",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 48
+    },
+    {
+      "id": "podo-18",
+      "codigo": "18",
+      "nombre": "Semiología Podológica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "podo-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-03",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 48
+    },
+    {
+      "id": "podo-19",
+      "codigo": "19",
+      "nombre": "Estudio Funcional Podológico en Patologías Ortopédicas y Traumatológicas",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "podo-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "podo-12",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "podo-18",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "podo-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-12",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 2° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 48
+    },
+    {
+      "id": "podo-20",
+      "codigo": "20",
+      "nombre": "Dermatología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "podo-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-03",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "podo-17",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "podo-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-17",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° año · 2° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "podo-21",
+      "codigo": "21",
+      "nombre": "Capacitación Profesional",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "podo-cbc1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-cbc3",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "podo-14",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "podo-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-19",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-20",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · anual",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 380,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "podo-22",
+      "codigo": "22",
+      "nombre": "Farmacología General y Aplicada en Podología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "podo-cbc1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-cbc3",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-18",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "podo-20",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "podo-20",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · 1° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 40
+    },
+    {
+      "id": "podo-23",
+      "codigo": "23",
+      "nombre": "Podología Legal y Deontología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "podo-cbc1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-cbc3",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-14",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "podo-14",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · 1° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 40
+    },
+    {
+      "id": "podo-24",
+      "codigo": "24",
+      "nombre": "Podología Técnica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "podo-cbc1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-cbc3",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "podo-15",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "podo-19",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "podo-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-19",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · 1° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 60
+    },
+    {
+      "id": "podo-25",
+      "codigo": "25",
+      "nombre": "Podología Física",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "podo-cbc1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-cbc3",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "podo-14",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "podo-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-19",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · 2° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 92
+    },
+    {
+      "id": "podo-26",
+      "codigo": "26",
+      "nombre": "Ortoprotésica Podológica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "podo-cbc1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-cbc3",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "podo-15",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "podo-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-19",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · 2° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 80
+    },
+    {
+      "id": "podo-27",
+      "codigo": "27",
+      "nombre": "Estudio Funcional Podológico en Patologías Neurológicas",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "podo-cbc1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-cbc3",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-19",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "podo-19",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · 2° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 48
+    },
+    {
+      "id": "podo-28",
+      "codigo": "28",
+      "nombre": "Bioética",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "podo-cbc1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-cbc3",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-12",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "podo-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "podo-14",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año · 2° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 32
+    },
+    {
+      "id": "podo-e1",
+      "codigo": "E1",
+      "nombre": "Inglés Técnico",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 36
+    },
+    {
+      "id": "podo-e2",
+      "codigo": "E2",
+      "nombre": "Portugués Técnico",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 36
+    },
+    {
+      "id": "podo-e3",
+      "codigo": "E3",
+      "nombre": "Introducción a la Informática",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 36
+    },
+    {
+      "id": "podo-e4",
+      "codigo": "E4",
+      "nombre": "Reflexología Podológica",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 36,
+      "descripcion": "Cursable a partir de 2° año."
+    },
+    {
+      "id": "podo-e5",
+      "codigo": "E5",
+      "nombre": "Organización Hospitalaria y Centros de Atención Podológica",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 36,
+      "descripcion": "Cursable a partir de 2° año."
+    }
+  ],
+  "fuenteOficial": "Plan de estudios y régimen de correlatividades oficial FMED (podo_plan.pdf).",
+  "notasPlan": "Carga horaria total: 2400 h (1356 h teóricas + 1044 h prácticas), incluyendo 3 electivas (108 h). Para inscribirse a 3° año se exige aprobar todo 1° año + IPC e ICSE.",
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 3,
+      "descripcion": "Aprobar 3 asignaturas electivas (108 h totales)."
+    }
+  }
+}

@@ -1,0 +1,396 @@
+{
+  "schemaVersion": 1,
+  "id": "fcen-paleontologia-2001",
+  "facultad": "Facultad de Ciencias Exactas y Naturales",
+  "facultadSigla": "FCEN",
+  "carrera": "Licenciatura en Paleontología",
+  "planNombre": "Plan 2001 (parcial)",
+  "anioPlan": 2001,
+  "esEjemplo": false,
+  "fuenteOficial": "Plan de estudios 2001 — Licenciatura en Paleontología, FCEN-UBA.",
+  "ultimaActualizacion": "2026-12-16",
+  "notasPlan": "Carga parcial verificada: 6 materias del CBC + 20 asignaturas obligatorias verificadas con sus correlatividades de cursada + Tesis de Licenciatura. No se incluyen cargas horarias.",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "pal-cbc1",
+      "codigo": "CBC1",
+      "nombre": "Análisis Matemático A",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC"
+    },
+    {
+      "id": "pal-cbc2",
+      "codigo": "CBC2",
+      "nombre": "Biología",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC"
+    },
+    {
+      "id": "pal-cbc3",
+      "codigo": "CBC3",
+      "nombre": "Física",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC"
+    },
+    {
+      "id": "pal-cbc4",
+      "codigo": "CBC4",
+      "nombre": "Química",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC"
+    },
+    {
+      "id": "pal-cbc5",
+      "codigo": "CBC5",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC"
+    },
+    {
+      "id": "pal-cbc6",
+      "codigo": "CBC6",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC"
+    },
+    {
+      "id": "pal-gg",
+      "codigo": "P1",
+      "nombre": "Geología General",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pal-ba",
+      "codigo": "P2",
+      "nombre": "Biodiversidad Animal",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pal-bv",
+      "codigo": "P3",
+      "nombre": "Biodiversidad de Vegetales",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pal-icao",
+      "codigo": "P4",
+      "nombre": "Introducción a las Ciencias de la Atmósfera y los Océanos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pal-ibm",
+      "codigo": "P5",
+      "nombre": "Introducción a la Biología Molecular para Paleontólogos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pal-fp",
+      "codigo": "P6",
+      "nombre": "Física para Paleontólogos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pal-qgi",
+      "codigo": "P7",
+      "nombre": "Química General e Inorgánica para Paleontólogos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pal-pal",
+      "codigo": "P8",
+      "nombre": "Paleontología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "correlativasCursar": [
+        "pal-ba",
+        "pal-bv",
+        "pal-gg"
+      ]
+    },
+    {
+      "id": "pal-bio",
+      "codigo": "P9",
+      "nombre": "Biometría",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "correlativasCursar": [
+        "pal-ba",
+        "pal-bv"
+      ]
+    },
+    {
+      "id": "pal-fse",
+      "codigo": "P10",
+      "nombre": "Fundamentos de Sedimentología y Estratigrafía",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "correlativasCursar": [
+        "pal-gg"
+      ]
+    },
+    {
+      "id": "pal-pbot",
+      "codigo": "P11",
+      "nombre": "Paleobotánica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "correlativasCursar": [
+        "pal-pal"
+      ]
+    },
+    {
+      "id": "pal-qo",
+      "codigo": "P12",
+      "nombre": "Química Orgánica para Paleontólogos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "correlativasCursar": [
+        "pal-qgi"
+      ]
+    },
+    {
+      "id": "pal-amb",
+      "codigo": "P13",
+      "nombre": "Ambientes Sedimentarios",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "correlativasCursar": [
+        "pal-fse"
+      ]
+    },
+    {
+      "id": "pal-pinv",
+      "codigo": "P14",
+      "nombre": "Paleontología de Invertebrados",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "correlativasCursar": [
+        "pal-pal"
+      ]
+    },
+    {
+      "id": "pal-gen",
+      "codigo": "P15",
+      "nombre": "Genética General",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "correlativasCursar": [
+        "pal-ibm",
+        "pal-qo"
+      ]
+    },
+    {
+      "id": "pal-vert",
+      "codigo": "P16",
+      "nombre": "Vertebrados",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "correlativasCursar": [
+        "pal-ba"
+      ]
+    },
+    {
+      "id": "pal-mic",
+      "codigo": "P17",
+      "nombre": "Fundamentos de Micropaleontología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "correlativasCursar": [
+        "pal-pal"
+      ]
+    },
+    {
+      "id": "pal-evo",
+      "codigo": "P18",
+      "nombre": "Evolución para Paleontólogos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "correlativasCursar": [
+        "pal-gen"
+      ]
+    },
+    {
+      "id": "pal-pvert",
+      "codigo": "P19",
+      "nombre": "Paleontología de Vertebrados",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "correlativasCursar": [
+        "pal-pal",
+        "pal-vert"
+      ]
+    },
+    {
+      "id": "pal-bioest",
+      "codigo": "P20",
+      "nombre": "Bioestratigrafía",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "correlativasCursar": [
+        "pal-pal"
+      ]
+    },
+    {
+      "id": "pal-tesis",
+      "codigo": "Tesis",
+      "nombre": "Tesis de Licenciatura",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Superior"
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "descripcion": "Asignaturas electivas/optativas según reglamento de la carrera."
+    }
+  }
+}

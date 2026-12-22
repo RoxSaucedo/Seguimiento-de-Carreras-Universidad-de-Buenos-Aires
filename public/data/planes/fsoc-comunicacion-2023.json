@@ -1,0 +1,1950 @@
+{
+  "schemaVersion": 1,
+  "facultad": "Facultad de Ciencias Sociales",
+  "facultadSigla": "FSOC",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "id": "fsoc-comunicacion-2023",
+  "carrera": "Licenciatura en Ciencias de la Comunicación",
+  "planNombre": "Plan de Estudios 2023 (RESCS-2023-504)",
+  "anioPlan": 2023,
+  "fuenteOficial": "https://comunicacion.sociales.uba.ar/wp-content/uploads/sites/16/2023/08/RESCS-2023-504-Plan-de-Estudios-2023.pdf",
+  "notasPlan": "Carga horaria total: 2619 horas (CBC 384 hs + Ciclo Inicial 1245 hs + Ciclo Orientado 990 hs). Tres Ciclos Orientados posibles: Intervención, Producción e Investigación. Incluye Prácticas Pre-Profesionales I y II (integrando PSE), 2 Seminarios Ad Hoc, Taller TIF y Trabajo Integrador Final, más 3 niveles de idioma.",
+  "materias": [
+    {
+      "id": "com-cbc-1",
+      "codigo": "cbc-1",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "com-cbc-2",
+      "codigo": "cbc-2",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "com-cbc-3",
+      "codigo": "cbc-3",
+      "nombre": "Semiología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "com-cbc-4",
+      "codigo": "cbc-4",
+      "nombre": "Sociología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "com-cbc-5",
+      "codigo": "cbc-5",
+      "nombre": "Economía",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "com-cbc-6",
+      "codigo": "cbc-6",
+      "nombre": "Psicología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "com-ci-com-1",
+      "codigo": "CI-C1",
+      "nombre": "Teorías de la Comunicación",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Inicial — Área Comunicacional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "com-ci-com-2",
+      "codigo": "CI-C2",
+      "nombre": "Principales Corrientes del Pensamiento Contemporáneo",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Inicial — Área Comunicacional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "com-ci-com-3",
+      "codigo": "CI-C3",
+      "nombre": "Comunicación y Cultura",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Inicial — Área Comunicacional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "com-ci-com-4",
+      "codigo": "CI-C4",
+      "nombre": "Semiótica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Inicial — Área Comunicacional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "com-ci-com-5",
+      "codigo": "CI-C5",
+      "nombre": "Historia de los Medios",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Inicial — Área Comunicacional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "com-ci-com-6",
+      "codigo": "CI-C6",
+      "nombre": "Derecho a la Comunicación",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Inicial — Área Comunicacional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "com-ci-com-7",
+      "codigo": "CI-C7",
+      "nombre": "La Investigación en Comunicación",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Inicial — Área Comunicacional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "com-ci-com-8",
+      "codigo": "CI-C8",
+      "nombre": "Políticas Públicas de Comunicación",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Inicial — Área Comunicacional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "com-ci-com-9",
+      "codigo": "CI-C9",
+      "nombre": "Semiótica de los Medios",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Inicial — Área Comunicacional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "com-ci-tal-1",
+      "codigo": "CI-T1",
+      "nombre": "Taller de Escritura",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Inicial — Área Práctica Comunicacional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "com-ci-tal-2",
+      "codigo": "CI-T2",
+      "nombre": "Taller de Redacción y Géneros Periodísticos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Inicial — Área Práctica Comunicacional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "com-ci-tal-3",
+      "codigo": "CI-T3",
+      "nombre": "Taller Radial",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Inicial — Área Práctica Comunicacional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "com-ci-tal-4",
+      "codigo": "CI-T4",
+      "nombre": "Taller Audiovisual",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Inicial — Área Práctica Comunicacional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "com-ci-cs-1",
+      "codigo": "CI-CS1",
+      "nombre": "Asignatura de Ciencias Sociales 1 (elegir 3 de 5)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Inicial — Área Ciencias Sociales",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "opciones": [
+        "Metodologías y Técnicas de la Investigación Social",
+        "Historia Social General",
+        "Historia Social Argentina y Latinoamericana",
+        "Economía Política",
+        "Antropología y Comunicación"
+      ]
+    },
+    {
+      "id": "com-ci-cs-2",
+      "codigo": "CI-CS2",
+      "nombre": "Asignatura de Ciencias Sociales 2 (elegir 3 de 5)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Inicial — Área Ciencias Sociales",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "opciones": [
+        "Metodologías y Técnicas de la Investigación Social",
+        "Historia Social General",
+        "Historia Social Argentina y Latinoamericana",
+        "Economía Política",
+        "Antropología y Comunicación"
+      ]
+    },
+    {
+      "id": "com-ci-cs-3",
+      "codigo": "CI-CS3",
+      "nombre": "Asignatura de Ciencias Sociales 3 (elegir 3 de 5)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Inicial — Área Ciencias Sociales",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "opciones": [
+        "Metodologías y Técnicas de la Investigación Social",
+        "Historia Social General",
+        "Historia Social Argentina y Latinoamericana",
+        "Economía Política",
+        "Antropología y Comunicación"
+      ]
+    },
+    {
+      "id": "com-ci-sem-1",
+      "codigo": "CI-S1",
+      "nombre": "Seminario de Problemática del Campo Comunicacional 1 (elegir 2 de 3)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Inicial — Problemática del Campo Comunicacional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 7,
+          "materiaIds": [
+            "com-ci-com-1",
+            "com-ci-com-2",
+            "com-ci-com-3",
+            "com-ci-com-4",
+            "com-ci-com-5",
+            "com-ci-com-6",
+            "com-ci-com-7",
+            "com-ci-com-8",
+            "com-ci-com-9",
+            "com-ci-cs-1",
+            "com-ci-cs-2",
+            "com-ci-cs-3"
+          ],
+          "condicion": "aprobada",
+          "label": "7 materias aprobadas del Ciclo Inicial"
+        },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 1,
+          "materiaIds": [
+            "com-ci-tal-1",
+            "com-ci-tal-2",
+            "com-ci-tal-3",
+            "com-ci-tal-4"
+          ],
+          "condicion": "aprobada",
+          "label": "1 taller aprobado del Ciclo Inicial"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 7,
+          "materiaIds": [
+            "com-ci-com-1",
+            "com-ci-com-2",
+            "com-ci-com-3",
+            "com-ci-com-4",
+            "com-ci-com-5",
+            "com-ci-com-6",
+            "com-ci-com-7",
+            "com-ci-com-8",
+            "com-ci-com-9",
+            "com-ci-cs-1",
+            "com-ci-cs-2",
+            "com-ci-cs-3"
+          ],
+          "condicion": "aprobada",
+          "label": "7 materias aprobadas del Ciclo Inicial"
+        },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 1,
+          "materiaIds": [
+            "com-ci-tal-1",
+            "com-ci-tal-2",
+            "com-ci-tal-3",
+            "com-ci-tal-4"
+          ],
+          "condicion": "aprobada",
+          "label": "1 taller aprobado del Ciclo Inicial"
+        }
+      ],
+      "opciones": [
+        "Cultura Popular y Cultura de Masas",
+        "Técnica, Cultura y Sociedad",
+        "Cuerpo, Imagen y Sentido"
+      ]
+    },
+    {
+      "id": "com-ci-sem-2",
+      "codigo": "CI-S2",
+      "nombre": "Seminario de Problemática del Campo Comunicacional 2 (elegir 2 de 3)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Inicial — Problemática del Campo Comunicacional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 7,
+          "materiaIds": [
+            "com-ci-com-1",
+            "com-ci-com-2",
+            "com-ci-com-3",
+            "com-ci-com-4",
+            "com-ci-com-5",
+            "com-ci-com-6",
+            "com-ci-com-7",
+            "com-ci-com-8",
+            "com-ci-com-9",
+            "com-ci-cs-1",
+            "com-ci-cs-2",
+            "com-ci-cs-3"
+          ],
+          "condicion": "aprobada",
+          "label": "7 materias aprobadas del Ciclo Inicial"
+        },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 1,
+          "materiaIds": [
+            "com-ci-tal-1",
+            "com-ci-tal-2",
+            "com-ci-tal-3",
+            "com-ci-tal-4"
+          ],
+          "condicion": "aprobada",
+          "label": "1 taller aprobado del Ciclo Inicial"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 7,
+          "materiaIds": [
+            "com-ci-com-1",
+            "com-ci-com-2",
+            "com-ci-com-3",
+            "com-ci-com-4",
+            "com-ci-com-5",
+            "com-ci-com-6",
+            "com-ci-com-7",
+            "com-ci-com-8",
+            "com-ci-com-9",
+            "com-ci-cs-1",
+            "com-ci-cs-2",
+            "com-ci-cs-3"
+          ],
+          "condicion": "aprobada",
+          "label": "7 materias aprobadas del Ciclo Inicial"
+        },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 1,
+          "materiaIds": [
+            "com-ci-tal-1",
+            "com-ci-tal-2",
+            "com-ci-tal-3",
+            "com-ci-tal-4"
+          ],
+          "condicion": "aprobada",
+          "label": "1 taller aprobado del Ciclo Inicial"
+        }
+      ],
+      "opciones": [
+        "Cultura Popular y Cultura de Masas",
+        "Técnica, Cultura y Sociedad",
+        "Cuerpo, Imagen y Sentido"
+      ]
+    },
+    {
+      "id": "com-pp1",
+      "codigo": "PP1",
+      "nombre": "Práctica Profesional I (Práctica Pre-Profesional Inicial)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Inicial — Práctica Pre-Profesional",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 45,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "materiaIds": [
+            "com-ci-tal-1",
+            "com-ci-tal-2",
+            "com-ci-tal-3",
+            "com-ci-tal-4"
+          ],
+          "condicion": "aprobada",
+          "label": "2 talleres del Área Práctica Comunicacional aprobados"
+        },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 4,
+          "materiaIds": [
+            "com-ci-com-1",
+            "com-ci-com-2",
+            "com-ci-com-3",
+            "com-ci-com-4",
+            "com-ci-com-5",
+            "com-ci-com-6",
+            "com-ci-com-7",
+            "com-ci-com-8",
+            "com-ci-com-9",
+            "com-ci-cs-1",
+            "com-ci-cs-2",
+            "com-ci-cs-3",
+            "com-ci-sem-1",
+            "com-ci-sem-2"
+          ],
+          "condicion": "aprobada",
+          "label": "4 materias de las otras áreas del Ciclo Inicial aprobadas (al menos 2 del Área Comunicacional)"
+        },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "materiaIds": [
+            "com-ci-com-1",
+            "com-ci-com-2",
+            "com-ci-com-3",
+            "com-ci-com-4",
+            "com-ci-com-5",
+            "com-ci-com-6",
+            "com-ci-com-7",
+            "com-ci-com-8",
+            "com-ci-com-9"
+          ],
+          "condicion": "aprobada",
+          "label": "Al menos 2 materias del Área Comunicacional aprobadas"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "materiaIds": [
+            "com-ci-tal-1",
+            "com-ci-tal-2",
+            "com-ci-tal-3",
+            "com-ci-tal-4"
+          ],
+          "condicion": "aprobada",
+          "label": "2 talleres del Área Práctica Comunicacional aprobados"
+        },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 4,
+          "materiaIds": [
+            "com-ci-com-1",
+            "com-ci-com-2",
+            "com-ci-com-3",
+            "com-ci-com-4",
+            "com-ci-com-5",
+            "com-ci-com-6",
+            "com-ci-com-7",
+            "com-ci-com-8",
+            "com-ci-com-9",
+            "com-ci-cs-1",
+            "com-ci-cs-2",
+            "com-ci-cs-3",
+            "com-ci-sem-1",
+            "com-ci-sem-2"
+          ],
+          "condicion": "aprobada",
+          "label": "4 materias de las otras áreas del Ciclo Inicial aprobadas (al menos 2 del Área Comunicacional)"
+        },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "materiaIds": [
+            "com-ci-com-1",
+            "com-ci-com-2",
+            "com-ci-com-3",
+            "com-ci-com-4",
+            "com-ci-com-5",
+            "com-ci-com-6",
+            "com-ci-com-7",
+            "com-ci-com-8",
+            "com-ci-com-9"
+          ],
+          "condicion": "aprobada",
+          "label": "Al menos 2 materias del Área Comunicacional aprobadas"
+        }
+      ]
+    },
+    {
+      "id": "com-co-int-1",
+      "codigo": "CO-I1",
+      "nombre": "Asignatura Introductoria 1 (Ciclo Orientado)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 10,
+          "materiaIds": [
+            "com-ci-com-1",
+            "com-ci-com-2",
+            "com-ci-com-3",
+            "com-ci-com-4",
+            "com-ci-com-5",
+            "com-ci-com-6",
+            "com-ci-com-7",
+            "com-ci-com-8",
+            "com-ci-com-9",
+            "com-ci-cs-1",
+            "com-ci-cs-2",
+            "com-ci-cs-3",
+            "com-ci-sem-1",
+            "com-ci-sem-2"
+          ],
+          "condicion": "aprobada",
+          "label": "Al menos 10 materias del Ciclo Inicial aprobadas"
+        },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "materiaIds": [
+            "com-ci-tal-1",
+            "com-ci-tal-2",
+            "com-ci-tal-3",
+            "com-ci-tal-4"
+          ],
+          "condicion": "aprobada",
+          "label": "2 talleres del Ciclo Inicial aprobados"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "com-pp1",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 10,
+          "materiaIds": [
+            "com-ci-com-1",
+            "com-ci-com-2",
+            "com-ci-com-3",
+            "com-ci-com-4",
+            "com-ci-com-5",
+            "com-ci-com-6",
+            "com-ci-com-7",
+            "com-ci-com-8",
+            "com-ci-com-9",
+            "com-ci-cs-1",
+            "com-ci-cs-2",
+            "com-ci-cs-3",
+            "com-ci-sem-1",
+            "com-ci-sem-2"
+          ],
+          "condicion": "aprobada",
+          "label": "Al menos 10 materias del Ciclo Inicial aprobadas"
+        },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "materiaIds": [
+            "com-ci-tal-1",
+            "com-ci-tal-2",
+            "com-ci-tal-3",
+            "com-ci-tal-4"
+          ],
+          "condicion": "aprobada",
+          "label": "2 talleres del Ciclo Inicial aprobados"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "com-pp1",
+          "condicion": "aprobada"
+        }
+      ],
+      "opciones": [
+        "[CO Intervención] Estado, Democracia y Políticas de Comunicación (*)",
+        "[CO Intervención] Procesos Organizacionales y Comunicación",
+        "[CO Intervención] Planificación en Comunicación",
+        "[CO Intervención] Comunicación, Educación y Cultura",
+        "[CO Intervención] Intervención Social y Comunicación",
+        "[CO Producción] Técnicas de la Investigación en Opinión Pública (*)",
+        "[CO Producción] Planificación y Gestión de Emprendimientos Comunicacionales",
+        "[CO Producción] Elementos y Estructuras de la Expresión Audiovisual",
+        "[CO Producción] Editorialidad y Estrategias de Comunicación",
+        "[CO Investigación] Políticas de la Convergencia (*)",
+        "[CO Investigación] Teoría Social y Problemas de la Comunicación",
+        "[CO Investigación] Epistemología de la Comunicación",
+        "[CO Investigación] Psicología y Comunicación"
+      ]
+    },
+    {
+      "id": "com-co-int-2",
+      "codigo": "CO-I2",
+      "nombre": "Asignatura Introductoria 2 (Ciclo Orientado)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 10,
+          "materiaIds": [
+            "com-ci-com-1",
+            "com-ci-com-2",
+            "com-ci-com-3",
+            "com-ci-com-4",
+            "com-ci-com-5",
+            "com-ci-com-6",
+            "com-ci-com-7",
+            "com-ci-com-8",
+            "com-ci-com-9",
+            "com-ci-cs-1",
+            "com-ci-cs-2",
+            "com-ci-cs-3",
+            "com-ci-sem-1",
+            "com-ci-sem-2"
+          ],
+          "condicion": "aprobada",
+          "label": "Al menos 10 materias del Ciclo Inicial aprobadas"
+        },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "materiaIds": [
+            "com-ci-tal-1",
+            "com-ci-tal-2",
+            "com-ci-tal-3",
+            "com-ci-tal-4"
+          ],
+          "condicion": "aprobada",
+          "label": "2 talleres del Ciclo Inicial aprobados"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "com-pp1",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 10,
+          "materiaIds": [
+            "com-ci-com-1",
+            "com-ci-com-2",
+            "com-ci-com-3",
+            "com-ci-com-4",
+            "com-ci-com-5",
+            "com-ci-com-6",
+            "com-ci-com-7",
+            "com-ci-com-8",
+            "com-ci-com-9",
+            "com-ci-cs-1",
+            "com-ci-cs-2",
+            "com-ci-cs-3",
+            "com-ci-sem-1",
+            "com-ci-sem-2"
+          ],
+          "condicion": "aprobada",
+          "label": "Al menos 10 materias del Ciclo Inicial aprobadas"
+        },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "materiaIds": [
+            "com-ci-tal-1",
+            "com-ci-tal-2",
+            "com-ci-tal-3",
+            "com-ci-tal-4"
+          ],
+          "condicion": "aprobada",
+          "label": "2 talleres del Ciclo Inicial aprobados"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "com-pp1",
+          "condicion": "aprobada"
+        }
+      ],
+      "opciones": [
+        "[CO Intervención] Estado, Democracia y Políticas de Comunicación (*)",
+        "[CO Intervención] Procesos Organizacionales y Comunicación",
+        "[CO Intervención] Planificación en Comunicación",
+        "[CO Intervención] Comunicación, Educación y Cultura",
+        "[CO Intervención] Intervención Social y Comunicación",
+        "[CO Producción] Técnicas de la Investigación en Opinión Pública (*)",
+        "[CO Producción] Planificación y Gestión de Emprendimientos Comunicacionales",
+        "[CO Producción] Elementos y Estructuras de la Expresión Audiovisual",
+        "[CO Producción] Editorialidad y Estrategias de Comunicación",
+        "[CO Investigación] Políticas de la Convergencia (*)",
+        "[CO Investigación] Teoría Social y Problemas de la Comunicación",
+        "[CO Investigación] Epistemología de la Comunicación",
+        "[CO Investigación] Psicología y Comunicación"
+      ]
+    },
+    {
+      "id": "com-co-int-3",
+      "codigo": "CO-I3",
+      "nombre": "Asignatura Introductoria 3 (Ciclo Orientado)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 10,
+          "materiaIds": [
+            "com-ci-com-1",
+            "com-ci-com-2",
+            "com-ci-com-3",
+            "com-ci-com-4",
+            "com-ci-com-5",
+            "com-ci-com-6",
+            "com-ci-com-7",
+            "com-ci-com-8",
+            "com-ci-com-9",
+            "com-ci-cs-1",
+            "com-ci-cs-2",
+            "com-ci-cs-3",
+            "com-ci-sem-1",
+            "com-ci-sem-2"
+          ],
+          "condicion": "aprobada",
+          "label": "Al menos 10 materias del Ciclo Inicial aprobadas"
+        },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "materiaIds": [
+            "com-ci-tal-1",
+            "com-ci-tal-2",
+            "com-ci-tal-3",
+            "com-ci-tal-4"
+          ],
+          "condicion": "aprobada",
+          "label": "2 talleres del Ciclo Inicial aprobados"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "com-pp1",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 10,
+          "materiaIds": [
+            "com-ci-com-1",
+            "com-ci-com-2",
+            "com-ci-com-3",
+            "com-ci-com-4",
+            "com-ci-com-5",
+            "com-ci-com-6",
+            "com-ci-com-7",
+            "com-ci-com-8",
+            "com-ci-com-9",
+            "com-ci-cs-1",
+            "com-ci-cs-2",
+            "com-ci-cs-3",
+            "com-ci-sem-1",
+            "com-ci-sem-2"
+          ],
+          "condicion": "aprobada",
+          "label": "Al menos 10 materias del Ciclo Inicial aprobadas"
+        },
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "materiaIds": [
+            "com-ci-tal-1",
+            "com-ci-tal-2",
+            "com-ci-tal-3",
+            "com-ci-tal-4"
+          ],
+          "condicion": "aprobada",
+          "label": "2 talleres del Ciclo Inicial aprobados"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "com-pp1",
+          "condicion": "aprobada"
+        }
+      ],
+      "opciones": [
+        "[CO Intervención] Estado, Democracia y Políticas de Comunicación (*)",
+        "[CO Intervención] Procesos Organizacionales y Comunicación",
+        "[CO Intervención] Planificación en Comunicación",
+        "[CO Intervención] Comunicación, Educación y Cultura",
+        "[CO Intervención] Intervención Social y Comunicación",
+        "[CO Producción] Técnicas de la Investigación en Opinión Pública (*)",
+        "[CO Producción] Planificación y Gestión de Emprendimientos Comunicacionales",
+        "[CO Producción] Elementos y Estructuras de la Expresión Audiovisual",
+        "[CO Producción] Editorialidad y Estrategias de Comunicación",
+        "[CO Investigación] Políticas de la Convergencia (*)",
+        "[CO Investigación] Teoría Social y Problemas de la Comunicación",
+        "[CO Investigación] Epistemología de la Comunicación",
+        "[CO Investigación] Psicología y Comunicación"
+      ]
+    },
+    {
+      "id": "com-co-rec-1",
+      "codigo": "CO-R1",
+      "nombre": "Asignatura del Recorrido Aplicado 1 (Ciclo Orientado)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "materiaIds": [
+            "com-co-int-1",
+            "com-co-int-2",
+            "com-co-int-3"
+          ],
+          "condicion": "aprobada",
+          "label": "2 Asignaturas Introductorias del mismo Ciclo Orientado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "materiaIds": [
+            "com-co-int-1",
+            "com-co-int-2",
+            "com-co-int-3"
+          ],
+          "condicion": "aprobada",
+          "label": "2 Asignaturas Introductorias del mismo Ciclo Orientado"
+        }
+      ],
+      "opciones": [
+        "[CO Intervención] Comunicación Institucional y Corporativa",
+        "[CO Intervención] Diseño Estratégico de la Comunicación en Políticas Públicas",
+        "[CO Intervención] Medios de Comunicación Comunitarios, Populares y Alternativos",
+        "[CO Intervención] Comunicación y Cultura Comunitaria",
+        "[CO Intervención] Prácticas Comunicacionales en Entornos Educativos",
+        "[CO Producción] Taller de Realización Gráfica",
+        "[CO Producción] Taller de Realización Radial",
+        "[CO Producción] Taller de Realización Audiovisual",
+        "[CO Producción] Taller de Investigación Periodística",
+        "[CO Producción] Taller de Comunicación Transmedia",
+        "[CO Producción] Comercialización",
+        "[CO Producción] Planificación de Medios",
+        "[CO Producción] Creatividad Publicitaria",
+        "[CO Investigación] Procesos Culturales",
+        "[CO Investigación] Discursos y Semiótica de Redes",
+        "[CO Investigación] Economía Política de la Comunicación",
+        "[CO Investigación] Espacio Público y Opinión",
+        "[CO Investigación] Estética y Comunicación",
+        "[CO Investigación] Audiencias y Recepción",
+        "[CO Investigación] Políticas Culturales"
+      ]
+    },
+    {
+      "id": "com-co-rec-2",
+      "codigo": "CO-R2",
+      "nombre": "Asignatura del Recorrido Aplicado 2 (Ciclo Orientado)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "materiaIds": [
+            "com-co-int-1",
+            "com-co-int-2",
+            "com-co-int-3"
+          ],
+          "condicion": "aprobada",
+          "label": "2 Asignaturas Introductorias del mismo Ciclo Orientado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "materiaIds": [
+            "com-co-int-1",
+            "com-co-int-2",
+            "com-co-int-3"
+          ],
+          "condicion": "aprobada",
+          "label": "2 Asignaturas Introductorias del mismo Ciclo Orientado"
+        }
+      ],
+      "opciones": [
+        "[CO Intervención] Comunicación Institucional y Corporativa",
+        "[CO Intervención] Diseño Estratégico de la Comunicación en Políticas Públicas",
+        "[CO Intervención] Medios de Comunicación Comunitarios, Populares y Alternativos",
+        "[CO Intervención] Comunicación y Cultura Comunitaria",
+        "[CO Intervención] Prácticas Comunicacionales en Entornos Educativos",
+        "[CO Producción] Taller de Realización Gráfica",
+        "[CO Producción] Taller de Realización Radial",
+        "[CO Producción] Taller de Realización Audiovisual",
+        "[CO Producción] Taller de Investigación Periodística",
+        "[CO Producción] Taller de Comunicación Transmedia",
+        "[CO Producción] Comercialización",
+        "[CO Producción] Planificación de Medios",
+        "[CO Producción] Creatividad Publicitaria",
+        "[CO Investigación] Procesos Culturales",
+        "[CO Investigación] Discursos y Semiótica de Redes",
+        "[CO Investigación] Economía Política de la Comunicación",
+        "[CO Investigación] Espacio Público y Opinión",
+        "[CO Investigación] Estética y Comunicación",
+        "[CO Investigación] Audiencias y Recepción",
+        "[CO Investigación] Políticas Culturales"
+      ]
+    },
+    {
+      "id": "com-co-rec-3",
+      "codigo": "CO-R3",
+      "nombre": "Asignatura del Recorrido Aplicado 3 (Ciclo Orientado)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "materiaIds": [
+            "com-co-int-1",
+            "com-co-int-2",
+            "com-co-int-3"
+          ],
+          "condicion": "aprobada",
+          "label": "2 Asignaturas Introductorias del mismo Ciclo Orientado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "materiaIds": [
+            "com-co-int-1",
+            "com-co-int-2",
+            "com-co-int-3"
+          ],
+          "condicion": "aprobada",
+          "label": "2 Asignaturas Introductorias del mismo Ciclo Orientado"
+        }
+      ],
+      "opciones": [
+        "[CO Intervención] Comunicación Institucional y Corporativa",
+        "[CO Intervención] Diseño Estratégico de la Comunicación en Políticas Públicas",
+        "[CO Intervención] Medios de Comunicación Comunitarios, Populares y Alternativos",
+        "[CO Intervención] Comunicación y Cultura Comunitaria",
+        "[CO Intervención] Prácticas Comunicacionales en Entornos Educativos",
+        "[CO Producción] Taller de Realización Gráfica",
+        "[CO Producción] Taller de Realización Radial",
+        "[CO Producción] Taller de Realización Audiovisual",
+        "[CO Producción] Taller de Investigación Periodística",
+        "[CO Producción] Taller de Comunicación Transmedia",
+        "[CO Producción] Comercialización",
+        "[CO Producción] Planificación de Medios",
+        "[CO Producción] Creatividad Publicitaria",
+        "[CO Investigación] Procesos Culturales",
+        "[CO Investigación] Discursos y Semiótica de Redes",
+        "[CO Investigación] Economía Política de la Comunicación",
+        "[CO Investigación] Espacio Público y Opinión",
+        "[CO Investigación] Estética y Comunicación",
+        "[CO Investigación] Audiencias y Recepción",
+        "[CO Investigación] Políticas Culturales"
+      ]
+    },
+    {
+      "id": "com-co-rec-4",
+      "codigo": "CO-R4",
+      "nombre": "Asignatura del Recorrido Aplicado 4 (Ciclo Orientado)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "materiaIds": [
+            "com-co-int-1",
+            "com-co-int-2",
+            "com-co-int-3"
+          ],
+          "condicion": "aprobada",
+          "label": "2 Asignaturas Introductorias del mismo Ciclo Orientado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "materiaIds": [
+            "com-co-int-1",
+            "com-co-int-2",
+            "com-co-int-3"
+          ],
+          "condicion": "aprobada",
+          "label": "2 Asignaturas Introductorias del mismo Ciclo Orientado"
+        }
+      ],
+      "opciones": [
+        "[CO Intervención] Comunicación Institucional y Corporativa",
+        "[CO Intervención] Diseño Estratégico de la Comunicación en Políticas Públicas",
+        "[CO Intervención] Medios de Comunicación Comunitarios, Populares y Alternativos",
+        "[CO Intervención] Comunicación y Cultura Comunitaria",
+        "[CO Intervención] Prácticas Comunicacionales en Entornos Educativos",
+        "[CO Producción] Taller de Realización Gráfica",
+        "[CO Producción] Taller de Realización Radial",
+        "[CO Producción] Taller de Realización Audiovisual",
+        "[CO Producción] Taller de Investigación Periodística",
+        "[CO Producción] Taller de Comunicación Transmedia",
+        "[CO Producción] Comercialización",
+        "[CO Producción] Planificación de Medios",
+        "[CO Producción] Creatividad Publicitaria",
+        "[CO Investigación] Procesos Culturales",
+        "[CO Investigación] Discursos y Semiótica de Redes",
+        "[CO Investigación] Economía Política de la Comunicación",
+        "[CO Investigación] Espacio Público y Opinión",
+        "[CO Investigación] Estética y Comunicación",
+        "[CO Investigación] Audiencias y Recepción",
+        "[CO Investigación] Políticas Culturales"
+      ]
+    },
+    {
+      "id": "com-co-esp-1",
+      "codigo": "CO-E1",
+      "nombre": "Asignatura Específica 1 (Ciclo Orientado)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 3,
+          "materiaIds": [
+            "com-co-rec-1",
+            "com-co-rec-2",
+            "com-co-rec-3",
+            "com-co-rec-4"
+          ],
+          "condicion": "aprobada",
+          "label": "3 materias del Recorrido Aplicado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 3,
+          "materiaIds": [
+            "com-co-rec-1",
+            "com-co-rec-2",
+            "com-co-rec-3",
+            "com-co-rec-4"
+          ],
+          "condicion": "aprobada",
+          "label": "3 materias del Recorrido Aplicado"
+        }
+      ],
+      "opciones": [
+        "[CO Intervención] Tecnologías Educativas",
+        "[CO Intervención] Investigación-acción Socio-comunitaria",
+        "[CO Intervención] Legislación Comparada",
+        "[CO Producción] Periodismo, Política y Sociedad",
+        "[CO Producción] Diseño y Comunicación",
+        "[CO Producción] Campañas Publicitarias",
+        "[CO Producción] La Narración en la Cultura Audiovisual",
+        "[CO Investigación] Historia del Arte y su Relación con los Medios Masivos de Comunicación",
+        "[CO Investigación] Políticas Internacionales de Comunicación",
+        "[CO Investigación] Pantallas, Cultura y Educación en la Era Digital"
+      ]
+    },
+    {
+      "id": "com-co-esp-2",
+      "codigo": "CO-E2",
+      "nombre": "Asignatura Específica 2 (Ciclo Orientado)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 3,
+          "materiaIds": [
+            "com-co-rec-1",
+            "com-co-rec-2",
+            "com-co-rec-3",
+            "com-co-rec-4"
+          ],
+          "condicion": "aprobada",
+          "label": "3 materias del Recorrido Aplicado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 3,
+          "materiaIds": [
+            "com-co-rec-1",
+            "com-co-rec-2",
+            "com-co-rec-3",
+            "com-co-rec-4"
+          ],
+          "condicion": "aprobada",
+          "label": "3 materias del Recorrido Aplicado"
+        }
+      ],
+      "opciones": [
+        "[CO Intervención] Tecnologías Educativas",
+        "[CO Intervención] Investigación-acción Socio-comunitaria",
+        "[CO Intervención] Legislación Comparada",
+        "[CO Producción] Periodismo, Política y Sociedad",
+        "[CO Producción] Diseño y Comunicación",
+        "[CO Producción] Campañas Publicitarias",
+        "[CO Producción] La Narración en la Cultura Audiovisual",
+        "[CO Investigación] Historia del Arte y su Relación con los Medios Masivos de Comunicación",
+        "[CO Investigación] Políticas Internacionales de Comunicación",
+        "[CO Investigación] Pantallas, Cultura y Educación en la Era Digital"
+      ]
+    },
+    {
+      "id": "com-pp2",
+      "codigo": "PP2",
+      "nombre": "Prácticas Pre-Profesionales II (Ciclo Orientado)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "materiaIds": [
+            "com-co-int-1",
+            "com-co-int-2",
+            "com-co-int-3"
+          ],
+          "condicion": "aprobada",
+          "label": "2 Asignaturas Introductorias del mismo Ciclo Orientado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 2,
+          "materiaIds": [
+            "com-co-int-1",
+            "com-co-int-2",
+            "com-co-int-3"
+          ],
+          "condicion": "aprobada",
+          "label": "2 Asignaturas Introductorias del mismo Ciclo Orientado"
+        }
+      ]
+    },
+    {
+      "id": "com-co-sem-1",
+      "codigo": "CO-AH1",
+      "nombre": "Seminario Optativo Ad Hoc 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 3,
+          "materiaIds": [
+            "com-co-rec-1",
+            "com-co-rec-2",
+            "com-co-rec-3",
+            "com-co-rec-4"
+          ],
+          "condicion": "aprobada",
+          "label": "3 materias del Recorrido Aplicado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 3,
+          "materiaIds": [
+            "com-co-rec-1",
+            "com-co-rec-2",
+            "com-co-rec-3",
+            "com-co-rec-4"
+          ],
+          "condicion": "aprobada",
+          "label": "3 materias del Recorrido Aplicado"
+        }
+      ]
+    },
+    {
+      "id": "com-co-sem-2",
+      "codigo": "CO-AH2",
+      "nombre": "Seminario Optativo Ad Hoc 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 3,
+          "materiaIds": [
+            "com-co-rec-1",
+            "com-co-rec-2",
+            "com-co-rec-3",
+            "com-co-rec-4"
+          ],
+          "condicion": "aprobada",
+          "label": "3 materias del Recorrido Aplicado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 3,
+          "materiaIds": [
+            "com-co-rec-1",
+            "com-co-rec-2",
+            "com-co-rec-3",
+            "com-co-rec-4"
+          ],
+          "condicion": "aprobada",
+          "label": "3 materias del Recorrido Aplicado"
+        }
+      ]
+    },
+    {
+      "id": "com-ttif",
+      "codigo": "TTIF",
+      "nombre": "Taller de Trabajo Integrador Final",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 3,
+          "materiaIds": [
+            "com-co-esp-1",
+            "com-co-esp-2",
+            "com-co-sem-1",
+            "com-co-sem-2"
+          ],
+          "condicion": "aprobada",
+          "label": "Al menos 3 materias entre Asignaturas Específicas y/o Seminarios Ad Hoc"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 3,
+          "materiaIds": [
+            "com-co-esp-1",
+            "com-co-esp-2",
+            "com-co-sem-1",
+            "com-co-sem-2"
+          ],
+          "condicion": "aprobada",
+          "label": "Al menos 3 materias entre Asignaturas Específicas y/o Seminarios Ad Hoc"
+        }
+      ]
+    },
+    {
+      "id": "com-tif",
+      "codigo": "TIF",
+      "nombre": "Trabajo Integrador Final",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "excludeIds": [
+            "com-tif"
+          ],
+          "condicion": "aprobada",
+          "label": "Todas las materias del Ciclo Inicial y Orientado aprobadas (incluye PP1, PP2 y Taller TIF)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "excludeIds": [
+            "com-tif"
+          ],
+          "condicion": "aprobada",
+          "label": "Todas las materias del Ciclo Inicial y Orientado aprobadas (incluye PP1, PP2 y Taller TIF)"
+        }
+      ],
+      "descripcion": "Requiere además haber aprobado los 3 niveles de idioma."
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 14,
+      "descripcion": "3 materias Área Cs Sociales + 2 Seminarios del Ciclo Inicial; luego en el Ciclo Orientado elegido: 3 Introductorias, 4 del Recorrido Aplicado y 2 Específicas.",
+      "sugeridas": [
+        {
+          "id": "com-cs-1",
+          "nombre": "[CI Cs. Sociales] Metodologías y Técnicas de la Investigación Social",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-cs-2",
+          "nombre": "[CI Cs. Sociales] Historia Social General",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-cs-3",
+          "nombre": "[CI Cs. Sociales] Historia Social Argentina y Latinoamericana",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-cs-4",
+          "nombre": "[CI Cs. Sociales] Economía Política",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-cs-5",
+          "nombre": "[CI Cs. Sociales] Antropología y Comunicación",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-sm-1",
+          "nombre": "[CI Seminario] Cultura Popular y Cultura de Masas",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-sm-2",
+          "nombre": "[CI Seminario] Técnica, Cultura y Sociedad",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-sm-3",
+          "nombre": "[CI Seminario] Cuerpo, Imagen y Sentido",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-in-1",
+          "nombre": "[Introductoria] [CO Intervención] Estado, Democracia y Políticas de Comunicación (*)",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-in-2",
+          "nombre": "[Introductoria] [CO Intervención] Procesos Organizacionales y Comunicación",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-in-3",
+          "nombre": "[Introductoria] [CO Intervención] Planificación en Comunicación",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-in-4",
+          "nombre": "[Introductoria] [CO Intervención] Comunicación, Educación y Cultura",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-in-5",
+          "nombre": "[Introductoria] [CO Intervención] Intervención Social y Comunicación",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-in-6",
+          "nombre": "[Introductoria] [CO Producción] Técnicas de la Investigación en Opinión Pública (*)",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-in-7",
+          "nombre": "[Introductoria] [CO Producción] Planificación y Gestión de Emprendimientos Comunicacionales",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-in-8",
+          "nombre": "[Introductoria] [CO Producción] Elementos y Estructuras de la Expresión Audiovisual",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-in-9",
+          "nombre": "[Introductoria] [CO Producción] Editorialidad y Estrategias de Comunicación",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-in-10",
+          "nombre": "[Introductoria] [CO Investigación] Políticas de la Convergencia (*)",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-in-11",
+          "nombre": "[Introductoria] [CO Investigación] Teoría Social y Problemas de la Comunicación",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-in-12",
+          "nombre": "[Introductoria] [CO Investigación] Epistemología de la Comunicación",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-in-13",
+          "nombre": "[Introductoria] [CO Investigación] Psicología y Comunicación",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-rc-1",
+          "nombre": "[Recorrido Aplicado] [CO Intervención] Comunicación Institucional y Corporativa",
+          "cargaHoraria": 90
+        },
+        {
+          "id": "com-rc-2",
+          "nombre": "[Recorrido Aplicado] [CO Intervención] Diseño Estratégico de la Comunicación en Políticas Públicas",
+          "cargaHoraria": 90
+        },
+        {
+          "id": "com-rc-3",
+          "nombre": "[Recorrido Aplicado] [CO Intervención] Medios de Comunicación Comunitarios, Populares y Alternativos",
+          "cargaHoraria": 90
+        },
+        {
+          "id": "com-rc-4",
+          "nombre": "[Recorrido Aplicado] [CO Intervención] Comunicación y Cultura Comunitaria",
+          "cargaHoraria": 90
+        },
+        {
+          "id": "com-rc-5",
+          "nombre": "[Recorrido Aplicado] [CO Intervención] Prácticas Comunicacionales en Entornos Educativos",
+          "cargaHoraria": 90
+        },
+        {
+          "id": "com-rc-6",
+          "nombre": "[Recorrido Aplicado] [CO Producción] Taller de Realización Gráfica",
+          "cargaHoraria": 90
+        },
+        {
+          "id": "com-rc-7",
+          "nombre": "[Recorrido Aplicado] [CO Producción] Taller de Realización Radial",
+          "cargaHoraria": 90
+        },
+        {
+          "id": "com-rc-8",
+          "nombre": "[Recorrido Aplicado] [CO Producción] Taller de Realización Audiovisual",
+          "cargaHoraria": 90
+        },
+        {
+          "id": "com-rc-9",
+          "nombre": "[Recorrido Aplicado] [CO Producción] Taller de Investigación Periodística",
+          "cargaHoraria": 90
+        },
+        {
+          "id": "com-rc-10",
+          "nombre": "[Recorrido Aplicado] [CO Producción] Taller de Comunicación Transmedia",
+          "cargaHoraria": 90
+        },
+        {
+          "id": "com-rc-11",
+          "nombre": "[Recorrido Aplicado] [CO Producción] Comercialización",
+          "cargaHoraria": 90
+        },
+        {
+          "id": "com-rc-12",
+          "nombre": "[Recorrido Aplicado] [CO Producción] Planificación de Medios",
+          "cargaHoraria": 90
+        },
+        {
+          "id": "com-rc-13",
+          "nombre": "[Recorrido Aplicado] [CO Producción] Creatividad Publicitaria",
+          "cargaHoraria": 90
+        },
+        {
+          "id": "com-rc-14",
+          "nombre": "[Recorrido Aplicado] [CO Investigación] Procesos Culturales",
+          "cargaHoraria": 90
+        },
+        {
+          "id": "com-rc-15",
+          "nombre": "[Recorrido Aplicado] [CO Investigación] Discursos y Semiótica de Redes",
+          "cargaHoraria": 90
+        },
+        {
+          "id": "com-rc-16",
+          "nombre": "[Recorrido Aplicado] [CO Investigación] Economía Política de la Comunicación",
+          "cargaHoraria": 90
+        },
+        {
+          "id": "com-rc-17",
+          "nombre": "[Recorrido Aplicado] [CO Investigación] Espacio Público y Opinión",
+          "cargaHoraria": 90
+        },
+        {
+          "id": "com-rc-18",
+          "nombre": "[Recorrido Aplicado] [CO Investigación] Estética y Comunicación",
+          "cargaHoraria": 90
+        },
+        {
+          "id": "com-rc-19",
+          "nombre": "[Recorrido Aplicado] [CO Investigación] Audiencias y Recepción",
+          "cargaHoraria": 90
+        },
+        {
+          "id": "com-rc-20",
+          "nombre": "[Recorrido Aplicado] [CO Investigación] Políticas Culturales",
+          "cargaHoraria": 90
+        },
+        {
+          "id": "com-es-1",
+          "nombre": "[Específica] [CO Intervención] Tecnologías Educativas",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-es-2",
+          "nombre": "[Específica] [CO Intervención] Investigación-acción Socio-comunitaria",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-es-3",
+          "nombre": "[Específica] [CO Intervención] Legislación Comparada",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-es-4",
+          "nombre": "[Específica] [CO Producción] Periodismo, Política y Sociedad",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-es-5",
+          "nombre": "[Específica] [CO Producción] Diseño y Comunicación",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-es-6",
+          "nombre": "[Específica] [CO Producción] Campañas Publicitarias",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-es-7",
+          "nombre": "[Específica] [CO Producción] La Narración en la Cultura Audiovisual",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-es-8",
+          "nombre": "[Específica] [CO Investigación] Historia del Arte y su Relación con los Medios Masivos de Comunicación",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-es-9",
+          "nombre": "[Específica] [CO Investigación] Políticas Internacionales de Comunicación",
+          "cargaHoraria": 60
+        },
+        {
+          "id": "com-es-10",
+          "nombre": "[Específica] [CO Investigación] Pantallas, Cultura y Educación en la Era Digital",
+          "cargaHoraria": 60
+        }
+      ]
+    },
+    "seminarios": {
+      "requeridosCantidad": 2,
+      "descripcion": "2 Seminarios Optativos Ad Hoc en el Ciclo Orientado (oferta renovada anualmente; req. 3 materias del Recorrido Aplicado)."
+    },
+    "idiomas": [
+      {
+        "id": "com-idioma",
+        "idioma": "Francés, Italiano, Inglés, Alemán o Portugués",
+        "nivelExigido": "3 niveles aprobados"
+      }
+    ],
+    "otrosRequisitos": [
+      {
+        "id": "com-pse",
+        "tipo": "practica",
+        "nombre": "Prácticas Sociales Educativas (PSE)",
+        "descripcion": "Contempladas dentro de las Prácticas Pre-Profesionales en la Formación (PP1 y PP2)."
+      }
+    ]
+  }
+}

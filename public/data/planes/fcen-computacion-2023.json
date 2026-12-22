@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "id": "fcen-computacion-2023",
+  "facultad": "Facultad de Ciencias Exactas y Naturales",
+  "facultadSigla": "FCEN",
+  "carrera": "Licenciatura en Ciencias de la Computación",
+  "planNombre": "Plan 2023 (v1.6 Nov 2025)",
+  "anioPlan": 2023,
+  "esEjemplo": false,
+  "fuenteOficial": "Departamento de Computación, FCEN-UBA — Plan de Estudios 2023 (v1.6, noviembre 2025).",
+  "ultimaActualizacion": "2026-12-16",
+  "notasPlan": "Suma de la tabla oficial (p. 18): CBC 608 h + 17 Obligatorias 2560 h + Seminario de Tecnología y Sociedad 56 h + Práctica Social Educativa 48 h + Optativas 320 h (16 créditos) + Tesis/Trabajo Final 240 h = 3832 h (el texto en p. 17 menciona 3808 h). Título intermedio: Bachiller Universitario en Ciencias de la Computación. Nota: Análisis Matemático I figura como 'Análisis Matemático II' en la tabla de p. 8 y 'Análisis I' en el diagrama de p. 7 y tabla de p. 17.",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "comp-cbc1",
+      "codigo": "CBC1",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "comp-cbc2",
+      "codigo": "CBC2",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "comp-cbc3",
+      "codigo": "CBC3",
+      "nombre": "Análisis Matemático",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 144
+    },
+    {
+      "id": "comp-cbc4",
+      "codigo": "CBC4",
+      "nombre": "Álgebra",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 144
+    },
+    {
+      "id": "comp-cbc5",
+      "codigo": "CBC5",
+      "nombre": "Física",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "comp-cbc6",
+      "codigo": "CBC6",
+      "nombre": "Química",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "comp-ip",
+      "codigo": "IP",
+      "nombre": "Introducción a la Programación",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "comp-al",
+      "codigo": "AL",
+      "nombre": "Álgebra I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "comp-am",
+      "codigo": "AM",
+      "nombre": "Análisis Matemático I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "comp-aed",
+      "codigo": "AED",
+      "nombre": "Algoritmos y Estructuras de Datos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "cargaHorariaTotal": 240,
+      "correlativasCursar": [
+        "comp-ip",
+        "comp-al"
+      ],
+      "correlativasFinal": [
+        "comp-ip",
+        "comp-al"
+      ]
+    },
+    {
+      "id": "comp-sd",
+      "codigo": "SD",
+      "nombre": "Sistemas Digitales",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "cargaHorariaTotal": 80,
+      "correlativasCursar": [
+        "comp-ip"
+      ],
+      "correlativasFinal": [
+        "comp-ip"
+      ]
+    },
+    {
+      "id": "comp-tda",
+      "codigo": "TDA",
+      "nombre": "Técnicas de Diseño de Algoritmos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        "comp-aed"
+      ],
+      "correlativasFinal": [
+        "comp-aed"
+      ]
+    },
+    {
+      "id": "comp-pp",
+      "codigo": "PP",
+      "nombre": "Paradigmas de Programación",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        "comp-aed"
+      ],
+      "correlativasFinal": [
+        "comp-aed"
+      ]
+    },
+    {
+      "id": "comp-oc",
+      "codigo": "OC",
+      "nombre": "Arquitectura y Organización de Computadores",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        "comp-sd"
+      ],
+      "correlativasFinal": [
+        "comp-sd"
+      ]
+    },
+    {
+      "id": "comp-is",
+      "codigo": "IS",
+      "nombre": "Ingeniería de Software",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        "comp-pp"
+      ],
+      "correlativasFinal": [
+        "comp-pp"
+      ]
+    },
+    {
+      "id": "comp-so",
+      "codigo": "SO",
+      "nombre": "Sistemas Operativos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        "comp-oc"
+      ],
+      "correlativasFinal": [
+        "comp-oc"
+      ]
+    },
+    {
+      "id": "comp-alc",
+      "codigo": "ALC",
+      "nombre": "Álgebra Lineal Computacional",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        "comp-aed"
+      ],
+      "correlativasFinal": [
+        "comp-aed"
+      ]
+    },
+    {
+      "id": "comp-lac",
+      "codigo": "LAC",
+      "nombre": "Lenguajes Formales, Autómatas y Computabilidad",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "cargaHorariaTotal": 80,
+      "correlativasCursar": [
+        "comp-pp",
+        "comp-oc"
+      ],
+      "correlativasFinal": [
+        "comp-pp",
+        "comp-oc"
+      ]
+    },
+    {
+      "id": "comp-ec",
+      "codigo": "EC",
+      "nombre": "Estadística Computacional",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        "comp-alc",
+        "comp-am"
+      ],
+      "correlativasFinal": [
+        "comp-alc",
+        "comp-am"
+      ]
+    },
+    {
+      "id": "comp-cc",
+      "codigo": "CC",
+      "nombre": "Complejidad Computacional",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "cargaHorariaTotal": 80,
+      "correlativasCursar": [
+        "comp-tda",
+        "comp-lac"
+      ],
+      "correlativasFinal": [
+        "comp-tda",
+        "comp-lac"
+      ]
+    },
+    {
+      "id": "comp-ari",
+      "codigo": "ARI",
+      "nombre": "Almacenamiento y Recuperación de la Información",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        "comp-is"
+      ],
+      "correlativasFinal": [
+        "comp-is"
+      ]
+    },
+    {
+      "id": "comp-rcd",
+      "codigo": "RCD",
+      "nombre": "Redes de Comunicaciones y Cómputo Distribuido",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        "comp-oc",
+        "comp-tda",
+        "comp-ec"
+      ],
+      "correlativasFinal": [
+        "comp-oc",
+        "comp-tda",
+        "comp-ec"
+      ]
+    },
+    {
+      "id": "comp-pcp",
+      "codigo": "PCP",
+      "nombre": "Programación Concurrente y Paralela",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Obligatorio",
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        "comp-rcd"
+      ],
+      "correlativasFinal": [
+        "comp-rcd"
+      ]
+    },
+    {
+      "id": "comp-sem",
+      "codigo": "STS",
+      "nombre": "Seminario de Tecnología y Sociedad",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Superior",
+      "cargaHorariaTotal": 56
+    },
+    {
+      "id": "comp-pse",
+      "codigo": "PSE",
+      "nombre": "Práctica Social Educativa",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Superior",
+      "cargaHorariaTotal": 48
+    },
+    {
+      "id": "comp-tesis",
+      "codigo": "Tesis",
+      "nombre": "Trabajo Final / Tesis de Licenciatura",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Superior",
+      "cargaHorariaTotal": 240,
+      "descripcion": "Requiere tener como máximo 3 finales obligatorios pendientes."
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridosCreditos": 16,
+      "descripcion": "320 h (16 créditos) en asignaturas optativas. Prioritarias: Seguridad Informática, Inteligencia Artificial, Optimización, Gestión de Proyectos de Software, Métodos Formales de Ing. de Software, Computación Cuántica, Computación Gráfica."
+    },
+    "otrosRequisitos": [
+      {
+        "id": "comp-bachiller",
+        "tipo": "otro",
+        "nombre": "Título intermedio: Bachiller Universitario en Ciencias de la Computación"
+      }
+    ]
+  }
+}

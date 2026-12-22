@@ -1,0 +1,2350 @@
+{
+  "schemaVersion": 1,
+  "id": "fmed-obstetricia-2011",
+  "facultad": "Facultad de Medicina",
+  "facultadSigla": "FMED",
+  "carrera": "Licenciatura en Obstetricia",
+  "planNombre": "Plan 2011 (Res. CS 3828/2011)",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "obst-01",
+      "codigo": "01",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1
+    },
+    {
+      "id": "obst-02",
+      "codigo": "02",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1
+    },
+    {
+      "id": "obst-03",
+      "codigo": "03",
+      "nombre": "Física e Introducción a la Biofísica",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1
+    },
+    {
+      "id": "obst-04",
+      "codigo": "04",
+      "nombre": "Química",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1
+    },
+    {
+      "id": "obst-05",
+      "codigo": "05",
+      "nombre": "Biología e Introducción a la Biología Celular",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1
+    },
+    {
+      "id": "obst-06",
+      "codigo": "06",
+      "nombre": "Matemática",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1
+    },
+    {
+      "id": "obst-07",
+      "codigo": "07",
+      "nombre": "Anatomía",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 6 aprobadas"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 6 aprobadas"
+        }
+      ],
+      "ciclo": "2° año",
+      "anioSugerido": 2,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "obst-08",
+      "codigo": "08",
+      "nombre": "Fisiología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 6 aprobadas"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 6 aprobadas"
+        }
+      ],
+      "ciclo": "2° año",
+      "anioSugerido": 2,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "obst-09",
+      "codigo": "09",
+      "nombre": "Histología, Biología Celular, Embriología y Genética",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 6 aprobadas"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 6 aprobadas"
+        }
+      ],
+      "ciclo": "2° año",
+      "anioSugerido": 2,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "obst-10",
+      "codigo": "10",
+      "nombre": "Microbiología, Parasitología e Inmunología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 6 aprobadas"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 6 aprobadas"
+        }
+      ],
+      "ciclo": "2° año",
+      "anioSugerido": 2
+    },
+    {
+      "id": "obst-11",
+      "codigo": "11",
+      "nombre": "Física Biológica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 6 aprobadas"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 6 aprobadas"
+        }
+      ],
+      "ciclo": "2° año",
+      "anioSugerido": 2
+    },
+    {
+      "id": "obst-12",
+      "codigo": "12",
+      "nombre": "Salud Mental",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 6 aprobadas"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 6 aprobadas"
+        }
+      ],
+      "ciclo": "2° año",
+      "anioSugerido": 2
+    },
+    {
+      "id": "obst-13",
+      "codigo": "13",
+      "nombre": "Química Biológica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 6 aprobadas"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 6 aprobadas"
+        }
+      ],
+      "ciclo": "2° año",
+      "anioSugerido": 2
+    },
+    {
+      "id": "obst-14",
+      "codigo": "14",
+      "nombre": "Introducción a la Disciplina Obstétrica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 6 aprobadas"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 6 aprobadas"
+        }
+      ],
+      "ciclo": "2° año",
+      "anioSugerido": 2
+    },
+    {
+      "id": "obst-15",
+      "codigo": "15",
+      "nombre": "Introducción al Ambiente Hospitalario",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 6 aprobadas"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 6 aprobadas"
+        }
+      ],
+      "ciclo": "2° año",
+      "anioSugerido": 2
+    },
+    {
+      "id": "obst-16",
+      "codigo": "16",
+      "nombre": "Obstetricia Normal",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "obst-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-14",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-15",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "obst-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-15",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "obst-17",
+      "codigo": "17",
+      "nombre": "Psicología General",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "obst-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-14",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-15",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "obst-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-15",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año",
+      "anioSugerido": 3
+    },
+    {
+      "id": "obst-18",
+      "codigo": "18",
+      "nombre": "Neonatología Normal",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "obst-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-14",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-15",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "obst-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-15",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año",
+      "anioSugerido": 3
+    },
+    {
+      "id": "obst-19",
+      "codigo": "19",
+      "nombre": "Farmacología General y Aplicada a la Salud Reproductiva",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "obst-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-14",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-15",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "obst-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-15",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año",
+      "anioSugerido": 3
+    },
+    {
+      "id": "obst-20",
+      "codigo": "20",
+      "nombre": "Nutrición Materno Infantil",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "obst-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-14",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-15",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "obst-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-15",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año",
+      "anioSugerido": 3
+    },
+    {
+      "id": "obst-21",
+      "codigo": "21",
+      "nombre": "APS en la Disciplina Obstétrica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "obst-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-14",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-15",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "obst-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-15",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año",
+      "anioSugerido": 3
+    },
+    {
+      "id": "obst-22",
+      "codigo": "22",
+      "nombre": "Atención Preconcepcional y Perinatológica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "obst-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-14",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-15",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "obst-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-15",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año",
+      "anioSugerido": 3
+    },
+    {
+      "id": "obst-23",
+      "codigo": "23",
+      "nombre": "Práctica Hospitalaria I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "obst-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-14",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-15",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "obst-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-15",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "obst-24",
+      "codigo": "24",
+      "nombre": "Obstetricia Patológica y Quirúrgica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "obst-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-23",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-19",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-20",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-21",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-22",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "obst-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-19",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-20",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-23",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "4° año",
+      "anioSugerido": 4,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "obst-25",
+      "codigo": "25",
+      "nombre": "Neonatología Patológica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "obst-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-23",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-19",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-20",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-21",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-22",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "obst-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-19",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-20",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-23",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "4° año",
+      "anioSugerido": 4
+    },
+    {
+      "id": "obst-26",
+      "codigo": "26",
+      "nombre": "Salud Pública en la Disciplina Obstétrica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "obst-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-23",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-19",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-20",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-21",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-22",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "obst-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-19",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-20",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-23",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "4° año",
+      "anioSugerido": 4
+    },
+    {
+      "id": "obst-27",
+      "codigo": "27",
+      "nombre": "Deontología y Bioética Aplicada a la Obstetricia",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "obst-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-23",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-19",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-20",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-21",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-22",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "obst-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-19",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-20",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-23",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "4° año",
+      "anioSugerido": 4,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "obst-28",
+      "codigo": "28",
+      "nombre": "Psicología Evolutiva y del Embarazo",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "obst-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-23",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-19",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-20",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-21",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-22",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "obst-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-19",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-20",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-23",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "4° año",
+      "anioSugerido": 4
+    },
+    {
+      "id": "obst-29",
+      "codigo": "29",
+      "nombre": "Antropología en la Disciplina Obstétrica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "obst-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-23",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-19",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-20",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-21",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-22",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "obst-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-19",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-20",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-23",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "4° año",
+      "anioSugerido": 4
+    },
+    {
+      "id": "obst-30",
+      "codigo": "30",
+      "nombre": "Educación para la Salud de la Mujer y el Niño",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "obst-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-23",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-19",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-20",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-21",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-22",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "obst-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-19",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-20",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-23",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "4° año",
+      "anioSugerido": 4
+    },
+    {
+      "id": "obst-31",
+      "codigo": "31",
+      "nombre": "Práctica Hospitalaria II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "obst-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-23",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-19",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-20",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-21",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-22",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "obst-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-19",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-20",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-21",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-22",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-23",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "4° año",
+      "anioSugerido": 4,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "obst-32",
+      "codigo": "32",
+      "nombre": "Clínica Obstétrica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "obst-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-28",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-31",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-26",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-27",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-29",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-30",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "obst-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-26",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-27",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-28",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-29",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-30",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-31",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° año",
+      "anioSugerido": 5,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "obst-33",
+      "codigo": "33",
+      "nombre": "Salud Reproductiva",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "obst-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-28",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-31",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-26",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-27",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-29",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-30",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "obst-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-26",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-27",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-28",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-29",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-30",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-31",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° año",
+      "anioSugerido": 5
+    },
+    {
+      "id": "obst-34",
+      "codigo": "34",
+      "nombre": "Metodología de la Investigación y Estadística Aplicada a la Obstetricia",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "obst-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-28",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-31",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-26",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-27",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-29",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-30",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "obst-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-26",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-27",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-28",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-29",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-30",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-31",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° año",
+      "anioSugerido": 5,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "obst-35",
+      "codigo": "35",
+      "nombre": "Psicoprofilaxis Obstétrica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "obst-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-28",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-31",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-26",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-27",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-29",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-30",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "obst-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-26",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-27",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-28",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-29",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-30",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-31",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° año",
+      "anioSugerido": 5,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "obst-36",
+      "codigo": "36",
+      "nombre": "Salud Comunitaria y Social en la Disciplina Obstétrica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "obst-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-28",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-31",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-26",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-27",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-29",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-30",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "obst-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-26",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-27",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-28",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-29",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-30",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-31",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° año",
+      "anioSugerido": 5
+    },
+    {
+      "id": "obst-37",
+      "codigo": "37",
+      "nombre": "Educación Sexual",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "obst-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-28",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-31",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-26",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-27",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-29",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-30",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "obst-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-26",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-27",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-28",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-29",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-30",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-31",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° año",
+      "anioSugerido": 5
+    },
+    {
+      "id": "obst-38",
+      "codigo": "38",
+      "nombre": "Administración Hospitalaria y Gestión en la Disciplina Obstétrica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "obst-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-28",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-31",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-26",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-27",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-29",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-30",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "obst-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-26",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-27",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-28",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-29",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-30",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-31",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° año",
+      "anioSugerido": 5
+    },
+    {
+      "id": "obst-39",
+      "codigo": "39",
+      "nombre": "Tecnología Apropiada en Diagnóstico Ecográfico",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "obst-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-28",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-31",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-26",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-27",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-29",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-30",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "obst-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-26",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-27",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-28",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-29",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-30",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-31",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° año",
+      "anioSugerido": 5
+    },
+    {
+      "id": "obst-40",
+      "codigo": "40",
+      "nombre": "Práctica Hospitalaria III",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "obst-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-28",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-31",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-26",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-27",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-29",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "obst-30",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "obst-24",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-26",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-27",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-28",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-29",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-30",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "obst-31",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° año",
+      "anioSugerido": 5,
+      "descripcion": "Anual."
+    },
+    {
+      "id": "obst-e1",
+      "codigo": "E1",
+      "nombre": "Puericultura",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "Electivas"
+    },
+    {
+      "id": "obst-e2",
+      "codigo": "E2",
+      "nombre": "Didáctica Aplicada a la Obstetricia",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "Electivas"
+    },
+    {
+      "id": "obst-e3",
+      "codigo": "E3",
+      "nombre": "Inglés Técnico",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "Electivas"
+    },
+    {
+      "id": "obst-e4",
+      "codigo": "E4",
+      "nombre": "Seminario",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "Electivas"
+    }
+  ],
+  "anioPlan": 2011,
+  "fuenteOficial": "Res. CS N° 3828/2011 (obst_plan.pdf)."
+}

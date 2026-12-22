@@ -1,0 +1,818 @@
+{
+  "schemaVersion": 1,
+  "id": "fmed-tu-hemoterapia-2022",
+  "facultad": "Facultad de Medicina",
+  "facultadSigla": "FMED",
+  "carrera": "Tecnicatura Universitaria en Hemoterapia e Inmunohematología",
+  "planNombre": "Plan 2022",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "hemo-01",
+      "codigo": "01",
+      "nombre": "Trabajo y Sociedad",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "hemo-02",
+      "codigo": "02",
+      "nombre": "Química",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "hemo-03",
+      "codigo": "03",
+      "nombre": "Biología e Introducción a la Biología Celular",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año (CBC)",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "hemo-04",
+      "codigo": "04",
+      "nombre": "Salud Pública",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 3 aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "1° año",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "hemo-05",
+      "codigo": "05",
+      "nombre": "Historia de la Medicina Transfusional",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 3 aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "1° año",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "hemo-06",
+      "codigo": "06",
+      "nombre": "Anatomía",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 3 aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "1° año",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 80
+    },
+    {
+      "id": "hemo-07",
+      "codigo": "07",
+      "nombre": "Histología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 3 aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "1° año",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 80
+    },
+    {
+      "id": "hemo-08",
+      "codigo": "08",
+      "nombre": "Fisiología General",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 3 aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "1° año",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 80
+    },
+    {
+      "id": "hemo-09",
+      "codigo": "09",
+      "nombre": "Fisiología de la Sangre",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 3 aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "1° año",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 80
+    },
+    {
+      "id": "hemo-10",
+      "codigo": "10",
+      "nombre": "Microbiología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "hemo-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-09",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "hemo-11",
+      "codigo": "11",
+      "nombre": "Inmunología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "hemo-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-09",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "hemo-12",
+      "codigo": "12",
+      "nombre": "Inmunohematología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "hemo-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-09",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 80
+    },
+    {
+      "id": "hemo-13",
+      "codigo": "13",
+      "nombre": "Banco de Sangre",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "hemo-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-09",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 80
+    },
+    {
+      "id": "hemo-14",
+      "codigo": "14",
+      "nombre": "Inmunoserología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "hemo-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-09",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 80
+    },
+    {
+      "id": "hemo-15",
+      "codigo": "15",
+      "nombre": "Patología Inmunohematológica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "hemo-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "hemo-12",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "hemo-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "hemo-14",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 80
+    },
+    {
+      "id": "hemo-16",
+      "codigo": "16",
+      "nombre": "Bioestadística y Epidemiología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "hemo-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-09",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 80
+    },
+    {
+      "id": "hemo-17",
+      "codigo": "17",
+      "nombre": "Inglés Básico",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 3 aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "hemo-18",
+      "codigo": "18",
+      "nombre": "Práctica Profesional 2° Año",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "hemo-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-12",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "hemo-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "hemo-14",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 368
+    },
+    {
+      "id": "hemo-19",
+      "codigo": "19",
+      "nombre": "Terapia Transfusional",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "hemo-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-18",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 80
+    },
+    {
+      "id": "hemo-20",
+      "codigo": "20",
+      "nombre": "Deontología del Ejercicio Profesional",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "hemo-10",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "hemo-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "hemo-12",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "hemo-13",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "hemo-14",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "hemo-15",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "hemo-16",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "hemo-17",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "hemo-18",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 80
+    },
+    {
+      "id": "hemo-21",
+      "codigo": "21",
+      "nombre": "Inglés Técnico",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "hemo-17",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "hemo-22",
+      "codigo": "22",
+      "nombre": "Práctica Profesional 3° Año",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "hemo-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-13",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-14",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-18",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-16",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "hemo-17",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 512
+    },
+    {
+      "id": "hemo-23",
+      "codigo": "23",
+      "nombre": "Promoción de la Donación de Sangre",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "hemo-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-18",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "hemo-24",
+      "codigo": "24",
+      "nombre": "Banco de Sangre de Cordón Umbilical",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "hemo-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-18",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "hemo-25",
+      "codigo": "25",
+      "nombre": "Banco de Tejidos",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "hemo-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-18",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "hemo-26",
+      "codigo": "26",
+      "nombre": "Biología Molecular en Banco de Sangre",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "materiaId": "hemo-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "hemo-18",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 64
+    }
+  ],
+  "anioPlan": 2022,
+  "fuenteOficial": "RESCS-2022-621-E-UBA-REC / ACS-2022-186-UBA-SG#REC (EX-2022-03335518--UBA-DMEA#FMED).",
+  "notasPlan": "Duración: 3 años (6 cuatrimestres). Carga horaria total: 2464 h (22 obligatorias + 1 electiva de 64 h). Correlativas según cuadro oficial del Anexo pp. 12–13.",
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 1,
+      "descripcion": "Cursar y aprobar 1 asignatura electiva (64 h) con 2° año aprobado."
+    }
+  }
+}

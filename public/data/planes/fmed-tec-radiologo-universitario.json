@@ -1,0 +1,488 @@
+{
+  "schemaVersion": 1,
+  "id": "fmed-tec-radiologo-universitario",
+  "facultad": "Facultad de Medicina",
+  "facultadSigla": "FMED",
+  "carrera": "Curso de Técnicos Radiólogos Universitarios",
+  "planNombre": "Plan vigente",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "rad-01",
+      "codigo": "01",
+      "nombre": "Físico-Química",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "descripcion": "Requiere aprobar Curso de Nivelación."
+    },
+    {
+      "id": "rad-02",
+      "codigo": "02",
+      "nombre": "Anatomía 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "descripcion": "Requiere aprobar Curso de Nivelación."
+    },
+    {
+      "id": "rad-03",
+      "codigo": "03",
+      "nombre": "Biología y Fisiología Celular y del Desarrollo",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "descripcion": "Requiere aprobar Curso de Nivelación."
+    },
+    {
+      "id": "rad-04",
+      "codigo": "04",
+      "nombre": "Física Aplicada",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "rad-01",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "rad-01",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "rad-05",
+      "codigo": "05",
+      "nombre": "Anatomía 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "rad-02",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "rad-02",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "rad-06",
+      "codigo": "06",
+      "nombre": "Enfermería en Radiología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "rad-05",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "rad-03",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "rad-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-05",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "rad-07",
+      "codigo": "07",
+      "nombre": "Anatomía 3",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "rad-05",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "rad-05",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "rad-08",
+      "codigo": "08",
+      "nombre": "Introducción a la Radiología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "rad-04",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "rad-05",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "rad-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-05",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "rad-09",
+      "codigo": "09",
+      "nombre": "Nociones de Terapéutica de Urgencia",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "rad-06",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "rad-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-08",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "4° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "rad-10",
+      "codigo": "10",
+      "nombre": "Nociones de Radiobiología y Radioprotección",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "rad-04",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "rad-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-08",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "4° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "rad-11",
+      "codigo": "11",
+      "nombre": "Tecnología Radiológica 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "rad-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-07",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "rad-06",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "rad-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-08",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "4° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "rad-12",
+      "codigo": "12",
+      "nombre": "Tecnología Radiológica 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "rad-11",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "rad-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-11",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "rad-13",
+      "codigo": "13",
+      "nombre": "Ética y Deontología Profesional",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "rad-11",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "rad-01",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-02",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-03",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-06",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-10",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "rad-11",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1
+    }
+  ],
+  "fuenteOficial": "Cuadro oficial FMED – Bioimágenes / Radiología (bioimag_plan_Captura1_4.JPG)."
+}

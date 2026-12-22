@@ -1,0 +1,1091 @@
+{
+  "schemaVersion": 1,
+  "facultad": "Facultad de Ciencias Sociales",
+  "facultadSigla": "FSOC",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "id": "fsoc-sociologia-1988",
+  "carrera": "Licenciatura en Sociología",
+  "planNombre": "Plan de Estudios 1988 (Res. CS 2282/88 y RESCD-2024-186)",
+  "anioPlan": 1988,
+  "fuenteOficial": "https://sociologia.sociales.uba.ar/plan-de-estudios/",
+  "notasPlan": "CBC (6 materias) + 16 materias obligatorias + 6 Sociologías Especiales (56 hs c/u) + 3 Teorías Sociológicas Especiales (56 hs c/u) + 200 hs de Formación como Investigador + 3 niveles de Francés o Inglés (req. CBC). Correlatividades actualizadas según RESCD-2024-186. La carrera puede cursarse orientada (13 orientaciones disponibles) o no orientada.",
+  "materias": [
+    {
+      "id": "soc-cbc-1",
+      "codigo": "cbc-1",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "soc-cbc-2",
+      "codigo": "cbc-2",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "soc-cbc-3",
+      "codigo": "cbc-3",
+      "nombre": "Sociología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "soc-cbc-4",
+      "codigo": "cbc-4",
+      "nombre": "Ciencias Políticas",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "soc-cbc-5",
+      "codigo": "cbc-5",
+      "nombre": "Economía",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "soc-cbc-6",
+      "codigo": "cbc-6",
+      "nombre": "Antropología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "soc-251",
+      "codigo": "251",
+      "nombre": "Sociología General",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHorariaTotal": 84,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "soc-252",
+      "codigo": "252",
+      "nombre": "Filosofía",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHorariaTotal": 56,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "soc-253",
+      "codigo": "253",
+      "nombre": "Historia Social Moderna y Contemporánea",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHorariaTotal": 84,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "soc-256",
+      "codigo": "256",
+      "nombre": "Economía II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHorariaTotal": 56,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "soc-254",
+      "codigo": "254",
+      "nombre": "Historia del Conocimiento Sociológico I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHorariaTotal": 84,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-251",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-252",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-251",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-252",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "soc-255",
+      "codigo": "255",
+      "nombre": "Epistemología de las Ciencias Sociales",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHorariaTotal": 84,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-252",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-252",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "soc-257",
+      "codigo": "257",
+      "nombre": "Historia del Conocimiento Sociológico II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHorariaTotal": 84,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-254",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-254",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "soc-259",
+      "codigo": "259",
+      "nombre": "Historia Social Latinoamericana",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHorariaTotal": 84,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-253",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-256",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-253",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-256",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "soc-262",
+      "codigo": "262",
+      "nombre": "Historia Social Argentina",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHorariaTotal": 84,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-259",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-259",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "soc-260",
+      "codigo": "260",
+      "nombre": "Sociología Sistemática",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHorariaTotal": 84,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-257",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-257",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "soc-258",
+      "codigo": "258",
+      "nombre": "Metodología I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHorariaTotal": 84,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-251",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-255",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-256",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-251",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-255",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-256",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "soc-261",
+      "codigo": "261",
+      "nombre": "Metodología II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHorariaTotal": 56,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-258",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-258",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "soc-264",
+      "codigo": "264",
+      "nombre": "Metodología III",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHorariaTotal": 56,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-261",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-261",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "soc-265",
+      "codigo": "265",
+      "nombre": "Análisis de la Sociedad Argentina",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHorariaTotal": 56,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-262",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-254",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-262",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-254",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "soc-263",
+      "codigo": "263",
+      "nombre": "Sociología Política",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHorariaTotal": 56,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-260",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-253",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-256",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-260",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-253",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-256",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "soc-266",
+      "codigo": "266",
+      "nombre": "Psicología Social",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Materias Obligatorias",
+      "cargaHorariaTotal": 56,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-260",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-260",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "soc-se-1",
+      "codigo": "SE-1",
+      "nombre": "Sociología Especial 1 (Optativa)",
+      "tramo": "carrera",
+      "ciclo": "Sociologías Especiales (6 a elegir)",
+      "cargaHorariaTotal": 56,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-257",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-258",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-257",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-258",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "soc-se-2",
+      "codigo": "SE-2",
+      "nombre": "Sociología Especial 2 (Optativa)",
+      "tramo": "carrera",
+      "ciclo": "Sociologías Especiales (6 a elegir)",
+      "cargaHorariaTotal": 56,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-257",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-258",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-257",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-258",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "soc-se-3",
+      "codigo": "SE-3",
+      "nombre": "Sociología Especial 3 (Optativa)",
+      "tramo": "carrera",
+      "ciclo": "Sociologías Especiales (6 a elegir)",
+      "cargaHorariaTotal": 56,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-257",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-258",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-257",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-258",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "soc-se-4",
+      "codigo": "SE-4",
+      "nombre": "Sociología Especial 4 (Optativa)",
+      "tramo": "carrera",
+      "ciclo": "Sociologías Especiales (6 a elegir)",
+      "cargaHorariaTotal": 56,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-257",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-258",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-257",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-258",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "soc-se-5",
+      "codigo": "SE-5",
+      "nombre": "Sociología Especial 5 (Optativa)",
+      "tramo": "carrera",
+      "ciclo": "Sociologías Especiales (6 a elegir)",
+      "cargaHorariaTotal": 56,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-257",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-258",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-257",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-258",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "soc-se-6",
+      "codigo": "SE-6",
+      "nombre": "Sociología Especial 6 (Optativa)",
+      "tramo": "carrera",
+      "ciclo": "Sociologías Especiales (6 a elegir)",
+      "cargaHorariaTotal": 56,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-257",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-258",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-257",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-258",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "soc-tse-1",
+      "codigo": "TSE-1",
+      "nombre": "Teoría Sociológica Especial 1 (Optativa)",
+      "tramo": "carrera",
+      "ciclo": "Teorías Sociológicas Especiales (3 a elegir)",
+      "cargaHorariaTotal": 56,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-260",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-258",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-260",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-258",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "soc-tse-2",
+      "codigo": "TSE-2",
+      "nombre": "Teoría Sociológica Especial 2 (Optativa)",
+      "tramo": "carrera",
+      "ciclo": "Teorías Sociológicas Especiales (3 a elegir)",
+      "cargaHorariaTotal": 56,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-260",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-258",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-260",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-258",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "soc-tse-3",
+      "codigo": "TSE-3",
+      "nombre": "Teoría Sociológica Especial 3 (Optativa)",
+      "tramo": "carrera",
+      "ciclo": "Teorías Sociológicas Especiales (3 a elegir)",
+      "cargaHorariaTotal": 56,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-260",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-258",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-260",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-258",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "soc-inv",
+      "codigo": "INV-200",
+      "nombre": "Talleres, Seminarios o Investigación (200 horas)",
+      "tramo": "carrera",
+      "ciclo": "Formación como Investigador",
+      "cargaHorariaTotal": 200,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-260",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-258",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "soc-260",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "soc-258",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Acreditar 200 horas mediante talleres (anuales/bianuales), seminarios de investigación o participación en investigaciones del Instituto de Sociología."
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 9,
+      "descripcion": "6 Sociologías Especiales (56 hs c/u, req. HCS II + Metodología I) y 3 Teorías Sociológicas Especiales (56 hs c/u, req. Sociología Sistemática + Metodología I).",
+      "sugeridas": [
+        {
+          "id": "soc-tse-1",
+          "nombre": "[Teoría Sociológica] Escuela marxista",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-tse-2",
+          "nombre": "[Teoría Sociológica] Escuela estructural funcionalista",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-tse-3",
+          "nombre": "[Teoría Sociológica] Escuela de Frankfurt",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-tse-4",
+          "nombre": "[Teoría Sociológica] Seminario de lectura de 'El Capital'",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-tse-5",
+          "nombre": "[Teoría Sociológica] Seminario de lectura de 'Economía y Sociedad' de Weber",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-tse-6",
+          "nombre": "[Teoría Sociológica] Pensamiento sociológico de Max Weber",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-tse-7",
+          "nombre": "[Teoría Sociológica] Teorías sociológicas contemporáneas",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-tse-8",
+          "nombre": "[Teoría Sociológica] Teorías sobre las clases sociales",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-tse-9",
+          "nombre": "[Teoría Sociológica] Aportes teóricos latinoamericanos",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-tse-10",
+          "nombre": "[Teoría Sociológica] Teorías del poder y del estado",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-se-1",
+          "nombre": "[Sociología Especial] Sociología de la burocracia",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-se-2",
+          "nombre": "[Sociología Especial] Sociología agraria",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-se-3",
+          "nombre": "[Sociología Especial] Sociología urbana",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-se-4",
+          "nombre": "[Sociología Especial] Sociología laboral",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-se-5",
+          "nombre": "[Sociología Especial] Sociología de la educación",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-se-6",
+          "nombre": "[Sociología Especial] Sociología de las organizaciones",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-se-7",
+          "nombre": "[Sociología Especial] Sociología de la cultura",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-se-8",
+          "nombre": "[Sociología Especial] Sociología de la salud",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-se-9",
+          "nombre": "[Sociología Especial] Sociología de la familia",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-se-10",
+          "nombre": "[Sociología Especial] Historia del pensamiento social argentino",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-se-11",
+          "nombre": "[Sociología Especial] Sociología de la comunicación",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-se-12",
+          "nombre": "[Sociología Especial] Planificación social",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-se-13",
+          "nombre": "[Sociología Especial] Dinámica de grupos",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-se-14",
+          "nombre": "[Sociología Especial] Sociología de América Latina",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-se-15",
+          "nombre": "[Sociología Especial] Análisis de la sociedad argentina II",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-se-16",
+          "nombre": "[Sociología Especial] Sociología de la época actual",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-se-17",
+          "nombre": "[Sociología Especial] Política social",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-se-18",
+          "nombre": "[Sociología Especial] Sociología política II",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-se-19",
+          "nombre": "[Sociología Especial] Metodología IV",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-se-20",
+          "nombre": "[Sociología Especial] Sociología del cambio social",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-se-21",
+          "nombre": "[Sociología Especial] Ideología, lenguaje y sociedad",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-se-22",
+          "nombre": "[Sociología Especial] Sociología del conocimiento",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-se-23",
+          "nombre": "[Sociología Especial] Demografía social",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-se-24",
+          "nombre": "[Sociología Especial] Psicología general",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-se-25",
+          "nombre": "[Sociología Especial] Economía III",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-se-26",
+          "nombre": "[Sociología Especial] Antropología social",
+          "cargaHoraria": 56
+        },
+        {
+          "id": "soc-se-27",
+          "nombre": "[Sociología Especial] Estadística",
+          "cargaHoraria": 56
+        }
+      ]
+    },
+    "idiomas": [
+      {
+        "id": "soc-idioma",
+        "idioma": "Francés o Inglés",
+        "nivelExigido": "3 niveles aprobados",
+        "descripcion": "Requisito previo: CBC completo."
+      }
+    ],
+    "otrosRequisitos": [
+      {
+        "id": "soc-inv",
+        "tipo": "practica",
+        "nombre": "Formación como Investigador (200 hs)",
+        "valorObjetivo": 200,
+        "unidad": "horas",
+        "descripcion": "Requiere Sociología Sistemática (260) y Metodología I (258)."
+      }
+    ]
+  }
+}

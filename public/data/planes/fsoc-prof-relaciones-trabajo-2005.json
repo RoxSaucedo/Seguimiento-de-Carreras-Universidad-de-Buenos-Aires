@@ -1,0 +1,1018 @@
+{
+  "schemaVersion": 1,
+  "facultad": "Facultad de Ciencias Sociales",
+  "facultadSigla": "FSOC",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "id": "fsoc-prof-relaciones-trabajo-2005",
+  "carrera": "Profesorado de Enseñanza Media y Superior en Relaciones del Trabajo",
+  "planNombre": "Plan de Estudios 2005 (Res. CS 5982/05 / Res. ME 153/09)",
+  "anioPlan": 2005,
+  "fuenteOficial": "https://www.sociales.uba.ar/carreras/profesorados/profesorado-relaciones-del-trabajo/",
+  "notasPlan": "Carga horaria total: 2890 horas (Res. ME 153/09: CBC 540 hs + 24 obligatorias RT 1440 hs + Optativas 90 hs + Pedagógico-Didáctico 540 hs + 3 niveles de idioma 180 hs + 100 hs de investigación en el campo educativo según Res. CD 3330/16). Los Licenciados en Relaciones del Trabajo (UBA) solo cursan el Área Pedagógico-Didáctica.",
+  "materias": [
+    {
+      "id": "prt-01",
+      "codigo": "01",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "prt-02",
+      "codigo": "02",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "prt-03",
+      "codigo": "03",
+      "nombre": "Sociología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "prt-04",
+      "codigo": "04",
+      "nombre": "Ciencia Política",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "prt-05",
+      "codigo": "05",
+      "nombre": "Psicología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "prt-06",
+      "codigo": "06",
+      "nombre": "Economía",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "prt-07",
+      "codigo": "07",
+      "nombre": "Principios de Sociología del Trabajo",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas de la Carrera de Relaciones del Trabajo",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "prt-08",
+      "codigo": "08",
+      "nombre": "Economía Política I",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas de la Carrera de Relaciones del Trabajo",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "prt-09",
+      "codigo": "09",
+      "nombre": "Administración de Empresas",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas de la Carrera de Relaciones del Trabajo",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "prt-10",
+      "codigo": "10",
+      "nombre": "Administración de Personal I (Introducción y Empleos)",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas de la Carrera de Relaciones del Trabajo",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-09",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-09",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "prt-11",
+      "codigo": "11",
+      "nombre": "Derecho del Trabajo I (Individual)",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas de la Carrera de Relaciones del Trabajo",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "prt-12",
+      "codigo": "12",
+      "nombre": "Estadística Aplicada I",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas de la Carrera de Relaciones del Trabajo",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "prt-13",
+      "codigo": "13",
+      "nombre": "Economía Política II",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas de la Carrera de Relaciones del Trabajo",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-08",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-08",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "prt-14",
+      "codigo": "14",
+      "nombre": "Estadística Aplicada II",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas de la Carrera de Relaciones del Trabajo",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-12",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-12",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "prt-15",
+      "codigo": "15",
+      "nombre": "Economía del Trabajo",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas de la Carrera de Relaciones del Trabajo",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-13",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-13",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "prt-16",
+      "codigo": "16",
+      "nombre": "Historia Social Contemporánea",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas de la Carrera de Relaciones del Trabajo",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "prt-17",
+      "codigo": "17",
+      "nombre": "Derecho del Trabajo II (Colectivo)",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas de la Carrera de Relaciones del Trabajo",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-11",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-11",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "prt-18",
+      "codigo": "18",
+      "nombre": "Administración de Personal II (Política y Adm. de Remuneraciones)",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas de la Carrera de Relaciones del Trabajo",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-10",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "prt-14",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-10",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "prt-14",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "prt-19",
+      "codigo": "19",
+      "nombre": "Administración de Personal III (Capacitación y Planeamiento)",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas de la Carrera de Relaciones del Trabajo",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-18",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-18",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "prt-20",
+      "codigo": "20",
+      "nombre": "Computación y Sistemas de Información",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas de la Carrera de Relaciones del Trabajo",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-14",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-14",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "prt-21",
+      "codigo": "21",
+      "nombre": "Psicología del Trabajo",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas de la Carrera de Relaciones del Trabajo",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-09",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-09",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "prt-22",
+      "codigo": "22",
+      "nombre": "Relaciones del Trabajo",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas de la Carrera de Relaciones del Trabajo",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-15",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "prt-24",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-15",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "prt-24",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "prt-23",
+      "codigo": "23",
+      "nombre": "Estructura Económica y Social Argentina",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas de la Carrera de Relaciones del Trabajo",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-13",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "prt-14",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "prt-16",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-13",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "prt-14",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "prt-16",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "prt-24",
+      "codigo": "24",
+      "nombre": "Derecho Administrativo y Procesal del Trabajo",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas de la Carrera de Relaciones del Trabajo",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-17",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-17",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "prt-25",
+      "codigo": "25",
+      "nombre": "Condiciones y Medio Ambiente de Trabajo I",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas de la Carrera de Relaciones del Trabajo",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-15",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "prt-17",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-15",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "prt-17",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "prt-26",
+      "codigo": "26",
+      "nombre": "Sociología del Trabajo",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas de la Carrera de Relaciones del Trabajo",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-07",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-07",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "prt-27",
+      "codigo": "27",
+      "nombre": "Derecho de la Seguridad Social",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas de la Carrera de Relaciones del Trabajo",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-22",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-22",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "prt-28",
+      "codigo": "28",
+      "nombre": "Teoría y Comportamiento Organizacional",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas de la Carrera de Relaciones del Trabajo",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-19",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "prt-20",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "prt-21",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "prt-26",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-19",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "prt-20",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "prt-21",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "prt-26",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "prt-29",
+      "codigo": "29",
+      "nombre": "Historia del Movimiento Obrero Nacional e Internacional",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas de la Carrera de Relaciones del Trabajo",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-23",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-23",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "prt-30",
+      "codigo": "30",
+      "nombre": "Metodología de la Investigación y de la Evaluación",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas de la Carrera de Relaciones del Trabajo",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-07",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "prt-14",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "prt-21",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-07",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "prt-14",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "prt-21",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "prt-31",
+      "codigo": "31",
+      "nombre": "Materias Optativas",
+      "tramo": "carrera",
+      "ciclo": "Asignaturas Optativas de Relaciones del Trabajo",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "descripcion": "Se deben aprobar 2 asignaturas electivas de la oferta cuatrimestral (Anexo II Res. ME 153/09 computa 90 hs para el bloque optativo)."
+    },
+    {
+      "id": "prt-32",
+      "codigo": "32",
+      "nombre": "Sociología de la Educación",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Área de Formación Pedagógico-Didáctica",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "prt-33",
+      "codigo": "33",
+      "nombre": "Políticas e Instituciones Educativas",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Área de Formación Pedagógico-Didáctica",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "prt-34",
+      "codigo": "34",
+      "nombre": "Teorías del Aprendizaje del Adolescente, Joven y Adulto",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Área de Formación Pedagógico-Didáctica",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "prt-35",
+      "codigo": "35",
+      "nombre": "Didáctica General",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Área de Formación Pedagógico-Didáctica",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "prt-36",
+      "codigo": "36",
+      "nombre": "Seminario de Investigación sobre la Práctica Docente",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Área de Formación Pedagógico-Didáctica",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "prt-37",
+      "codigo": "37",
+      "nombre": "Didáctica Especial y Residencia (Anual)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Área de Formación Pedagógico-Didáctica",
+      "cuatrimestreSugerido": "Anual",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 180,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-35",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "prt-35",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "prt-ped-opt",
+      "codigo": "PED-OPT",
+      "nombre": "Seminario Optativo (Problemática Educativa)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Área de Formación Pedagógico-Didáctica",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "descripcion": "Listado en la estructura web del Área Pedagógico-Didáctica."
+    }
+  ],
+  "requisitosComplementarios": {
+    "idiomas": [
+      {
+        "id": "prt-idioma",
+        "idioma": "Inglés o Portugués",
+        "nivelExigido": "3 niveles aprobados (180 hs totales)",
+        "descripcion": "Res. ME 153/09 establece 3 niveles de Inglés (4 hs/cuat, 180 hs); el sitio de la Facultad contempla Inglés o Portugués."
+      }
+    ],
+    "otrosRequisitos": [
+      {
+        "id": "prt-inv",
+        "tipo": "practica",
+        "nombre": "Horas de investigación en el campo educativo",
+        "valorObjetivo": 100,
+        "unidad": "horas",
+        "descripcion": "Reglamentadas por Res. CD 3330/16."
+      }
+    ]
+  }
+}

@@ -1,0 +1,1028 @@
+{
+  "schemaVersion": 1,
+  "facultad": "Facultad de Psicología",
+  "facultadSigla": "PSI",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "aprobada",
+    "paraFinal": "aprobada"
+  },
+  "id": "psi-terapia-ocupacional-1994",
+  "carrera": "Licenciatura en Terapia Ocupacional",
+  "planNombre": "Plan de Estudios Vigente — Terapia Ocupacional",
+  "fuenteOficial": "https://www.psi.uba.ar/academica.php?var=terapiaocupacional/index.php",
+  "notasPlan": "6 materias del CBC + 23 asignaturas obligatorias (cód. 401 a 423) + Requisito Idioma Módulos I y II. Las Prácticas Profesionales I a IV tienen régimen de promoción directa.",
+  "materias": [
+    {
+      "id": "to-cbc-ipc",
+      "codigo": "CBC-IPC",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "to-cbc-icse",
+      "codigo": "CBC-ICSE",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "to-cbc-bio",
+      "codigo": "CBC-BIO",
+      "nombre": "Biología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "to-cbc-mat",
+      "codigo": "CBC-MAT",
+      "nombre": "Matemática",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "to-cbc-soc",
+      "codigo": "CBC-SOC",
+      "nombre": "Sociología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "to-cbc-psi",
+      "codigo": "CBC-PSI",
+      "nombre": "Psicología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "to-401",
+      "codigo": "401",
+      "nombre": "Teoría y Técnica de Terapia Ocupacional I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ]
+    },
+    {
+      "id": "to-402",
+      "codigo": "402",
+      "nombre": "La Ocupación y su Proceso I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ]
+    },
+    {
+      "id": "to-403",
+      "codigo": "403",
+      "nombre": "Anatomía",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ]
+    },
+    {
+      "id": "to-404",
+      "codigo": "404",
+      "nombre": "Fisiología",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ]
+    },
+    {
+      "id": "to-405",
+      "codigo": "405",
+      "nombre": "Psicología de los Ciclos Vitales I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ]
+    },
+    {
+      "id": "to-414",
+      "codigo": "414",
+      "nombre": "Psicología Social de las Instituciones y de los Grupos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ]
+    },
+    {
+      "id": "to-420",
+      "codigo": "420",
+      "nombre": "Metodología de la Investigación y Estadística",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ]
+    },
+    {
+      "id": "to-406",
+      "codigo": "406",
+      "nombre": "Teoría y Técnica de Terapia Ocupacional II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-402",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-401",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-404",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-405",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-402",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-401",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-404",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-405",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "to-407",
+      "codigo": "407",
+      "nombre": "La Ocupación y su Proceso II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-402",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-402",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "to-408",
+      "codigo": "408",
+      "nombre": "Psicología de los Ciclos Vitales II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-405",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-405",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "to-409",
+      "codigo": "409",
+      "nombre": "Clínica Médica y Neurología",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-403",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-404",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-403",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-404",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "to-423",
+      "codigo": "423",
+      "nombre": "Biomecánica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-403",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-403",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "to-410",
+      "codigo": "410",
+      "nombre": "Ortopedia",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-409",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-423",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-403",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-404",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-409",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-423",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-403",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-404",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "to-411",
+      "codigo": "411",
+      "nombre": "Psicopatología",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-408",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-405",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-408",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-405",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "to-412",
+      "codigo": "412",
+      "nombre": "Práctica Profesional I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-408",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-401",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-402",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-406",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-407",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-409",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-408",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-401",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-402",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-406",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-407",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-409",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa (sin examen final)."
+    },
+    {
+      "id": "to-413",
+      "codigo": "413",
+      "nombre": "Teoría y Técnica de Terapia Ocupacional III",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-406",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-409",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-423",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-401",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-403",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-404",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-407",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-406",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-409",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-423",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-401",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-403",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-404",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-407",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "to-415",
+      "codigo": "415",
+      "nombre": "Práctica Profesional II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-410",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-412",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-413",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-423",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-410",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-412",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-413",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-423",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa (sin examen final)."
+    },
+    {
+      "id": "to-416",
+      "codigo": "416",
+      "nombre": "Teoría y Técnica de Terapia Ocupacional IV",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-411",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-401",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-407",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-408",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-413",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-411",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-401",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-407",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-408",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-413",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "to-417",
+      "codigo": "417",
+      "nombre": "Práctica Profesional III",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-414",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-411",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-412",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-416",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-415",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-414",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-411",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-412",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-416",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-415",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa (sin examen final)."
+    },
+    {
+      "id": "to-418",
+      "codigo": "418",
+      "nombre": "Teoría y Técnica de Terapia Ocupacional V",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-401",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-407",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-416",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-401",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-407",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-416",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "to-419",
+      "codigo": "419",
+      "nombre": "La Ocupación y su Proceso III",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-407",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-413",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-407",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-413",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "to-421",
+      "codigo": "421",
+      "nombre": "Orientación para el Ejercicio Profesional",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-401",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-406",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-413",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-416",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-418",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-401",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-406",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-413",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-416",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-418",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "to-422",
+      "codigo": "422",
+      "nombre": "Práctica Profesional IV",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-419",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-412",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-415",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-417",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-418",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "to-419",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-412",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-415",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-417",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "to-418",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa (sin examen final)."
+    }
+  ],
+  "requisitosComplementarios": {
+    "idiomas": [
+      {
+        "id": "to-idioma",
+        "idioma": "Inglés o Francés (Módulos I y II)",
+        "nivelExigido": "Módulos I y II aprobados",
+        "descripcion": "Requisito para cursar: Teoría y Técnica de Terapia Ocupacional I (401) y La Ocupación y su Proceso I (402)."
+      }
+    ]
+  }
+}

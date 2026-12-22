@@ -1,0 +1,1450 @@
+{
+  "schemaVersion": 1,
+  "facultad": "Facultad de Psicología",
+  "facultadSigla": "PSI",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "aprobada",
+    "paraFinal": "aprobada"
+  },
+  "id": "psi-musicoterapia-2017",
+  "carrera": "Licenciatura en Musicoterapia",
+  "planNombre": "Plan de Estudios 2017 (vigente)",
+  "anioPlan": 2017,
+  "fuenteOficial": "https://www.psi.uba.ar/musicoterapia/estructura_materias_cargahoraria.pdf",
+  "notasPlan": "Carga horaria total: 3228 horas (448 hs CBC + 2600 hs materias, seminarios, idioma y prácticas + 180 hs Tesis). Para ingresar se requiere aprobar las 6 materias del CBC y el Examen de Acreditación de Conocimientos Musicales (Cód. 305) o Curso de Formación Musical (Cód. 329).",
+  "materias": [
+    {
+      "id": "mus-cbc-ipc",
+      "codigo": "CBC-1",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Primer Año — Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "mus-cbc-icse",
+      "codigo": "CBC-2",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Primer Año — Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "mus-cbc-psi",
+      "codigo": "CBC-3",
+      "nombre": "Psicología",
+      "tramo": "cbc",
+      "ciclo": "Primer Año — Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "mus-cbc-bio",
+      "codigo": "CBC-4",
+      "nombre": "Biología",
+      "tramo": "cbc",
+      "ciclo": "Primer Año — Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "mus-cbc-mat",
+      "codigo": "CBC-5",
+      "nombre": "Matemática",
+      "tramo": "cbc",
+      "ciclo": "Primer Año — Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "mus-cbc-sem",
+      "codigo": "CBC-6",
+      "nombre": "Semiología",
+      "tramo": "cbc",
+      "ciclo": "Primer Año — Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "mus-293",
+      "codigo": "293",
+      "nombre": "Musicoterapia I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "descripcion": "Requiere CBC + Examen de Acreditación de Conocimientos Musicales (305) o Curso de Formación Musical (329)."
+    },
+    {
+      "id": "mus-296",
+      "codigo": "296",
+      "nombre": "Psicología del Ciclo Vital I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ]
+    },
+    {
+      "id": "mus-297",
+      "codigo": "297",
+      "nombre": "Sociedad e Instituciones",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ]
+    },
+    {
+      "id": "mus-298",
+      "codigo": "298",
+      "nombre": "Neurofisiopatología",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ]
+    },
+    {
+      "id": "mus-294",
+      "codigo": "294",
+      "nombre": "Taller de Instrumentos Aerófonos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ]
+    },
+    {
+      "id": "mus-295",
+      "codigo": "295",
+      "nombre": "Técnicas Corporales",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ]
+    },
+    {
+      "id": "mus-302",
+      "codigo": "302",
+      "nombre": "Psicología del Ciclo Vital II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-296",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-296",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "mus-301",
+      "codigo": "301",
+      "nombre": "Teoría y Técnica de Grupos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-297",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-297",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "mus-300",
+      "codigo": "300",
+      "nombre": "Neuropsicopatología",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-298",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-298",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "mus-303",
+      "codigo": "303",
+      "nombre": "Taller de Guitarra",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ]
+    },
+    {
+      "id": "mus-299",
+      "codigo": "299",
+      "nombre": "Técnica Vocal I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ]
+    },
+    {
+      "id": "mus-328",
+      "codigo": "328",
+      "nombre": "Musicoterapia II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-293",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-293",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "mus-307",
+      "codigo": "307",
+      "nombre": "Audioperceptiva Aplicada I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-300",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-300",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "mus-308",
+      "codigo": "308",
+      "nombre": "Taller de Instrumentos de Percusión",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común (CBC) aprobado"
+        }
+      ]
+    },
+    {
+      "id": "mus-306",
+      "codigo": "306",
+      "nombre": "Técnica Vocal II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-299",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-299",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "mus-ID-1",
+      "codigo": "ID-1",
+      "nombre": "Requisito Idioma: Inglés o Francés. Módulo I",
+      "tramo": "carrera",
+      "ciclo": "Requisito Idioma",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-293",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-293",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "mus-309",
+      "codigo": "309",
+      "nombre": "Musicoterapia en el Ámbito Educativo",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-328",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-301",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-306",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-308",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-328",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-301",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-306",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-308",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "mus-311",
+      "codigo": "311",
+      "nombre": "Escuelas Psicológicas Contemporáneas",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-328",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-302",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-301",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-300",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-328",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-302",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-301",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-300",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "mus-310",
+      "codigo": "310",
+      "nombre": "Audioperceptiva Aplicada II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-302",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-307",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-302",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-307",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "mus-ID-2",
+      "codigo": "ID-2",
+      "nombre": "Requisito Idioma: Inglés o Francés. Módulo II",
+      "tramo": "carrera",
+      "ciclo": "Requisito Idioma",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-ID-1",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-ID-1",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "mus-312",
+      "codigo": "312",
+      "nombre": "Musicoterapia, Comunicación y Discapacidad",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-328",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-300",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-310",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-328",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-300",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-310",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "mus-304",
+      "codigo": "304",
+      "nombre": "Psicopatología",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-311",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-311",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "mus-313",
+      "codigo": "313",
+      "nombre": "Estadística y Metodología de la Investigación",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-328",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-310",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-328",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-310",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "mus-314",
+      "codigo": "314",
+      "nombre": "Antropología de la Música",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-310",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-310",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "mus-315",
+      "codigo": "315",
+      "nombre": "Musicoterapia III",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-304",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-314",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-304",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-314",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "mus-316",
+      "codigo": "316",
+      "nombre": "Musicoterapia en Salud Mental",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-304",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-314",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-304",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-314",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "mus-317",
+      "codigo": "317",
+      "nombre": "Grupo de Improvisación en Musicoterapia",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "anioSugerido": 4,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-304",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-314",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-306",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-308",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-304",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-314",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-306",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-308",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "mus-318",
+      "codigo": "318",
+      "nombre": "Seminario: Musicoterapia en el Ámbito Hospitalario",
+      "tramo": "carrera",
+      "ciclo": "Seminarios y Taller",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHorariaTotal": 20,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-312",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-304",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-317",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-312",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-304",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-317",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "mus-319",
+      "codigo": "319",
+      "nombre": "Seminario: Tecnología e Informática Aplicada a Musicoterapia",
+      "tramo": "carrera",
+      "ciclo": "Seminarios y Taller",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHorariaTotal": 20,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-317",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-311",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-304",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-317",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-311",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-304",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "mus-320",
+      "codigo": "320",
+      "nombre": "Seminario: Gestión y Organización del Equipo Interdisciplinario de Salud",
+      "tramo": "carrera",
+      "ciclo": "Seminarios y Taller",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHorariaTotal": 20,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-312",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-315",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-316",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-309",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-312",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-315",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-316",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-309",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "mus-321",
+      "codigo": "321",
+      "nombre": "Taller: Ética Profesional y Derechos Humanos",
+      "tramo": "carrera",
+      "ciclo": "Seminarios y Taller",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "1° Cuatrimestre",
+      "cargaHorariaTotal": 20,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-312",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-315",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-316",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-319",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "mus-312",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-315",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-316",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "mus-319",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "mus-330",
+      "codigo": "330",
+      "nombre": "Práctica Profesional. Módulo I: Área Clínica",
+      "tramo": "carrera",
+      "ciclo": "Prácticas Profesionales",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "condicion": "aprobada",
+          "excludeIds": [
+            "mus-330",
+            "mus-331",
+            "mus-332",
+            "mus-333",
+            "mus-334",
+            "mus-335"
+          ],
+          "label": "Todas las materias obligatorias de la carrera aprobadas"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "condicion": "aprobada",
+          "excludeIds": [
+            "mus-330",
+            "mus-331",
+            "mus-332",
+            "mus-333",
+            "mus-334",
+            "mus-335"
+          ],
+          "label": "Todas las materias obligatorias de la carrera aprobadas"
+        }
+      ]
+    },
+    {
+      "id": "mus-331",
+      "codigo": "331",
+      "nombre": "Práctica Profesional. Módulo II: Área Clínica",
+      "tramo": "carrera",
+      "ciclo": "Prácticas Profesionales",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "condicion": "aprobada",
+          "excludeIds": [
+            "mus-330",
+            "mus-331",
+            "mus-332",
+            "mus-333",
+            "mus-334",
+            "mus-335"
+          ],
+          "label": "Todas las materias obligatorias de la carrera aprobadas"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "condicion": "aprobada",
+          "excludeIds": [
+            "mus-330",
+            "mus-331",
+            "mus-332",
+            "mus-333",
+            "mus-334",
+            "mus-335"
+          ],
+          "label": "Todas las materias obligatorias de la carrera aprobadas"
+        }
+      ]
+    },
+    {
+      "id": "mus-332",
+      "codigo": "332",
+      "nombre": "Práctica Profesional. Módulo I: Área Educacional",
+      "tramo": "carrera",
+      "ciclo": "Prácticas Profesionales",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "condicion": "aprobada",
+          "excludeIds": [
+            "mus-330",
+            "mus-331",
+            "mus-332",
+            "mus-333",
+            "mus-334",
+            "mus-335"
+          ],
+          "label": "Todas las materias obligatorias de la carrera aprobadas"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "condicion": "aprobada",
+          "excludeIds": [
+            "mus-330",
+            "mus-331",
+            "mus-332",
+            "mus-333",
+            "mus-334",
+            "mus-335"
+          ],
+          "label": "Todas las materias obligatorias de la carrera aprobadas"
+        }
+      ]
+    },
+    {
+      "id": "mus-333",
+      "codigo": "333",
+      "nombre": "Práctica Profesional. Módulo II: Área Educacional",
+      "tramo": "carrera",
+      "ciclo": "Prácticas Profesionales",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "condicion": "aprobada",
+          "excludeIds": [
+            "mus-330",
+            "mus-331",
+            "mus-332",
+            "mus-333",
+            "mus-334",
+            "mus-335"
+          ],
+          "label": "Todas las materias obligatorias de la carrera aprobadas"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "condicion": "aprobada",
+          "excludeIds": [
+            "mus-330",
+            "mus-331",
+            "mus-332",
+            "mus-333",
+            "mus-334",
+            "mus-335"
+          ],
+          "label": "Todas las materias obligatorias de la carrera aprobadas"
+        }
+      ]
+    },
+    {
+      "id": "mus-334",
+      "codigo": "334",
+      "nombre": "Práctica Profesional. Módulo I: Área Emergente",
+      "tramo": "carrera",
+      "ciclo": "Prácticas Profesionales",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "condicion": "aprobada",
+          "excludeIds": [
+            "mus-330",
+            "mus-331",
+            "mus-332",
+            "mus-333",
+            "mus-334",
+            "mus-335"
+          ],
+          "label": "Todas las materias obligatorias de la carrera aprobadas"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "condicion": "aprobada",
+          "excludeIds": [
+            "mus-330",
+            "mus-331",
+            "mus-332",
+            "mus-333",
+            "mus-334",
+            "mus-335"
+          ],
+          "label": "Todas las materias obligatorias de la carrera aprobadas"
+        }
+      ]
+    },
+    {
+      "id": "mus-335",
+      "codigo": "335",
+      "nombre": "Práctica Profesional. Módulo II: Área Emergente",
+      "tramo": "carrera",
+      "ciclo": "Prácticas Profesionales",
+      "anioSugerido": 5,
+      "cuatrimestreSugerido": "2° Cuatrimestre",
+      "cargaHorariaTotal": 90,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "condicion": "aprobada",
+          "excludeIds": [
+            "mus-330",
+            "mus-331",
+            "mus-332",
+            "mus-333",
+            "mus-334",
+            "mus-335"
+          ],
+          "label": "Todas las materias obligatorias de la carrera aprobadas"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "condicion": "aprobada",
+          "excludeIds": [
+            "mus-330",
+            "mus-331",
+            "mus-332",
+            "mus-333",
+            "mus-334",
+            "mus-335"
+          ],
+          "label": "Todas las materias obligatorias de la carrera aprobadas"
+        }
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "otrosRequisitos": [
+      {
+        "id": "mus-exacom",
+        "tipo": "otro",
+        "nombre": "Examen de Acreditación de Conocimientos Musicales (305) o Curso de Formación Musical (329)",
+        "descripcion": "Requisito de ingreso que puede rendirse/cursarse simultáneamente con el CBC."
+      },
+      {
+        "id": "mus-tesis",
+        "tipo": "tesis",
+        "nombre": "Tesis de Licenciatura",
+        "descripcion": "Una vez aprobadas todas las materias obligatorias se procede a la elaboración y presentación de la Tesis.",
+        "valorObjetivo": 180,
+        "unidad": "horas"
+      }
+    ]
+  }
+}

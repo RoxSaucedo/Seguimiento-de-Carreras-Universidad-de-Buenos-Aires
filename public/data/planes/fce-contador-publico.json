@@ -1,0 +1,1075 @@
+{
+  "schemaVersion": 1,
+  "facultad": "Facultad de Ciencias Económicas",
+  "facultadSigla": "FCE",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "aprobada",
+    "paraFinal": "aprobada"
+  },
+  "id": "fce-contador-publico",
+  "carrera": "Contador Público",
+  "planNombre": "Plan de Estudios Vigente — Contador Público",
+  "fuenteOficial": "https://www.economicas.uba.ar/wp-content/uploads/2026/02/contador-publico.html",
+  "notasPlan": "Carga horaria total: 2808 horas (Subtotal 1: 2628 hs; Subtotal 2 Talleres de Práctica Profesional: 180 hs). Para el inicio del Segundo Tramo se requiere la aprobación de todas las asignaturas del Primer Tramo (CBC).",
+  "materias": [
+    {
+      "id": "cp-241",
+      "codigo": "241",
+      "nombre": "Análisis Matemático I",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "cp-242",
+      "codigo": "242",
+      "nombre": "Economía",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "cp-243",
+      "codigo": "243",
+      "nombre": "Sociología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "cp-244",
+      "codigo": "244",
+      "nombre": "Metodología de las Ciencias Sociales",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "cp-245",
+      "codigo": "245",
+      "nombre": "Álgebra",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "cp-246",
+      "codigo": "246",
+      "nombre": "Historia Económica y Social General",
+      "tramo": "cbc",
+      "ciclo": "Ciclo General — Primer Tramo (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "cp-247",
+      "codigo": "247",
+      "nombre": "Teoría Contable",
+      "tramo": "carrera",
+      "ciclo": "Ciclo General — Segundo Tramo",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "cp-248",
+      "codigo": "248",
+      "nombre": "Estadística I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo General — Segundo Tramo",
+      "anioSugerido": 2,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "cp-249",
+      "codigo": "249",
+      "nombre": "Historia Económica y Social Argentina",
+      "tramo": "carrera",
+      "ciclo": "Ciclo General — Segundo Tramo",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "cp-250",
+      "codigo": "250",
+      "nombre": "Microeconomía I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo General — Segundo Tramo",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "cp-251",
+      "codigo": "251",
+      "nombre": "Instituciones de Derecho Público",
+      "tramo": "carrera",
+      "ciclo": "Ciclo General — Segundo Tramo",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "cp-252",
+      "codigo": "252",
+      "nombre": "Administración General",
+      "tramo": "carrera",
+      "ciclo": "Ciclo General — Segundo Tramo",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "cp-273",
+      "codigo": "273",
+      "nombre": "Instituciones de Derecho Privado",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-1359",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-1359",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-274",
+      "codigo": "274",
+      "nombre": "Sistemas Administrativos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-252",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-252",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-275",
+      "codigo": "275",
+      "nombre": "Tecnología de la Información",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-274",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-274",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-276",
+      "codigo": "276",
+      "nombre": "Cálculo Financiero",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-248",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-248",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-278",
+      "codigo": "278",
+      "nombre": "Macroeconomía y Política Económica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "cp-279",
+      "codigo": "279",
+      "nombre": "Administración Financiera",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-276",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-276",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-351",
+      "codigo": "351",
+      "nombre": "Sistemas Contables",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-247",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-247",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-353",
+      "codigo": "353",
+      "nombre": "Sistemas de Costos",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-247",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-247",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-354",
+      "codigo": "354",
+      "nombre": "Derecho del Trabajo y la Seguridad Social",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-251",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-1359",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-251",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-1359",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-355",
+      "codigo": "355",
+      "nombre": "Auditoría",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-362",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-1352",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-362",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-1352",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-356",
+      "codigo": "356",
+      "nombre": "Teoría y Técnica Impositiva I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-251",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-1352",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-251",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-1352",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-357",
+      "codigo": "357",
+      "nombre": "Teoría y Técnica Impositiva II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-356",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-356",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-362",
+      "codigo": "362",
+      "nombre": "Gestión y Costos para Contadores",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-353",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-353",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-1330",
+      "codigo": "1330",
+      "nombre": "Contabilidad Social y Ambiental",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 2,
+      "cargaHorariaTotal": 36,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-1352",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-1352",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-1352",
+      "codigo": "1352",
+      "nombre": "Contabilidad Financiera",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-351",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-353",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-351",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-353",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-1359",
+      "codigo": "1359",
+      "nombre": "Derecho Económico",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "cp-1360",
+      "codigo": "1360",
+      "nombre": "Derecho Crediticio, Bursátil e Insolvencia",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-273",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-354",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-273",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-354",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-1374",
+      "codigo": "1374",
+      "nombre": "Contabilidad Gubernamental y Control de Gestión",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-278",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-1352",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-278",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-1352",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-el1",
+      "codigo": "ELEC/OPT",
+      "nombre": "Asignatura Electiva u Optativa",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo General aprobado (CBC)"
+        }
+      ],
+      "descripcion": "Elegir 1 asignatura electiva del conjunto cerrado o 1 asignatura optativa aprobada anualmente (con sus correlativas respectivas)."
+    },
+    {
+      "id": "cp-1358",
+      "codigo": "1358",
+      "nombre": "Taller de Actuación Profesional Judicial",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional — Talleres de Práctica Profesional",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 72,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-355",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-1360",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-355",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-1360",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-1361",
+      "codigo": "1361",
+      "nombre": "Taller de Práctica Profesional en Organizaciones",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Profesional — Talleres de Práctica Profesional",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 108,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-273",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-279",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-355",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-1330",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-273",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-279",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-355",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-1330",
+          "condicion": "aprobada"
+        }
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 1,
+      "descripcion": "1 asignatura electiva (Res. CS 2210/03) u optativa de oferta anual (4 hs sem / 72 hs totales).",
+      "sugeridas": [
+        {
+          "id": "cp-el-721",
+          "codigo": "721",
+          "nombre": "Poder Económico y Derechos Humanos (sin correlativas previas)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-749",
+          "codigo": "749",
+          "nombre": "Administración de la Salud (req. 274)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-764",
+          "codigo": "764",
+          "nombre": "Gestión en la Economía Social (req. 274)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-768",
+          "codigo": "768",
+          "nombre": "Finanzas Públicas (req. 362)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-775",
+          "codigo": "775",
+          "nombre": "Seminario de Sindicatura Concursal (req. 357)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-776",
+          "codigo": "776",
+          "nombre": "Planeamiento y Control Presupuestario (req. 1352)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-786",
+          "codigo": "786",
+          "nombre": "Derecho de Seguros (req. 276)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-794",
+          "codigo": "794",
+          "nombre": "Administración Pública (req. 362)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-1708",
+          "codigo": "1708",
+          "nombre": "Economía y Delito (req. 278 y 276)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-1798",
+          "codigo": "1798",
+          "nombre": "Contabilidad Financiera Superior (req. 279)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-479",
+          "codigo": "479",
+          "nombre": "[Optativa 2026] Negocios Internacionales",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-482",
+          "codigo": "482",
+          "nombre": "[Optativa 2026] Gestión Estratégica para la Transformación Social",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-484",
+          "codigo": "484",
+          "nombre": "[Optativa 2026] Oratoria",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-485",
+          "codigo": "485",
+          "nombre": "[Optativa 2026] Fintech, Pagos Digitales y Criptoactivos",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-701",
+          "codigo": "701",
+          "nombre": "[Optativa 2026] Analítica de Datos",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-702",
+          "codigo": "702",
+          "nombre": "[Optativa 2026] Auditoría de Sistemas de Información",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-704",
+          "codigo": "704",
+          "nombre": "[Optativa 2026] Auditorías Especiales",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-706",
+          "codigo": "706",
+          "nombre": "[Optativa 2026] Marketing Digital",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-707",
+          "codigo": "707",
+          "nombre": "[Optativa 2026] Negociación",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-709",
+          "codigo": "709",
+          "nombre": "[Optativa 2026] Derecho Procesal -Recursos-",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-711",
+          "codigo": "711",
+          "nombre": "[Optativa 2026] Tributación en el Sector Agropecuario",
+          "cargaHoraria": 108
+        },
+        {
+          "id": "cp-el-719",
+          "codigo": "719",
+          "nombre": "[Optativa 2026] Gestión de Políticas Públicas",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-732",
+          "codigo": "732",
+          "nombre": "[Optativa 2026] Administración de Turismo",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-744",
+          "codigo": "744",
+          "nombre": "[Optativa 2026] Actuación del Contador en Prevención de Corrupción y Lavado de Activos",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-750",
+          "codigo": "750",
+          "nombre": "[Optativa 2026] Métodos Cuantitativos",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-769",
+          "codigo": "769",
+          "nombre": "[Optativa 2026] Procedimiento Contencioso Administrativo y Fiscal (req. 251 y 357)",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-770",
+          "codigo": "770",
+          "nombre": "[Optativa 2026] Seminario Avanzado de Costos",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-791",
+          "codigo": "791",
+          "nombre": "[Optativa 2026] Seminario Ética de las Ocupaciones",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-795",
+          "codigo": "795",
+          "nombre": "[Optativa 2026] Conducción de Equipos de Trabajo",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-800",
+          "codigo": "800",
+          "nombre": "[Optativa 2026] Procedimientos Presupuestarios y Parlamentarios",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-1711",
+          "codigo": "1711",
+          "nombre": "[Optativa 2026] Gestión de la Inteligencia Artificial",
+          "cargaHoraria": 72
+        },
+        {
+          "id": "cp-el-1799",
+          "codigo": "1799",
+          "nombre": "[Optativa 2026] Gestión de Recursos Informáticos",
+          "cargaHoraria": 72
+        }
+      ]
+    }
+  }
+}

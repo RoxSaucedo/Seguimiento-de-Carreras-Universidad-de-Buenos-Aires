@@ -1,0 +1,822 @@
+{
+  "schemaVersion": 1,
+  "id": "fmed-medicina-2024",
+  "facultad": "Facultad de Medicina",
+  "facultadSigla": "FMED",
+  "carrera": "Medicina",
+  "planNombre": "Plan 2024 (RESCS-2023-1217-UBA-REC)",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "med24-cbc1",
+      "codigo": "CBC1",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "CBC",
+      "anioSugerido": 1
+    },
+    {
+      "id": "med24-cbc2",
+      "codigo": "CBC2",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "CBC",
+      "anioSugerido": 1
+    },
+    {
+      "id": "med24-cbc3",
+      "codigo": "CBC3",
+      "nombre": "Química",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "CBC",
+      "anioSugerido": 1
+    },
+    {
+      "id": "med24-cbc4",
+      "codigo": "CBC4",
+      "nombre": "Física e Introducción a la Biofísica",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "CBC",
+      "anioSugerido": 1
+    },
+    {
+      "id": "med24-cbc5",
+      "codigo": "CBC5",
+      "nombre": "Biología e Introducción a la Biología Celular",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "CBC",
+      "anioSugerido": 1
+    },
+    {
+      "id": "med24-cbc6",
+      "codigo": "CBC6",
+      "nombre": "Matemática",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "CBC",
+      "anioSugerido": 1
+    },
+    {
+      "id": "med24-b1",
+      "codigo": "B01",
+      "nombre": "Anatomía",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Ciclo Biomédico"
+    },
+    {
+      "id": "med24-b2",
+      "codigo": "B02",
+      "nombre": "Histología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Ciclo Biomédico"
+    },
+    {
+      "id": "med24-b3",
+      "codigo": "B03",
+      "nombre": "Embriología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Ciclo Biomédico"
+    },
+    {
+      "id": "med24-b4",
+      "codigo": "B04",
+      "nombre": "Biología Molecular y Genética",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Ciclo Biomédico"
+    },
+    {
+      "id": "med24-b5",
+      "codigo": "B05",
+      "nombre": "Fisiología y Biofísica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "med24-b1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-b2",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-b3",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "med24-b4",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "med24-b3",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-b4",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Ciclo Biomédico"
+    },
+    {
+      "id": "med24-b6",
+      "codigo": "B06",
+      "nombre": "Bioquímica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "med24-b1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-b2",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-b3",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "med24-b4",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "med24-b3",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-b4",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Ciclo Biomédico"
+    },
+    {
+      "id": "med24-b7",
+      "codigo": "B07",
+      "nombre": "Inmunología Humana",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "med24-b1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-b2",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-b3",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "med24-b4",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "med24-b3",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-b4",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Ciclo Biomédico"
+    },
+    {
+      "id": "med24-b8",
+      "codigo": "B08",
+      "nombre": "Microbiología y Parasitología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "med24-b7",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "med24-b6",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "med24-b7",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-b6",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Ciclo Biomédico"
+    },
+    {
+      "id": "med24-t1",
+      "codigo": "T01",
+      "nombre": "Salud Mental",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Asignaturas Transversales",
+      "descripcion": "Cursable en Ciclo Biomédico o Clínico."
+    },
+    {
+      "id": "med24-t2",
+      "codigo": "T02",
+      "nombre": "Salud Pública",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Asignaturas Transversales",
+      "descripcion": "Cursable en Ciclo Biomédico o Clínico."
+    },
+    {
+      "id": "med24-t3",
+      "codigo": "T03",
+      "nombre": "Bioética",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Asignaturas Transversales",
+      "descripcion": "Cursable en Ciclo Biomédico o Clínico."
+    },
+    {
+      "id": "med24-t4",
+      "codigo": "T04",
+      "nombre": "Curso de Inglés para Ciencias de la Salud",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "CBC aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Asignaturas Transversales"
+    },
+    {
+      "id": "med24-c1",
+      "codigo": "C01",
+      "nombre": "Medicina I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "ciclo": "Ciclo Biomédico",
+          "label": "Ciclo Biomédico aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Ciclo Clínico"
+    },
+    {
+      "id": "med24-c2",
+      "codigo": "C02",
+      "nombre": "Patología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "ciclo": "Ciclo Biomédico",
+          "label": "Ciclo Biomédico aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Ciclo Clínico"
+    },
+    {
+      "id": "med24-c3",
+      "codigo": "C03",
+      "nombre": "Farmacología I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "ciclo": "Ciclo Biomédico",
+          "label": "Ciclo Biomédico aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Ciclo Clínico"
+    },
+    {
+      "id": "med24-c4",
+      "codigo": "C04",
+      "nombre": "Farmacología II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "med24-c1",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "med24-c3",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "med24-c1",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Ciclo Clínico"
+    },
+    {
+      "id": "med24-c5",
+      "codigo": "C05",
+      "nombre": "Psiquiatría",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "med24-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-c2",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-t1",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Ciclo Clínico"
+    },
+    {
+      "id": "med24-c6",
+      "codigo": "C06",
+      "nombre": "Medicina Legal y Deontología Médica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "med24-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-c2",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "med24-c3",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "Ciclo Clínico"
+    },
+    {
+      "id": "med24-c7",
+      "codigo": "C07",
+      "nombre": "Medicina II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "med24-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-c2",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Ciclo Clínico"
+    },
+    {
+      "id": "med24-c8",
+      "codigo": "C08",
+      "nombre": "Diagnóstico por Imágenes",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "med24-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-c2",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Ciclo Clínico"
+    },
+    {
+      "id": "med24-c9",
+      "codigo": "C09",
+      "nombre": "Nutrición",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "med24-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-c2",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Ciclo Clínico"
+    },
+    {
+      "id": "med24-c10",
+      "codigo": "C10",
+      "nombre": "Dermatología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "med24-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-c2",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Ciclo Clínico"
+    },
+    {
+      "id": "med24-c11",
+      "codigo": "C11",
+      "nombre": "Infectología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "med24-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-c2",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Ciclo Clínico"
+    },
+    {
+      "id": "med24-c12",
+      "codigo": "C12",
+      "nombre": "Neumonología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "med24-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-c2",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Ciclo Clínico"
+    },
+    {
+      "id": "med24-c13",
+      "codigo": "C13",
+      "nombre": "Neurología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "med24-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-c2",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Ciclo Clínico"
+    },
+    {
+      "id": "med24-c14",
+      "codigo": "C14",
+      "nombre": "Cirugía General",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "med24-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-c2",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Ciclo Clínico"
+    },
+    {
+      "id": "med24-c15",
+      "codigo": "C15",
+      "nombre": "Urología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "med24-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-c2",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Ciclo Clínico"
+    },
+    {
+      "id": "med24-c16",
+      "codigo": "C16",
+      "nombre": "Traumatología y Ortopedia",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "med24-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-c2",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Ciclo Clínico"
+    },
+    {
+      "id": "med24-c17",
+      "codigo": "C17",
+      "nombre": "Oftalmología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "med24-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-c2",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Ciclo Clínico"
+    },
+    {
+      "id": "med24-c18",
+      "codigo": "C18",
+      "nombre": "Otorrinolaringología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "med24-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-c2",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Ciclo Clínico"
+    },
+    {
+      "id": "med24-c19",
+      "codigo": "C19",
+      "nombre": "Neurocirugía",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "med24-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-c2",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Ciclo Clínico"
+    },
+    {
+      "id": "med24-c20",
+      "codigo": "C20",
+      "nombre": "Obstetricia",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "med24-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-c2",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Ciclo Clínico"
+    },
+    {
+      "id": "med24-c21",
+      "codigo": "C21",
+      "nombre": "Ginecología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "med24-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-c2",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Ciclo Clínico"
+    },
+    {
+      "id": "med24-c22",
+      "codigo": "C22",
+      "nombre": "Pediatría",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "med24-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-c2",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Ciclo Clínico"
+    },
+    {
+      "id": "med24-c23",
+      "codigo": "C23",
+      "nombre": "Toxicología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "med24-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "med24-c2",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Ciclo Clínico"
+    },
+    {
+      "id": "med24-pfo",
+      "codigo": "PFO",
+      "nombre": "Práctica Final Obligatoria (PFO)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "ciclo": "Ciclo Clínico",
+          "label": "Ciclo Clínico aprobado"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Práctica Final Obligatoria"
+    }
+  ],
+  "anioPlan": 2024,
+  "fuenteOficial": "RESCS-2023-1217-UBA-REC; infografía oficial FMED Plan de Estudios Medicina '24.",
+  "notasPlan": "Estructura: CBC (6), Ciclo Biomédico (8), Transversales (4), Ciclo Clínico (23) y Práctica Final Obligatoria (PFO). Sin cargas horarias detalladas en la infografía oficial."
+}

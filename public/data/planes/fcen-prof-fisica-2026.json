@@ -1,0 +1,517 @@
+{
+  "schemaVersion": 1,
+  "id": "fcen-prof-fisica-2026",
+  "facultad": "Facultad de Ciencias Exactas y Naturales",
+  "facultadSigla": "FCEN",
+  "carrera": "Profesorado Universitario en Física",
+  "planNombre": "Plan 2026",
+  "anioPlan": 2026,
+  "esEjemplo": false,
+  "fuenteOficial": "https://codigo.rec.uba.ar/profesorado-universitario-en-fisica/",
+  "ultimaActualizacion": "2026-12-16",
+  "notasPlan": "Carga horaria oficial: CBC 608 h, Formación Pedagógica 416 h, Matemática 496 h, Física Nivel Secundario 848 h, Física Nivel Superior 576 h (incluye 192 h optativas). Total: 2944 h. Plan anterior: Res. CS 4932/93 y modificatorias.",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "pfi-1",
+      "codigo": "1",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "descripcion": "Código CBC (24)."
+    },
+    {
+      "id": "pfi-2",
+      "codigo": "2",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "descripcion": "Código CBC (40)."
+    },
+    {
+      "id": "pfi-3",
+      "codigo": "3",
+      "nombre": "Álgebra",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 144,
+      "descripcion": "Código CBC (27)."
+    },
+    {
+      "id": "pfi-4",
+      "codigo": "4",
+      "nombre": "Análisis Matemático A",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 144,
+      "descripcion": "Código CBC (66)."
+    },
+    {
+      "id": "pfi-5",
+      "codigo": "5",
+      "nombre": "Física",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "descripcion": "Código CBC (03)."
+    },
+    {
+      "id": "pfi-6",
+      "codigo": "6",
+      "nombre": "Pensamiento Computacional",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "descripcion": "Código CBC (90)."
+    },
+    {
+      "id": "pfi-7",
+      "codigo": "7",
+      "nombre": "Sistema Educativo, Sociedad y Política",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Formación Pedagógica y General",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pfi-8",
+      "codigo": "8",
+      "nombre": "Psicología y Aprendizaje",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Formación Pedagógica y General",
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pfi-9",
+      "codigo": "9",
+      "nombre": "Didáctica General",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Formación Pedagógica y General",
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80,
+      "correlativasCursar": [
+        "pfi-7",
+        "pfi-8"
+      ],
+      "correlativasFinal": [
+        "pfi-7",
+        "pfi-8"
+      ]
+    },
+    {
+      "id": "pfi-10",
+      "codigo": "10",
+      "nombre": "Prácticas Sociales Educativas",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Formación Pedagógica y General",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pfi-11",
+      "codigo": "11",
+      "nombre": "Epistemología e Historia de la Ciencia",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Formación Pedagógica y General",
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80,
+      "correlativasCursar": [
+        "pfi-9"
+      ],
+      "correlativasFinal": [
+        "pfi-9"
+      ]
+    },
+    {
+      "id": "pfi-12",
+      "codigo": "12",
+      "nombre": "Integración Disciplinar para la Enseñanza de las Ciencias",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Formación Pedagógica y General",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "correlativasCursar": [
+        "pfi-9"
+      ],
+      "correlativasFinal": [
+        "pfi-9"
+      ],
+      "descripcion": "La tabla oficial indica correlativa N° 9 y requisito adicional (*)."
+    },
+    {
+      "id": "pfi-13",
+      "codigo": "13",
+      "nombre": "Análisis I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Matemática",
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pfi-14",
+      "codigo": "14",
+      "nombre": "Análisis II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Matemática",
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        "pfi-13"
+      ],
+      "correlativasFinal": [
+        "pfi-13"
+      ]
+    },
+    {
+      "id": "pfi-15",
+      "codigo": "15",
+      "nombre": "Estadística para las Ciencias Naturales",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Matemática",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pfi-16",
+      "codigo": "16",
+      "nombre": "Elementos de Álgebra Lineal",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Matemática",
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80,
+      "correlativasCursar": [
+        "pfi-13"
+      ],
+      "correlativasFinal": [
+        "pfi-13"
+      ]
+    },
+    {
+      "id": "pfi-17",
+      "codigo": "17",
+      "nombre": "Física 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Física (Nivel Secundario)",
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pfi-18",
+      "codigo": "18",
+      "nombre": "Física 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Física (Nivel Secundario)",
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 128,
+      "correlativasCursar": [
+        "pfi-17"
+      ],
+      "correlativasFinal": [
+        "pfi-17"
+      ]
+    },
+    {
+      "id": "pfi-19",
+      "codigo": "19",
+      "nombre": "Laboratorio de Física",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Física (Nivel Secundario)",
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80,
+      "correlativasCursar": [
+        "pfi-17",
+        "pfi-18"
+      ],
+      "correlativasFinal": [
+        "pfi-17",
+        "pfi-18"
+      ]
+    },
+    {
+      "id": "pfi-20",
+      "codigo": "20",
+      "nombre": "Fluidos y Termodinámica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Física (Nivel Secundario)",
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 128,
+      "correlativasCursar": [
+        "pfi-14",
+        "pfi-16",
+        "pfi-18"
+      ],
+      "correlativasFinal": [
+        "pfi-14",
+        "pfi-16",
+        "pfi-18"
+      ]
+    },
+    {
+      "id": "pfi-21",
+      "codigo": "21",
+      "nombre": "Física Cuántica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Física (Nivel Secundario)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        "pfi-14",
+        "pfi-16",
+        "pfi-18"
+      ],
+      "correlativasFinal": [
+        "pfi-14",
+        "pfi-16",
+        "pfi-18"
+      ]
+    },
+    {
+      "id": "pfi-22",
+      "codigo": "22",
+      "nombre": "Física Contemporánea",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Física (Nivel Secundario)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        "pfi-20",
+        "pfi-21"
+      ],
+      "correlativasFinal": [
+        "pfi-20",
+        "pfi-21"
+      ]
+    },
+    {
+      "id": "pfi-23",
+      "codigo": "23",
+      "nombre": "Didáctica de la Física",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Física (Nivel Secundario)",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "correlativasCursar": [
+        "pfi-12"
+      ],
+      "correlativasFinal": [
+        "pfi-12"
+      ]
+    },
+    {
+      "id": "pfi-24",
+      "codigo": "24",
+      "nombre": "Prácticas de Enseñanza de la Física en el Nivel Secundario",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Física (Nivel Secundario)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        "pfi-23"
+      ],
+      "correlativasFinal": [
+        "pfi-23"
+      ]
+    },
+    {
+      "id": "pfi-25",
+      "codigo": "25",
+      "nombre": "Laboratorio de Física Avanzada",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Física (Nivel Superior)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        "pfi-19"
+      ],
+      "correlativasFinal": [
+        "pfi-19"
+      ]
+    },
+    {
+      "id": "pfi-26",
+      "codigo": "26",
+      "nombre": "Física de la Sociedad Actual",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Física (Nivel Superior)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        "pfi-22"
+      ],
+      "correlativasFinal": [
+        "pfi-22"
+      ]
+    },
+    {
+      "id": "pfi-27",
+      "codigo": "27",
+      "nombre": "Didáctica Avanzada de la Física",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Física (Nivel Superior)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        "pfi-23"
+      ],
+      "correlativasFinal": [
+        "pfi-23"
+      ]
+    },
+    {
+      "id": "pfi-28",
+      "codigo": "28",
+      "nombre": "Prácticas de Enseñanza en el Nivel Superior",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Física (Nivel Superior)",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        "pfi-27"
+      ],
+      "correlativasFinal": [
+        "pfi-27"
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "descripcion": "Asignaturas optativas por un total de 192 horas."
+    }
+  }
+}

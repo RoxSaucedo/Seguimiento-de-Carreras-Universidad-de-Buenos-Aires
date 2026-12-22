@@ -1,0 +1,917 @@
+{
+  "schemaVersion": 1,
+  "facultad": "Facultad de Ciencias Sociales",
+  "facultadSigla": "FSOC",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "id": "fsoc-relaciones-trabajo-1985",
+  "carrera": "Licenciatura en Relaciones del Trabajo",
+  "planNombre": "Plan de Estudios Vigente (Res. CS 74/85 y modif.)",
+  "anioPlan": 1985,
+  "fuenteOficial": "https://relacionesdeltrabajo.sociales.uba.ar/",
+  "notasPlan": "6 materias del CBC + 24 asignaturas obligatorias (cód. 901 a 928) + 2 materias optativas (habilitadas al restar 9 o menos obligatorias) + 3 niveles de Inglés (luego de aprobar 6 materias). Título intermedio de Analista en Relaciones del Trabajo (14 materias base + 3 materias de una especialidad).",
+  "materias": [
+    {
+      "id": "rt-cbc-1",
+      "codigo": "cbc-1",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "rt-cbc-2",
+      "codigo": "cbc-2",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "rt-cbc-3",
+      "codigo": "cbc-3",
+      "nombre": "Economía",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "rt-cbc-4",
+      "codigo": "cbc-4",
+      "nombre": "Psicología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "rt-cbc-5",
+      "codigo": "cbc-5",
+      "nombre": "Sociología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "rt-cbc-6",
+      "codigo": "cbc-6",
+      "nombre": "Ciencia Política",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "rt-901",
+      "codigo": "901",
+      "nombre": "Principios de Sociología del Trabajo",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "rt-903",
+      "codigo": "903",
+      "nombre": "Administración de Empresas",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "rt-905",
+      "codigo": "905",
+      "nombre": "Derecho del Trabajo I (Individual)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "rt-908",
+      "codigo": "908",
+      "nombre": "Historia Social Contemporánea",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "rt-925",
+      "codigo": "925",
+      "nombre": "Economía Política I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "rt-927",
+      "codigo": "927",
+      "nombre": "Estadística Aplicada I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "rt-904",
+      "codigo": "904",
+      "nombre": "Administración de Personal I (Introducción y Empleos)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-903",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-903",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "rt-909",
+      "codigo": "909",
+      "nombre": "Derecho del Trabajo II (Colectivo)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-905",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-905",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "rt-913",
+      "codigo": "913",
+      "nombre": "Psicología del Trabajo",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-903",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-903",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "rt-918",
+      "codigo": "918",
+      "nombre": "Sociología del Trabajo",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-901",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-901",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "rt-926",
+      "codigo": "926",
+      "nombre": "Economía Política II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-925",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-925",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "rt-928",
+      "codigo": "928",
+      "nombre": "Estadística Aplicada II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-927",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-927",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "rt-907",
+      "codigo": "907",
+      "nombre": "Economía del Trabajo",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-926",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-926",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "rt-910",
+      "codigo": "910",
+      "nombre": "Administración de Personal II (Política y Adm. de Remuneraciones)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-904",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "rt-928",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-904",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "rt-928",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "rt-912",
+      "codigo": "912",
+      "nombre": "Computación y Sistemas de Información",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-928",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-928",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "rt-914",
+      "codigo": "914",
+      "nombre": "Derecho Administrativo y Procesal del Trabajo",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-909",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-909",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "rt-915",
+      "codigo": "915",
+      "nombre": "Estructura Económica y Social Argentina",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-908",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "rt-926",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "rt-928",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-908",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "rt-926",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "rt-928",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "rt-911",
+      "codigo": "911",
+      "nombre": "Administración de Personal III (Capacitación y Planeamiento)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-910",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-910",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "rt-916",
+      "codigo": "916",
+      "nombre": "Relaciones del Trabajo",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-907",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "rt-914",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-907",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "rt-914",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "rt-917",
+      "codigo": "917",
+      "nombre": "Condiciones y Medio Ambiente de Trabajo I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-907",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "rt-909",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-907",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "rt-909",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "rt-920",
+      "codigo": "920",
+      "nombre": "Metodología de la Investigación y de la Evaluación",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-901",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "rt-913",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "rt-928",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-901",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "rt-913",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "rt-928",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "rt-922",
+      "codigo": "922",
+      "nombre": "Historia del Movimiento Obrero Nacional e Internacional",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-915",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-915",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "rt-919",
+      "codigo": "919",
+      "nombre": "Teoría y Comportamiento Organizacional",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-911",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "rt-918",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "rt-913",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "rt-912",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-911",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "rt-918",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "rt-913",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "rt-912",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "rt-921",
+      "codigo": "921",
+      "nombre": "Derecho de la Seguridad Social",
+      "tramo": "carrera",
+      "ciclo": "Ciclo de Grado",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-916",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "rt-916",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "rt-op1",
+      "codigo": "OPT-1",
+      "nombre": "Materia Optativa I",
+      "tramo": "carrera",
+      "ciclo": "Materias Optativas",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 15,
+          "materiaIds": [
+            "rt-901",
+            "rt-903",
+            "rt-905",
+            "rt-908",
+            "rt-925",
+            "rt-927",
+            "rt-904",
+            "rt-909",
+            "rt-913",
+            "rt-918",
+            "rt-926",
+            "rt-928",
+            "rt-907",
+            "rt-910",
+            "rt-912",
+            "rt-914",
+            "rt-915",
+            "rt-911",
+            "rt-916",
+            "rt-917",
+            "rt-920",
+            "rt-922",
+            "rt-919",
+            "rt-921"
+          ],
+          "condicion": "aprobada",
+          "label": "Faltar como máximo 9 materias para finalizar el ciclo obligatorio (15 obligatorias aprobadas)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 15,
+          "materiaIds": [
+            "rt-901",
+            "rt-903",
+            "rt-905",
+            "rt-908",
+            "rt-925",
+            "rt-927",
+            "rt-904",
+            "rt-909",
+            "rt-913",
+            "rt-918",
+            "rt-926",
+            "rt-928",
+            "rt-907",
+            "rt-910",
+            "rt-912",
+            "rt-914",
+            "rt-915",
+            "rt-911",
+            "rt-916",
+            "rt-917",
+            "rt-920",
+            "rt-922",
+            "rt-919",
+            "rt-921"
+          ],
+          "condicion": "aprobada",
+          "label": "Faltar como máximo 9 materias para finalizar el ciclo obligatorio (15 obligatorias aprobadas)"
+        }
+      ]
+    },
+    {
+      "id": "rt-op2",
+      "codigo": "OPT-2",
+      "nombre": "Materia Optativa II",
+      "tramo": "carrera",
+      "ciclo": "Materias Optativas",
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 15,
+          "materiaIds": [
+            "rt-901",
+            "rt-903",
+            "rt-905",
+            "rt-908",
+            "rt-925",
+            "rt-927",
+            "rt-904",
+            "rt-909",
+            "rt-913",
+            "rt-918",
+            "rt-926",
+            "rt-928",
+            "rt-907",
+            "rt-910",
+            "rt-912",
+            "rt-914",
+            "rt-915",
+            "rt-911",
+            "rt-916",
+            "rt-917",
+            "rt-920",
+            "rt-922",
+            "rt-919",
+            "rt-921"
+          ],
+          "condicion": "aprobada",
+          "label": "Faltar como máximo 9 materias para finalizar el ciclo obligatorio (15 obligatorias aprobadas)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 15,
+          "materiaIds": [
+            "rt-901",
+            "rt-903",
+            "rt-905",
+            "rt-908",
+            "rt-925",
+            "rt-927",
+            "rt-904",
+            "rt-909",
+            "rt-913",
+            "rt-918",
+            "rt-926",
+            "rt-928",
+            "rt-907",
+            "rt-910",
+            "rt-912",
+            "rt-914",
+            "rt-915",
+            "rt-911",
+            "rt-916",
+            "rt-917",
+            "rt-920",
+            "rt-922",
+            "rt-919",
+            "rt-921"
+          ],
+          "condicion": "aprobada",
+          "label": "Faltar como máximo 9 materias para finalizar el ciclo obligatorio (15 obligatorias aprobadas)"
+        }
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 2,
+      "descripcion": "2 materias optativas de la oferta cuatrimestral (habilitadas cuando resten <= 9 obligatorias)."
+    },
+    "idiomas": [
+      {
+        "id": "rt-idioma",
+        "idioma": "Inglés",
+        "nivelExigido": "3 niveles aprobados (4 hs/cuat c/u)",
+        "descripcion": "Se pueden cursar o rendir luego de haber aprobado 6 materias de la carrera."
+      }
+    ],
+    "otrosRequisitos": [
+      {
+        "id": "rt-intermedio",
+        "tipo": "otro",
+        "nombre": "Título Intermedio: Analista en Relaciones del Trabajo",
+        "descripcion": "14 materias obligatorias aprobadas (901, 903, 904, 905, 907, 908, 909, 910, 911, 912, 925, 926, 927, 928) + 3 materias de una especialidad (Capacitación, Liquidación de Remuneraciones y Beneficios, o Asociaciones Profesionales de Trabajadores)."
+      }
+    ]
+  }
+}

@@ -1,0 +1,988 @@
+{
+  "schemaVersion": 1,
+  "id": "fmed-enfermeria-universitaria",
+  "facultad": "Facultad de Medicina",
+  "facultadSigla": "FMED",
+  "carrera": "Enfermería Universitaria",
+  "planNombre": "Plan 074",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "enf74-cbc1",
+      "codigo": "CBC1",
+      "nombre": "Introducción al Pensamiento Científico (IPC)",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "CBC (Requisito de ingreso)",
+      "anioSugerido": 1
+    },
+    {
+      "id": "enf74-cbc2",
+      "codigo": "CBC2",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado (ICSE)",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "CBC (Requisito de ingreso)",
+      "anioSugerido": 1
+    },
+    {
+      "id": "enf74-601a",
+      "codigo": "601-A",
+      "nombre": "Anatomofisiología · Módulo de Anatomía",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "IPC e ICSE aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 1° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "descripcion": "Se puede rendir libre (ambos módulos juntos) o promocionar."
+    },
+    {
+      "id": "enf74-602",
+      "codigo": "602",
+      "nombre": "Química Biológica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "IPC e ICSE aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 1° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "descripcion": "Se puede rendir libre o promocionar."
+    },
+    {
+      "id": "enf74-603",
+      "codigo": "603",
+      "nombre": "Física Biológica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "IPC e ICSE aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 1° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "descripcion": "Se puede rendir libre o promocionar."
+    },
+    {
+      "id": "enf74-604",
+      "codigo": "604",
+      "nombre": "Introducción a la Enfermería en Salud Pública",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "IPC e ICSE aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 1° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "descripcion": "Se puede rendir libre o promocionar."
+    },
+    {
+      "id": "enf74-605",
+      "codigo": "605",
+      "nombre": "Introducción a las Ciencias Psicosociales",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "IPC e ICSE aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 1° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "descripcion": "Se puede rendir libre o promocionar."
+    },
+    {
+      "id": "enf74-609",
+      "codigo": "609",
+      "nombre": "Nutrición",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "IPC e ICSE aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 1° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "descripcion": "Se puede rendir libre o promocionar."
+    },
+    {
+      "id": "enf74-601b",
+      "codigo": "601-F",
+      "nombre": "Anatomofisiología · Módulo de Fisiología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "enf74-601a",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "descripcion": "Requiere regular/promocionado Módulo de Anatomía. Se puede rendir libre (ambos módulos juntos) o promocionar."
+    },
+    {
+      "id": "enf74-606",
+      "codigo": "606",
+      "nombre": "Enfermería Médica I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "IPC e ICSE aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "enf74-607",
+      "codigo": "607",
+      "nombre": "Deontología I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "IPC e ICSE aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "descripcion": "Se puede rendir libre o promocionar."
+    },
+    {
+      "id": "enf74-608",
+      "codigo": "608",
+      "nombre": "Microbiología y Parasitología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "IPC e ICSE aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "descripcion": "Se puede rendir libre o promocionar."
+    },
+    {
+      "id": "enf74-610",
+      "codigo": "610",
+      "nombre": "Enfermería en Salud Pública I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "IPC e ICSE aprobadas"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "enf74-604",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "1° año · 2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "enf74-623",
+      "codigo": "623",
+      "nombre": "Enfermería en Salud Mental",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "enf74-610",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-606",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-601a",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-601b",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-604",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-605",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-608",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-609",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "enf74-624",
+      "codigo": "624",
+      "nombre": "Enfermería en Salud Pública II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "enf74-610",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-606",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-601a",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-601b",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-604",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-605",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-608",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-609",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "enf74-625",
+      "codigo": "625",
+      "nombre": "Enfermería Médica II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "enf74-610",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-606",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-601a",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-601b",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-604",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-605",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-608",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-609",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "enf74-627",
+      "codigo": "627",
+      "nombre": "Dietoterapia",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "enf74-610",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-606",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-601a",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-601b",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-604",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-605",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-608",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-609",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "descripcion": "Se puede rendir libre o promocionar."
+    },
+    {
+      "id": "enf74-621",
+      "codigo": "621",
+      "nombre": "Enfermería en Salud Materno Infantil",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "enf74-610",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-606",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-601a",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-601b",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-604",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-605",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-608",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-609",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año · 2° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "enf74-626",
+      "codigo": "626",
+      "nombre": "Enfermería Quirúrgica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "enf74-610",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-606",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-625",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-601a",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-601b",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-604",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-605",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-608",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-609",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año · 2° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "enf74-622",
+      "codigo": "622",
+      "nombre": "Psicología Evolutiva",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "enf74-610",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-606",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-601a",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-601b",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-604",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-605",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-608",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-609",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° año · 2° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "descripcion": "Se puede rendir libre o promocionar."
+    },
+    {
+      "id": "enf74-641",
+      "codigo": "641",
+      "nombre": "Enfermería Psiquiátrica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "enf74-601a",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-601b",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-602",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-603",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-604",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-605",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-606",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-607",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-608",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-609",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-610",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-622",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-627",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-621",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-623",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-625",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-626",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "enf74-642",
+      "codigo": "642",
+      "nombre": "Deontología II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "enf74-601a",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-601b",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-602",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-603",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-604",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-605",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-606",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-607",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-608",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-609",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-610",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-622",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-627",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-621",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-623",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-625",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-626",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "descripcion": "Se puede rendir libre o promocionar."
+    },
+    {
+      "id": "enf74-643",
+      "codigo": "643",
+      "nombre": "Enfermería Obstétrica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "enf74-601a",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-601b",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-602",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-603",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-604",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-605",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-606",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-607",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-608",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-609",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-610",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-622",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-627",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-621",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-623",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-625",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-626",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "enf74-644",
+      "codigo": "644",
+      "nombre": "Enfermería Pediátrica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "enf74-601a",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-601b",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-602",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-603",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-604",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-605",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-606",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-607",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-608",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-609",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-610",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-622",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-627",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-621",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-623",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-625",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-626",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "enf74-645",
+      "codigo": "645",
+      "nombre": "Introducción a la Administración en Enfermería",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "enf74-601a",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-601b",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-602",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-603",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-604",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-605",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-606",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-607",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-608",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-609",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-610",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-622",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-627",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "enf74-621",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-623",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-625",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "enf74-626",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "3° año",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1
+    }
+  ],
+  "fuenteOficial": "Infografías oficiales FMED – Escuela de Enfermería (Plan 074).",
+  "notasPlan": "Duración: 2 años y medio. Para ingresar se requieren aprobadas IPC e ICSE (CBC). Anatomofisiología (601) se cursa en dos módulos (Anatomía en 1°C y Fisiología en 2°C)."
+}

@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 1,
+  "id": "fcen-datos-2020",
+  "facultad": "Facultad de Ciencias Exactas y Naturales",
+  "facultadSigla": "FCEN",
+  "carrera": "Licenciatura en Ciencia de Datos",
+  "planNombre": "Plan 2020",
+  "anioPlan": 2020,
+  "esEjemplo": false,
+  "fuenteOficial": "https://lcd.exactas.uba.ar/materias/",
+  "ultimaActualizacion": "2026-12-16",
+  "notasPlan": "CBC: ICSE, IPC, Análisis Matemático A, Álgebra + 2 electivas entre Química, Física y Pensamiento Computacional. Las materias del 2° Ciclo marcadas con (*) otorgan el título intermedio Bachiller Universitario en Ciencias de Datos. La correlatividad de AED II con Álgebra Lineal Computacional es obligatoria a partir de 2025. No se incluyen cargas horarias por materia ya que la página oficial solo indica 640 h para el 3° Ciclo.",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "lcd-cbc1",
+      "codigo": "CBC1",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC"
+    },
+    {
+      "id": "lcd-cbc2",
+      "codigo": "CBC2",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC"
+    },
+    {
+      "id": "lcd-cbc3",
+      "codigo": "CBC3",
+      "nombre": "Análisis Matemático A",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC"
+    },
+    {
+      "id": "lcd-cbc4",
+      "codigo": "CBC4",
+      "nombre": "Álgebra",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC"
+    },
+    {
+      "id": "lcd-cbc5",
+      "codigo": "CBC5",
+      "nombre": "Electiva del CBC (1)",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "descripcion": "Elegir 2 entre: Química, Física y Pensamiento Computacional."
+    },
+    {
+      "id": "lcd-cbc6",
+      "codigo": "CBC6",
+      "nombre": "Electiva del CBC (2)",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "descripcion": "Elegir 2 entre: Química, Física y Pensamiento Computacional."
+    },
+    {
+      "id": "lcd-alg1",
+      "codigo": "ALG1",
+      "nombre": "Álgebra I (*)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Segundo Ciclo",
+      "cuatrimestreSugerido": 3,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "lcd-aed1",
+      "codigo": "AED1",
+      "nombre": "Algoritmos y Estructuras de Datos I (*)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Segundo Ciclo",
+      "cuatrimestreSugerido": 3,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "lcd-am1",
+      "codigo": "AM1",
+      "nombre": "Análisis I (*)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Segundo Ciclo",
+      "cuatrimestreSugerido": 4,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "lcd-aed2",
+      "codigo": "AED2",
+      "nombre": "Algoritmos y Estructuras de Datos II (*)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Segundo Ciclo",
+      "cuatrimestreSugerido": 4,
+      "correlativasCursar": [
+        "lcd-aed1",
+        "lcd-alg1"
+      ],
+      "correlativasFinal": [
+        "lcd-aed1",
+        "lcd-alg1"
+      ]
+    },
+    {
+      "id": "lcd-am2",
+      "codigo": "AM2",
+      "nombre": "Análisis II (*)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Segundo Ciclo",
+      "cuatrimestreSugerido": 5,
+      "correlativasCursar": [
+        "lcd-am1"
+      ],
+      "correlativasFinal": [
+        "lcd-am1"
+      ]
+    },
+    {
+      "id": "lcd-alc",
+      "codigo": "ALC",
+      "nombre": "Álgebra Lineal Computacional (*)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Segundo Ciclo",
+      "cuatrimestreSugerido": 5,
+      "correlativasCursar": [
+        "lcd-alg1",
+        "lcd-aed2"
+      ],
+      "correlativasFinal": [
+        "lcd-alg1",
+        "lcd-aed2"
+      ],
+      "descripcion": "La correlatividad con AED II es obligatoria desde 2025."
+    },
+    {
+      "id": "lcd-ld",
+      "codigo": "LD",
+      "nombre": "Laboratorio de Datos (*)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Segundo Ciclo",
+      "cuatrimestreSugerido": 5,
+      "correlativasCursar": [
+        "lcd-aed1"
+      ],
+      "correlativasFinal": [
+        "lcd-aed1"
+      ]
+    },
+    {
+      "id": "lcd-aa",
+      "codigo": "AA",
+      "nombre": "Análisis Avanzado",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Segundo Ciclo",
+      "cuatrimestreSugerido": 6,
+      "correlativasCursar": [
+        "lcd-am2",
+        "lcd-alg1"
+      ],
+      "correlativasFinal": [
+        "lcd-am2",
+        "lcd-alg1"
+      ]
+    },
+    {
+      "id": "lcd-ecn",
+      "codigo": "ECN",
+      "nombre": "Electiva de Introducción a las Ciencias Naturales (*)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Segundo Ciclo",
+      "cuatrimestreSugerido": 6,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "lcd-prob",
+      "codigo": "PROB",
+      "nombre": "Probabilidad",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Segundo Ciclo",
+      "cuatrimestreSugerido": 7,
+      "correlativasCursar": [
+        "lcd-aa"
+      ],
+      "correlativasFinal": [
+        "lcd-aa"
+      ]
+    },
+    {
+      "id": "lcd-aed3",
+      "codigo": "AED3",
+      "nombre": "Algoritmos y Estructuras de Datos III",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Segundo Ciclo",
+      "cuatrimestreSugerido": 7,
+      "correlativasCursar": [
+        "lcd-aed2"
+      ],
+      "correlativasFinal": [
+        "lcd-aed2"
+      ]
+    },
+    {
+      "id": "lcd-ecd",
+      "codigo": "ECD",
+      "nombre": "Introducción a la Estadística y Ciencia de Datos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Segundo Ciclo",
+      "cuatrimestreSugerido": 8,
+      "correlativasCursar": [
+        "lcd-ld",
+        "lcd-prob",
+        "lcd-alc"
+      ],
+      "correlativasFinal": [
+        "lcd-ld",
+        "lcd-prob",
+        "lcd-alc"
+      ]
+    },
+    {
+      "id": "lcd-ioo",
+      "codigo": "IOO",
+      "nombre": "Introducción a la Investigación Operativa y Optimización",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Segundo Ciclo",
+      "cuatrimestreSugerido": 8,
+      "correlativasCursar": [
+        "lcd-aed3",
+        "lcd-am2",
+        "lcd-alc"
+      ],
+      "correlativasFinal": [
+        "lcd-aed3",
+        "lcd-am2",
+        "lcd-alc"
+      ]
+    },
+    {
+      "id": "lcd-imc",
+      "codigo": "IMC",
+      "nombre": "Introducción al Modelado Continuo",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Segundo Ciclo",
+      "cuatrimestreSugerido": 8,
+      "correlativasCursar": [
+        "lcd-aa",
+        "lcd-alc"
+      ],
+      "correlativasFinal": [
+        "lcd-aa",
+        "lcd-alc"
+      ]
+    },
+    {
+      "id": "lcd-tesis",
+      "codigo": "Tesis",
+      "nombre": "Tesis o Proyecto Final",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Tercer Ciclo",
+      "descripcion": "Forma parte del 3° Ciclo (640 h totales entre materias optativas y tesis/proyecto final acordadas con tutor/a)."
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "descripcion": "Tercer Ciclo: plan individual de materias optativas + tesis/proyecto final acordado con tutor/a por un total de 640 horas."
+    },
+    "otrosRequisitos": [
+      {
+        "id": "lcd-bachiller",
+        "tipo": "otro",
+        "nombre": "Título intermedio: Bachiller Universitario en Ciencias de Datos",
+        "descripcion": "CBC + materias marcadas con (*) + electiva de Introducción a las Ciencias Naturales."
+      }
+    ]
+  }
+}

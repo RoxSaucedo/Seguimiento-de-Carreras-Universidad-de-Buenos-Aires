@@ -1,0 +1,684 @@
+{
+  "schemaVersion": 1,
+  "id": "ffyb-tu-medicina-nuclear-2022",
+  "facultad": "Facultad de Farmacia y Bioquímica",
+  "facultadSigla": "FFyB",
+  "carrera": "Tecnicatura Universitaria en Medicina Nuclear",
+  "planNombre": "Plan 2022 (vigencia 2023)",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "tumn-01",
+      "codigo": "01",
+      "nombre": "Trabajo y Sociedad (70)",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° cuatrimestre (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "tumn-02",
+      "codigo": "02",
+      "nombre": "Biología e Introducción a la Biología Celular (54)",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° cuatrimestre (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "tumn-03",
+      "codigo": "03",
+      "nombre": "Química (05)",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° cuatrimestre (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "tumn-04",
+      "codigo": "04",
+      "nombre": "Matemática",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 3 aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 42
+    },
+    {
+      "id": "tumn-05",
+      "codigo": "05",
+      "nombre": "Física Aplicada",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 3 aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 49,
+      "descripcion": "Bimestral (1° bimestre)."
+    },
+    {
+      "id": "tumn-06",
+      "codigo": "06",
+      "nombre": "Radiofísica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tumn-05",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "tumn-05",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 42,
+      "descripcion": "Bimestral (2° bimestre)."
+    },
+    {
+      "id": "tumn-07",
+      "codigo": "07",
+      "nombre": "Anatomía",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 3 aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 70
+    },
+    {
+      "id": "tumn-08",
+      "codigo": "08",
+      "nombre": "Comunicación",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 3 aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 28
+    },
+    {
+      "id": "tumn-09",
+      "codigo": "09",
+      "nombre": "Instrumentación en Medicina Nuclear",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tumn-04",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tumn-06",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "tumn-04",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tumn-06",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 42,
+      "descripcion": "Bimestral (1° bimestre)."
+    },
+    {
+      "id": "tumn-10",
+      "codigo": "10",
+      "nombre": "Dosimetría y Protección Radiológica I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tumn-05",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tumn-06",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "tumn-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tumn-06",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 42,
+      "descripcion": "Bimestral (1° bimestre)."
+    },
+    {
+      "id": "tumn-11",
+      "codigo": "11",
+      "nombre": "Laboratorio de Fuentes Abiertas",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tumn-09",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tumn-10",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "tumn-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tumn-10",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 35,
+      "descripcion": "Bimestral (2° bimestre)."
+    },
+    {
+      "id": "tumn-12",
+      "codigo": "12",
+      "nombre": "Dosimetría y Protección Radiológica II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tumn-09",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tumn-10",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "tumn-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tumn-10",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 42,
+      "descripcion": "Bimestral (2° bimestre)."
+    },
+    {
+      "id": "tumn-13",
+      "codigo": "13",
+      "nombre": "Fisiología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tumn-07",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "tumn-07",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 56
+    },
+    {
+      "id": "tumn-14",
+      "codigo": "14",
+      "nombre": "Bioestadística",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tumn-04",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "tumn-04",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "3° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 42
+    },
+    {
+      "id": "tumn-15",
+      "codigo": "15",
+      "nombre": "Radiofarmacia y Radiofarmacología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tumn-09",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tumn-11",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tumn-12",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tumn-13",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "tumn-09",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tumn-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tumn-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tumn-13",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "4° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 84
+    },
+    {
+      "id": "tumn-16",
+      "codigo": "16",
+      "nombre": "Instrumentación y Procedimientos Tecnológicos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tumn-14",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tumn-05",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tumn-09",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "tumn-14",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "4° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 70
+    },
+    {
+      "id": "tumn-17",
+      "codigo": "17",
+      "nombre": "Fisiopatología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tumn-07",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tumn-13",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "tumn-13",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "4° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 70
+    },
+    {
+      "id": "tumn-18",
+      "codigo": "18",
+      "nombre": "Primeros Auxilios",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 3 aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "5° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 28
+    },
+    {
+      "id": "tumn-19",
+      "codigo": "19",
+      "nombre": "Organización y Gestión en el Ámbito Laboral",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tumn-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tumn-12",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "5° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 42,
+      "descripcion": "Bimestral (1° bimestre)."
+    },
+    {
+      "id": "tumn-20",
+      "codigo": "20",
+      "nombre": "Procedimientos en Medicina Nuclear I (SPECT)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tumn-25",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tumn-11",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tumn-12",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tumn-15",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tumn-16",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tumn-17",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "tumn-25",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tumn-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tumn-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tumn-17",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 112
+    },
+    {
+      "id": "tumn-21",
+      "codigo": "21",
+      "nombre": "Práctica Social Educativa",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tumn-08",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tumn-12",
+          "condicion": "aprobada"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "5° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 42
+    },
+    {
+      "id": "tumn-22",
+      "codigo": "22",
+      "nombre": "Elementos de Salud Pública",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tumn-19",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "tumn-19",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "5° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHorariaTotal": 42,
+      "descripcion": "Bimestral (2° bimestre)."
+    },
+    {
+      "id": "tumn-23",
+      "codigo": "23",
+      "nombre": "Procedimientos en Medicina Nuclear II (PET y Terapia)",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tumn-15",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tumn-16",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tumn-17",
+          "condicion": "aprobada"
+        },
+        {
+          "materiaId": "tumn-20",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "materiaId": "tumn-20",
+          "condicion": "aprobada"
+        }
+      ],
+      "ciclo": "6° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 84
+    },
+    {
+      "id": "tumn-24",
+      "codigo": "24",
+      "nombre": "Práctica Profesional",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "materiaId": "tumn-18",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tumn-19",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tumn-20",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tumn-21",
+          "condicion": "regular"
+        },
+        {
+          "materiaId": "tumn-22",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "carrera",
+          "excludeIds": [
+            "tumn-24"
+          ],
+          "label": "Final de todas las asignaturas"
+        }
+      ],
+      "ciclo": "6° cuatrimestre",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 2,
+      "cargaHorariaTotal": 430
+    },
+    {
+      "id": "tumn-25",
+      "codigo": "25",
+      "nombre": "Inglés",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "condicion": "aprobada",
+          "tramo": "cbc",
+          "label": "1 a 3 aprobadas"
+        }
+      ],
+      "correlativasFinal": [],
+      "ciclo": "Antes del 5° cuatrimestre",
+      "cargaHorariaTotal": 56,
+      "descripcion": "Se requieren TP de Inglés aprobados antes de cursar 5° cuatrimestre."
+    }
+  ],
+  "anioPlan": 2022,
+  "fuenteOficial": "RESCS-2022-591-E-UBA-REC / ACS-2022-357-E-UBA-SG#REC (EX-2022-06398868--UBA-DME#SSA_FFYB).",
+  "notasPlan": "Duración: 3 años (6 cuatrimestres). Carga horaria total oficial: 1806 h. 25 asignaturas obligatorias."
+}

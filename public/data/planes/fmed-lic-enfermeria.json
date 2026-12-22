@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "fmed-lic-enfermeria",
+  "facultad": "Facultad de Medicina",
+  "facultadSigla": "FMED",
+  "carrera": "Licenciatura en Enfermería",
+  "planNombre": "Plan 075",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "enf75-681",
+      "codigo": "681",
+      "nombre": "Didáctica en Enfermería",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 1° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "enf75-682",
+      "codigo": "682",
+      "nombre": "Bioestadística",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 1° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "enf75-683",
+      "codigo": "683",
+      "nombre": "Investigación I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 1° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "enf75-691",
+      "codigo": "691",
+      "nombre": "Dinámica de Grupos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "enf75-692",
+      "codigo": "692",
+      "nombre": "Enfermería Avanzada",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "enf75-693",
+      "codigo": "693",
+      "nombre": "Seminario",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "1° año · 2° cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2
+    },
+    {
+      "id": "enf75-694",
+      "codigo": "694",
+      "nombre": "Administración en Enfermería",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "enf75-695",
+      "codigo": "695",
+      "nombre": "Enfermería en Salud Pública III",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1
+    },
+    {
+      "id": "enf75-696",
+      "codigo": "696",
+      "nombre": "Investigación II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": [],
+      "ciclo": "2° año · 1° cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1
+    }
+  ],
+  "fuenteOficial": "Infografía oficial FMED – Escuela de Enfermería (Plan 075).",
+  "notasPlan": "Duración: 1 año y medio. Requisito de ingreso: IPC, ICSE y 4 materias CBC a elección de: Química, Psicología, Sociología, Antropología, Economía, Ciencias Políticas, Filosofía, Semiología, Matemática, Biofísica, Biología Celular.",
+  "requisitosComplementarios": {
+    "otrosRequisitos": [
+      {
+        "id": "enf75-tesis",
+        "tipo": "tesis",
+        "nombre": "Trabajo Científico",
+        "descripcion": "Defensa de la tesis una vez culminado el plan de estudios."
+      }
+    ]
+  }
+}

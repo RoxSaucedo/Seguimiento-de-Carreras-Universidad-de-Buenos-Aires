@@ -1,0 +1,1405 @@
+{
+  "schemaVersion": 1,
+  "facultad": "Facultad de Ciencias Sociales",
+  "facultadSigla": "FSOC",
+  "esEjemplo": false,
+  "ultimaActualizacion": "2026-12-16",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "id": "fsoc-ciencia-politica-2017",
+  "carrera": "Licenciatura en Ciencia Política",
+  "planNombre": "Plan de Estudios 2017 (Res. CS 8558/17)",
+  "anioPlan": 2017,
+  "fuenteOficial": "https://cienciapolitica.sociales.uba.ar/wp-content/uploads/sites/11/2018/05/Plan-de-estudios-Resoluci%C3%B3n-CS-N%C2%B0-8558-17.pdf",
+  "notasPlan": "Carga horaria total: 2624 horas (CBC 384 hs + Ciclo General 1824 hs + Ciclo Orientado 416 hs). Para cursar una unidad del Ciclo Orientado se requieren 12 materias aprobadas del Ciclo General, incluyendo la cabecera de la orientación (o libre recorrido entre orientaciones). Requisito de 1 idioma.",
+  "materias": [
+    {
+      "id": "cp-1",
+      "codigo": "1",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "cp-2",
+      "codigo": "2",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "cp-3",
+      "codigo": "3",
+      "nombre": "Ciencia Política",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "cp-4",
+      "codigo": "4",
+      "nombre": "Economía",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "cp-5",
+      "codigo": "5",
+      "nombre": "Antropología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "cp-6",
+      "codigo": "6",
+      "nombre": "Sociología",
+      "tramo": "cbc",
+      "ciclo": "Ciclo Básico Común (CBC)",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": "1° o 2° Cuatrimestre",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [],
+      "correlativasFinal": []
+    },
+    {
+      "id": "cp-7",
+      "codigo": "7",
+      "nombre": "Filosofía y Métodos de las Ciencias Sociales",
+      "tramo": "carrera",
+      "ciclo": "Ciclo General",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "cp-8",
+      "codigo": "8",
+      "nombre": "Metodología de la Investigación en Ciencia Política I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo General",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-7",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-7",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-9",
+      "codigo": "9",
+      "nombre": "Metodología de la Investigación en Ciencia Política II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo General",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-7",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-8",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-7",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-8",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-10",
+      "codigo": "10",
+      "nombre": "Economía",
+      "tramo": "carrera",
+      "ciclo": "Ciclo General",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "cp-11",
+      "codigo": "11",
+      "nombre": "Teoría y Derecho Constitucional",
+      "tramo": "carrera",
+      "ciclo": "Ciclo General",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "cp-12",
+      "codigo": "12",
+      "nombre": "Filosofía",
+      "tramo": "carrera",
+      "ciclo": "Ciclo General",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-7",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-7",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-13",
+      "codigo": "13",
+      "nombre": "Historia Contemporánea",
+      "tramo": "carrera",
+      "ciclo": "Ciclo General",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "cp-14",
+      "codigo": "14",
+      "nombre": "Historia Latinoamericana",
+      "tramo": "carrera",
+      "ciclo": "Ciclo General",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "cp-15",
+      "codigo": "15",
+      "nombre": "Historia Argentina",
+      "tramo": "carrera",
+      "ciclo": "Ciclo General",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "cp-16",
+      "codigo": "16",
+      "nombre": "Teoría Política y Social I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo General",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "cp-17",
+      "codigo": "17",
+      "nombre": "Teoría Política y Social II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo General",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-16",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-16",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-18",
+      "codigo": "18",
+      "nombre": "Teoría Sociológica",
+      "tramo": "carrera",
+      "ciclo": "Ciclo General",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-16",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-16",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-19",
+      "codigo": "19",
+      "nombre": "Teoría Política Contemporánea",
+      "tramo": "carrera",
+      "ciclo": "Ciclo General",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-13",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-16",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-17",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-18",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-13",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-16",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-17",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-18",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-20",
+      "codigo": "20",
+      "nombre": "Fundamentos de Ciencia Política I",
+      "tramo": "carrera",
+      "ciclo": "Ciclo General",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "Ciclo Básico Común completo (CBC)"
+        }
+      ]
+    },
+    {
+      "id": "cp-21",
+      "codigo": "21",
+      "nombre": "Fundamentos de Ciencia Política II",
+      "tramo": "carrera",
+      "ciclo": "Ciclo General",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-20",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-20",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-22",
+      "codigo": "22",
+      "nombre": "Sociología Política",
+      "tramo": "carrera",
+      "ciclo": "Ciclo General",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-13",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-20",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-21",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-13",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-20",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-21",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-23",
+      "codigo": "23",
+      "nombre": "Sistemas Políticos Comparados",
+      "tramo": "carrera",
+      "ciclo": "Ciclo General",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-7",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-8",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-9",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-13",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-20",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-21",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-22",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-7",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-8",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-9",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-13",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-20",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-21",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-22",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-24",
+      "codigo": "24",
+      "nombre": "Teoría de las Relaciones Internacionales",
+      "tramo": "carrera",
+      "ciclo": "Ciclo General",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-7",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-8",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-9",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-13",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-16",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-17",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-18",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-19",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-20",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-7",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-8",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-9",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-13",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-16",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-17",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-18",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-19",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-20",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-25",
+      "codigo": "25",
+      "nombre": "Opinión Pública",
+      "tramo": "carrera",
+      "ciclo": "Ciclo General",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-7",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-8",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-9",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-13",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-16",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-17",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-18",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-20",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-22",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-7",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-8",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-9",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-13",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-16",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-17",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-18",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-20",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-22",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-26",
+      "codigo": "26",
+      "nombre": "Administración y Políticas Públicas",
+      "tramo": "carrera",
+      "ciclo": "Ciclo General",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-7",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-8",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-9",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-10",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-13",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-16",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-17",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-18",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-19",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-21",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-22",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-7",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-8",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-9",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-10",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-13",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-16",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-17",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-18",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-19",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-21",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-22",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-27",
+      "codigo": "27",
+      "nombre": "Política Argentina",
+      "tramo": "carrera",
+      "ciclo": "Ciclo General",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-13",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-15",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-20",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-21",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-22",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-23",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-13",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-15",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-20",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-21",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-22",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-23",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-28",
+      "codigo": "28",
+      "nombre": "Política Latinoamericana",
+      "tramo": "carrera",
+      "ciclo": "Ciclo General",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-7",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-8",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-9",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-13",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-14",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-20",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-21",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-22",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "cp-7",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-8",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-9",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-13",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-14",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-20",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-21",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "cp-22",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "cp-29",
+      "codigo": "29",
+      "nombre": "Materia Electiva 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 12,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo General",
+          "label": "Al menos 12 asignaturas del Ciclo General aprobadas (incluyendo la asignatura cabecera de la orientación elegida)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 12,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo General",
+          "label": "Al menos 12 asignaturas del Ciclo General aprobadas (incluyendo la asignatura cabecera de la orientación elegida)"
+        }
+      ]
+    },
+    {
+      "id": "cp-30",
+      "codigo": "30",
+      "nombre": "Materia Electiva 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 12,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo General",
+          "label": "Al menos 12 asignaturas del Ciclo General aprobadas (incluyendo la asignatura cabecera de la orientación elegida)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 12,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo General",
+          "label": "Al menos 12 asignaturas del Ciclo General aprobadas (incluyendo la asignatura cabecera de la orientación elegida)"
+        }
+      ]
+    },
+    {
+      "id": "cp-31",
+      "codigo": "31",
+      "nombre": "Seminario Optativo 1",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 12,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo General",
+          "label": "Al menos 12 asignaturas del Ciclo General aprobadas (incluyendo la asignatura cabecera de la orientación elegida)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 12,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo General",
+          "label": "Al menos 12 asignaturas del Ciclo General aprobadas (incluyendo la asignatura cabecera de la orientación elegida)"
+        }
+      ]
+    },
+    {
+      "id": "cp-32",
+      "codigo": "32",
+      "nombre": "Seminario Optativo 2",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "esObligatoria": false,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 12,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo General",
+          "label": "Al menos 12 asignaturas del Ciclo General aprobadas (incluyendo la asignatura cabecera de la orientación elegida)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 12,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo General",
+          "label": "Al menos 12 asignaturas del Ciclo General aprobadas (incluyendo la asignatura cabecera de la orientación elegida)"
+        }
+      ]
+    },
+    {
+      "id": "cp-33",
+      "codigo": "33",
+      "nombre": "Taller de la Orientación (incluye Práctica Social Educativa)",
+      "tramo": "carrera",
+      "ciclo": "Ciclo Orientado",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "esObligatoria": true,
+      "correlativasCursar": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 12,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo General",
+          "label": "Al menos 12 asignaturas del Ciclo General aprobadas (incluyendo la asignatura cabecera de la orientación elegida)"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "cantidadMinima",
+          "cantidad": 12,
+          "condicion": "aprobada",
+          "ciclo": "Ciclo General",
+          "label": "Al menos 12 asignaturas del Ciclo General aprobadas (incluyendo la asignatura cabecera de la orientación elegida)"
+        }
+      ],
+      "descripcion": "Organizado en 2 módulos; contempla el requisito de Práctica Social Educativa (PSE)."
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 2,
+      "descripcion": "2 materias electivas de la orientación elegida (o de distintas orientaciones).",
+      "sugeridas": [
+        {
+          "id": "cp-sug-1",
+          "nombre": "[Estado, Administración y Políticas Públicas — cab. 26] Estado y Derecho",
+          "cargaHoraria": 96
+        },
+        {
+          "id": "cp-sug-2",
+          "nombre": "[Estado, Administración y Políticas Públicas — cab. 26] Economía de Gobierno",
+          "cargaHoraria": 96
+        },
+        {
+          "id": "cp-sug-3",
+          "nombre": "[Estado, Administración y Políticas Públicas — cab. 26] Gobierno Local",
+          "cargaHoraria": 96
+        },
+        {
+          "id": "cp-sug-4",
+          "nombre": "[Política Comparada — cab. 23] Elecciones y Partidos Políticos",
+          "cargaHoraria": 96
+        },
+        {
+          "id": "cp-sug-5",
+          "nombre": "[Política Comparada — cab. 23] Política Subnacional",
+          "cargaHoraria": 96
+        },
+        {
+          "id": "cp-sug-6",
+          "nombre": "[Política Comparada — cab. 23] Instituciones Políticas y Procesos Gubernamentales",
+          "cargaHoraria": 96
+        },
+        {
+          "id": "cp-sug-7",
+          "nombre": "[Política Latinoamericana — cab. 28] Pensamiento Político Argentino",
+          "cargaHoraria": 96
+        },
+        {
+          "id": "cp-sug-8",
+          "nombre": "[Política Latinoamericana — cab. 28] Liderazgo Político en América Latina",
+          "cargaHoraria": 96
+        },
+        {
+          "id": "cp-sug-9",
+          "nombre": "[Política Latinoamericana — cab. 28] Regímenes Políticos en América Latina",
+          "cargaHoraria": 96
+        },
+        {
+          "id": "cp-sug-10",
+          "nombre": "[Relaciones Internacionales — cab. 24] Defensa y Seguridad Internacional",
+          "cargaHoraria": 96
+        },
+        {
+          "id": "cp-sug-11",
+          "nombre": "[Relaciones Internacionales — cab. 24] Globalización, Regionalización e Integración Regional",
+          "cargaHoraria": 96
+        },
+        {
+          "id": "cp-sug-12",
+          "nombre": "[Relaciones Internacionales — cab. 24] Problemas de Política Internacional",
+          "cargaHoraria": 96
+        },
+        {
+          "id": "cp-sug-13",
+          "nombre": "[Opinión Pública y Análisis Político — cab. 25] Comunicación y Discurso Político",
+          "cargaHoraria": 96
+        },
+        {
+          "id": "cp-sug-14",
+          "nombre": "[Opinión Pública y Análisis Político — cab. 25] Comportamiento Político y Electoral",
+          "cargaHoraria": 96
+        },
+        {
+          "id": "cp-sug-15",
+          "nombre": "[Opinión Pública y Análisis Político — cab. 25] Metodología de Análisis en Opinión Pública",
+          "cargaHoraria": 96
+        },
+        {
+          "id": "cp-sug-16",
+          "nombre": "[Teoría Política — cab. 19] Teorías sobre el Poder",
+          "cargaHoraria": 96
+        },
+        {
+          "id": "cp-sug-17",
+          "nombre": "[Teoría Política — cab. 19] Teorías sobre la Ideología",
+          "cargaHoraria": 96
+        },
+        {
+          "id": "cp-sug-18",
+          "nombre": "[Teoría Política — cab. 19] Teorías de la Acción Colectiva",
+          "cargaHoraria": 96
+        }
+      ]
+    },
+    "seminarios": {
+      "requeridosCantidad": 2,
+      "descripcion": "2 seminarios optativos del Ciclo Orientado (puede reemplazarse un seminario por una materia electiva)."
+    },
+    "idiomas": [
+      {
+        "id": "cp-idioma",
+        "idioma": "Inglés, Francés, Italiano, Alemán o Portugués",
+        "nivelExigido": "Acreditación de 1 idioma a elección"
+      }
+    ],
+    "otrosRequisitos": [
+      {
+        "id": "cp-pse",
+        "tipo": "practica",
+        "nombre": "Práctica Social Educativa (PSE)",
+        "descripcion": "Integrada dentro del Taller de la Orientación (Res. CS 520/10 y 3653/11)."
+      }
+    ]
+  }
+}

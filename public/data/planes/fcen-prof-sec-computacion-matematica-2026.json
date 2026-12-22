@@ -1,0 +1,585 @@
+{
+  "schemaVersion": 1,
+  "id": "fcen-prof-sec-computacion-matematica-2026",
+  "facultad": "Facultad de Ciencias Exactas y Naturales",
+  "facultadSigla": "FCEN",
+  "carrera": "Profesorado Universitario para la Educación Secundaria en Computación y Matemática",
+  "planNombre": "Plan 2026",
+  "anioPlan": 2026,
+  "esEjemplo": false,
+  "fuenteOficial": "https://codigo.rec.uba.ar/profesorado-universitario-para-la-educacion-secundaria-en-computacion-y-matematica/",
+  "ultimaActualizacion": "2026-12-16",
+  "notasPlan": "Carga horaria oficial: CBC 608 h (incluye 2 electivas CBC de 96 h c/u), Formación Pedagógica 672 h (incluye 160 h optativas), Matemática 896 h, Computación 896 h (incluye 336 h de electivas I–VIII). Total: 3072 h.",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "pcm-1",
+      "codigo": "1",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "descripcion": "Código CBC (24)."
+    },
+    {
+      "id": "pcm-2",
+      "codigo": "2",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "descripcion": "Código CBC (40)."
+    },
+    {
+      "id": "pcm-3",
+      "codigo": "3",
+      "nombre": "Álgebra",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 144,
+      "descripcion": "Código CBC (27)."
+    },
+    {
+      "id": "pcm-4",
+      "codigo": "4",
+      "nombre": "Análisis Matemático A",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 9,
+      "cargaHorariaTotal": 144,
+      "descripcion": "Código CBC (66)."
+    },
+    {
+      "id": "pcm-5",
+      "codigo": "5",
+      "nombre": "Asignatura Electiva del CBC (1)",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "pcm-6",
+      "codigo": "6",
+      "nombre": "Asignatura Electiva del CBC (2)",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "pcm-7",
+      "codigo": "7",
+      "nombre": "Sistema Educativo, Sociedad y Política",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Formación Pedagógica y General",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pcm-8",
+      "codigo": "8",
+      "nombre": "Psicología y Aprendizaje",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Formación Pedagógica y General",
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pcm-9",
+      "codigo": "9",
+      "nombre": "Didáctica General",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Formación Pedagógica y General",
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80,
+      "correlativasCursar": [
+        "pcm-7",
+        "pcm-8"
+      ],
+      "correlativasFinal": [
+        "pcm-7",
+        "pcm-8"
+      ]
+    },
+    {
+      "id": "pcm-10",
+      "codigo": "10",
+      "nombre": "Prácticas Sociales Educativas",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Formación Pedagógica y General",
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pcm-11",
+      "codigo": "11",
+      "nombre": "Epistemología e Historia de la Ciencia",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Formación Pedagógica y General",
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80,
+      "correlativasCursar": [
+        "pcm-9"
+      ],
+      "correlativasFinal": [
+        "pcm-9"
+      ]
+    },
+    {
+      "id": "pcm-12",
+      "codigo": "12",
+      "nombre": "Probabilidad y Estadística",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Formación Pedagógica y General",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        "pcm-14"
+      ],
+      "correlativasFinal": [
+        "pcm-14"
+      ]
+    },
+    {
+      "id": "pcm-13",
+      "codigo": "13",
+      "nombre": "Integración Disciplinar para la Enseñanza de las Ciencias",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Formación Pedagógica y General",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "correlativasCursar": [
+        "pcm-9"
+      ],
+      "correlativasFinal": [
+        "pcm-9"
+      ],
+      "descripcion": "La tabla oficial indica correlativa N° 9 y requisito adicional (*)."
+    },
+    {
+      "id": "pcm-14",
+      "codigo": "14",
+      "nombre": "Análisis I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Matemática",
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pcm-15",
+      "codigo": "15",
+      "nombre": "Álgebra I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Matemática",
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pcm-16",
+      "codigo": "16",
+      "nombre": "Análisis II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Matemática",
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        "pcm-14"
+      ],
+      "correlativasFinal": [
+        "pcm-14"
+      ]
+    },
+    {
+      "id": "pcm-17",
+      "codigo": "17",
+      "nombre": "Elementos de Álgebra Lineal",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Matemática",
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80,
+      "correlativasCursar": [
+        "pcm-15"
+      ],
+      "correlativasFinal": [
+        "pcm-15"
+      ]
+    },
+    {
+      "id": "pcm-18",
+      "codigo": "18",
+      "nombre": "Elementos de Cálculo Avanzado",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Matemática",
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80,
+      "correlativasCursar": [
+        "pcm-14"
+      ],
+      "correlativasFinal": [
+        "pcm-14"
+      ]
+    },
+    {
+      "id": "pcm-19",
+      "codigo": "19",
+      "nombre": "Geometría",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Matemática",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        "pcm-18"
+      ],
+      "correlativasFinal": [
+        "pcm-18"
+      ]
+    },
+    {
+      "id": "pcm-20",
+      "codigo": "20",
+      "nombre": "Didáctica de la Matemática",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Matemática",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "correlativasCursar": [
+        "pcm-13"
+      ],
+      "correlativasFinal": [
+        "pcm-13"
+      ]
+    },
+    {
+      "id": "pcm-21",
+      "codigo": "21",
+      "nombre": "Prácticas de Enseñanza de la Matemática en el Nivel Secundario",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Matemática",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        "pcm-20"
+      ],
+      "correlativasFinal": [
+        "pcm-20"
+      ]
+    },
+    {
+      "id": "pcm-22",
+      "codigo": "22",
+      "nombre": "Introducción a la Programación",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Computación",
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "pcm-23",
+      "codigo": "23",
+      "nombre": "Algoritmos y Estructuras de Datos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Computación",
+      "cargaHoraria": 15,
+      "cargaHorariaTotal": 240,
+      "correlativasCursar": [
+        "pcm-15",
+        "pcm-22"
+      ],
+      "correlativasFinal": [
+        "pcm-15",
+        "pcm-22"
+      ]
+    },
+    {
+      "id": "pcm-24",
+      "codigo": "24",
+      "nombre": "Didáctica de la Computación",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Computación",
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "correlativasCursar": [
+        "pcm-13"
+      ],
+      "correlativasFinal": [
+        "pcm-13"
+      ]
+    },
+    {
+      "id": "pcm-25",
+      "codigo": "25",
+      "nombre": "Prácticas de Enseñanza de la Computación en el Nivel Secundario",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Computación",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        "pcm-24"
+      ],
+      "correlativasFinal": [
+        "pcm-24"
+      ]
+    },
+    {
+      "id": "pcm-i",
+      "codigo": "I",
+      "nombre": "Paradigmas de Programación",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas de Computación",
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        "pcm-23"
+      ],
+      "correlativasFinal": [
+        "pcm-23"
+      ]
+    },
+    {
+      "id": "pcm-ii",
+      "codigo": "II",
+      "nombre": "Técnicas de Diseño de Algoritmos",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas de Computación",
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        "pcm-23"
+      ],
+      "correlativasFinal": [
+        "pcm-23"
+      ]
+    },
+    {
+      "id": "pcm-iii",
+      "codigo": "III",
+      "nombre": "Sistemas Digitales",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas de Computación",
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80,
+      "correlativasCursar": [
+        "pcm-22"
+      ],
+      "correlativasFinal": [
+        "pcm-22"
+      ]
+    },
+    {
+      "id": "pcm-iv",
+      "codigo": "IV",
+      "nombre": "Arquitectura y Organización de Computadores",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas de Computación",
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        "pcm-iii"
+      ],
+      "correlativasFinal": [
+        "pcm-iii"
+      ]
+    },
+    {
+      "id": "pcm-v",
+      "codigo": "V",
+      "nombre": "Ingeniería de Software",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas de Computación",
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        "pcm-i"
+      ],
+      "correlativasFinal": [
+        "pcm-i"
+      ]
+    },
+    {
+      "id": "pcm-vi",
+      "codigo": "VI",
+      "nombre": "Álgebra Lineal Computacional",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas de Computación",
+      "cargaHoraria": 10,
+      "cargaHorariaTotal": 160,
+      "correlativasCursar": [
+        "pcm-23"
+      ],
+      "correlativasFinal": [
+        "pcm-23"
+      ]
+    },
+    {
+      "id": "pcm-vii",
+      "codigo": "VII",
+      "nombre": "Laboratorio de Datos",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas de Computación",
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96,
+      "correlativasCursar": [
+        "pcm-23"
+      ],
+      "correlativasFinal": [
+        "pcm-23"
+      ]
+    },
+    {
+      "id": "pcm-viii",
+      "codigo": "VIII",
+      "nombre": "Lenguajes Formales, Autómatas y Computabilidad",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas de Computación",
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80,
+      "correlativasCursar": [
+        "pcm-23"
+      ],
+      "correlativasFinal": [
+        "pcm-23"
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "descripcion": "Asignaturas optativas por un total de 160 horas. Además, 336 horas de asignaturas electivas (a elegir entre las asignaturas electivas de Computación I–VIII)."
+    }
+  }
+}
