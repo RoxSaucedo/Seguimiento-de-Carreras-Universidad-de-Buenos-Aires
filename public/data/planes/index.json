@@ -2,6 +2,66 @@
   "schemaVersion": 1,
   "planes": [
     {
+      "id": "fadu-arquitectura-2014",
+      "facultad": "Facultad de Arquitectura, Diseño y Urbanismo",
+      "facultadSigla": "FADU",
+      "carrera": "Arquitectura",
+      "planNombre": "Plan 2014 (vigencia 2015)",
+      "archivo": "fadu-arquitectura-2014.json",
+      "esEjemplo": false,
+      "resumen": "39 asignaturas (7 CBC, 32 de carrera)."
+    },
+    {
+      "id": "fadu-diseno-imagen-y-sonido-2016",
+      "facultad": "Facultad de Arquitectura, Diseño y Urbanismo",
+      "facultadSigla": "FADU",
+      "carrera": "Diseño de Imagen y Sonido",
+      "planNombre": "Plan 2016 (IS17)",
+      "archivo": "fadu-diseno-imagen-y-sonido-2016.json",
+      "esEjemplo": false,
+      "resumen": "50 asignaturas (7 CBC, 43 de carrera)."
+    },
+    {
+      "id": "fadu-diseno-indumentaria-2016",
+      "facultad": "Facultad de Arquitectura, Diseño y Urbanismo",
+      "facultadSigla": "FADU",
+      "carrera": "Diseño de Indumentaria",
+      "planNombre": "Plan 2016 (IN17)",
+      "archivo": "fadu-diseno-indumentaria-2016.json",
+      "esEjemplo": false,
+      "resumen": "37 asignaturas (7 CBC, 30 de carrera)."
+    },
+    {
+      "id": "fadu-diseno-grafico-2017",
+      "facultad": "Facultad de Arquitectura, Diseño y Urbanismo",
+      "facultadSigla": "FADU",
+      "carrera": "Diseño Gráfico",
+      "planNombre": "Plan 2017 (DG18)",
+      "archivo": "fadu-diseno-grafico-2017.json",
+      "esEjemplo": false,
+      "resumen": "41 asignaturas (7 CBC, 34 de carrera)."
+    },
+    {
+      "id": "fadu-diseno-industrial-2017",
+      "facultad": "Facultad de Arquitectura, Diseño y Urbanismo",
+      "facultadSigla": "FADU",
+      "carrera": "Diseño Industrial",
+      "planNombre": "Plan 2017 (DI18)",
+      "archivo": "fadu-diseno-industrial-2017.json",
+      "esEjemplo": false,
+      "resumen": "38 asignaturas (7 CBC, 31 de carrera)."
+    },
+    {
+      "id": "fadu-diseno-textil-2016",
+      "facultad": "Facultad de Arquitectura, Diseño y Urbanismo",
+      "facultadSigla": "FADU",
+      "carrera": "Diseño Textil",
+      "planNombre": "Plan 2016 (TX17)",
+      "archivo": "fadu-diseno-textil-2016.json",
+      "esEjemplo": false,
+      "resumen": "37 asignaturas (7 CBC, 30 de carrera)."
+    },
+    {
       "id": "fauba-agronomia-2023",
       "facultad": "Facultad de Agronomía",
       "facultadSigla": "FAUBA",
@@ -1140,6 +1200,26 @@
       "archivo": "fsoc-prof-sociologia-1988.json",
       "esEjemplo": false,
       "resumen": "4 asignaturas."
+    },
+    {
+      "id": "fvet-tu-produccion-animal-2015",
+      "facultad": "Facultad de Ciencias Veterinarias",
+      "facultadSigla": "FVET",
+      "carrera": "Tecnicatura Universitaria en Producción Animal",
+      "planNombre": "Plan 2015",
+      "archivo": "fvet-tu-produccion-animal-2015.json",
+      "esEjemplo": false,
+      "resumen": "22 asignaturas (2 CBC, 20 de carrera)."
+    },
+    {
+      "id": "fvet-veterinaria-2009",
+      "facultad": "Facultad de Ciencias Veterinarias",
+      "facultadSigla": "FVET",
+      "carrera": "Veterinaria",
+      "planNombre": "Plan 2009 (Res. CS 7309/09 y modif.)",
+      "archivo": "fvet-veterinaria-2009.json",
+      "esEjemplo": false,
+      "resumen": "60 asignaturas (6 CBC, 54 de carrera)."
     },
     {
       "id": "psi-musicoterapia-2017",

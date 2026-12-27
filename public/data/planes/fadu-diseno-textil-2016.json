@@ -1,0 +1,1078 @@
+{
+  "schemaVersion": 1,
+  "id": "fadu-diseno-textil-2016",
+  "facultad": "Facultad de Arquitectura, Diseño y Urbanismo",
+  "facultadSigla": "FADU",
+  "carrera": "Diseño Textil",
+  "planNombre": "Plan 2016 (TX17)",
+  "anioPlan": 2016,
+  "esEjemplo": false,
+  "fuenteOficial": "CÓDIGO.UBA III-6 (Plan 2016) | Diseno-Textil_cuadro-de-correlatividades-Plan-TX17-.pdf.",
+  "ultimaActualizacion": "2026-12-27",
+  "notasPlan": "Carga horaria total oficial: 2697 h (incluye 60 h de Práctica Profesional Asistida: 672 h CBC + 525 h 2° año + 600 h 3° año + 495 h 4° año + 345 h 5° año + 60 h PPA).",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "tex-ipc",
+      "codigo": "IPC",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "tex-icse",
+      "codigo": "ICSE",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "tex-cp1",
+      "codigo": "CP1",
+      "nombre": "Introducción al Conocimiento Proyectual I",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 128
+    },
+    {
+      "id": "tex-cp2",
+      "codigo": "CP2",
+      "nombre": "Introducción al Conocimiento Proyectual II",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 128
+    },
+    {
+      "id": "tex-mat",
+      "codigo": "MAT",
+      "nombre": "Matemática",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "tex-td",
+      "codigo": "TD",
+      "nombre": "Taller de Dibujo",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 128
+    },
+    {
+      "id": "tex-sem",
+      "codigo": "SEM",
+      "nombre": "Semiología",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "tex-fgdt",
+      "codigo": "FGDT",
+      "nombre": "Fundamentos Geométricos del Textil",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "2° Año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "tex-ip",
+      "codigo": "IP",
+      "nombre": "Introducción al Proyecto",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "2° Año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "tex-me1",
+      "codigo": "ME1",
+      "nombre": "Medios Expresivos 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "2° Año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 240,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "tex-tpin1",
+      "codigo": "TPIN1",
+      "nombre": "Técnicas de Producción e Industria Nacional 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "2° Año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "tex-hdit1",
+      "codigo": "HDIT1",
+      "nombre": "Historia del Diseño de Indumentaria y Textil 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "2° Año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "tex-adit1",
+      "codigo": "ADIT1",
+      "nombre": "Análisis del Diseño de Indumentaria y Textil 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "2° Año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "tex-tpin2",
+      "codigo": "TPIN2",
+      "nombre": "Técnicas de Producción e Industria Nacional 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "2° Año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpin1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpin1",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "tex-pt1",
+      "codigo": "PT1",
+      "nombre": "Proyecto Textil 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "3° Año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 240,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-ip",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-me1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-fgdt",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpin1",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "tex-ptet",
+      "codigo": "PTET",
+      "nombre": "Procesos de Teñido, Estampado y Terminación",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "3° Año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-ip",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-me1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-fgdt",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpin1",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "tex-me2",
+      "codigo": "ME2",
+      "nombre": "Medios Expresivos 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "3° Año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 120,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-me1",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "tex-tpt1",
+      "codigo": "TPT1",
+      "nombre": "Técnicas de Producción Textil 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "3° Año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpin1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-ip",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-me1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpin2",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpin2",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "tex-hdit2",
+      "codigo": "HDIT2",
+      "nombre": "Historia del Diseño de Indumentaria y Textil 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "3° Año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-hdit1",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-hdit1",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "tex-adit2",
+      "codigo": "ADIT2",
+      "nombre": "Análisis del Diseño de Indumentaria y Textil 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "3° Año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-adit1",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-adit1",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "tex-tpt2",
+      "codigo": "TPT2",
+      "nombre": "Técnicas de Producción Textil 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "3° Año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpin1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-ip",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-me1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpt1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpin2",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpt1",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "tex-pt2",
+      "codigo": "PT2",
+      "nombre": "Proyecto Textil 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "4° Año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 90,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-pt1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-ptet",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-me2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-adit1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-hdit1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-me1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-ip",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-fgdt",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpt1",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "tex-soc",
+      "codigo": "SOC",
+      "nombre": "Sociología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "4° Año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-ip",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-me1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpin2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-adit1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-hdit1",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-adit1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-hdit1",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "tex-cym1",
+      "codigo": "CYM1",
+      "nombre": "Comercialización y Mercado 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "4° Año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpt1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-hdit2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpt1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-hdit2",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "tex-tpt3",
+      "codigo": "TPT3",
+      "nombre": "Técnicas de Producción Textil 3",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "4° Año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpt2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpt2",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "tex-pt3",
+      "codigo": "PT3",
+      "nombre": "Proyecto Textil 3",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "4° Año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 90,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-pt2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpt1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-pt1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-ptet",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-me2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-me1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-adit1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-hdit1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpt2",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "tex-ht",
+      "codigo": "HT",
+      "nombre": "Historia del Textil",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "4° Año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-hdit2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-hdit1",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-hdit2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-hdit1",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "tex-tpt4",
+      "codigo": "TPT4",
+      "nombre": "Técnicas de Producción Textil 4",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "4° Año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpt3",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpt2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpt3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpt2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpt1",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "tex-cc",
+      "codigo": "CC",
+      "nombre": "Comunicación y Crítica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "4° Año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-pt1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-me1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-ip",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-fgdt",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-adit2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-adit1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpin1",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-adit2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-pt1",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "tex-cym2",
+      "codigo": "CYM2",
+      "nombre": "Comercialización y Mercado 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "4° Año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-cym1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpt1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-hdit2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-cym1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpt1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-hdit2",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "tex-pt4",
+      "codigo": "PT4",
+      "nombre": "Proyecto Textil 4",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "5° Año",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 90,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-pt1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-pt2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-pt3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpt1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpt2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpt3",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "tex-ep",
+      "codigo": "EP",
+      "nombre": "Ética Profesional",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "5° Año",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 30,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-hdit2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-hdit2",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "tex-pa1",
+      "codigo": "PA1",
+      "nombre": "Proyecto de Accesorios 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "5° Año",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-pt2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-pt1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-ptet",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-me2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-me1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-adit1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-hdit1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tex-tpt1",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "tex-mo1",
+      "codigo": "MO1",
+      "nombre": "Optativa 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "5° Año",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-pt2",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "tex-mo2",
+      "codigo": "MO2",
+      "nombre": "Optativa 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "5° Año",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-pt2",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "tex-tfc",
+      "codigo": "TFC",
+      "nombre": "Trabajo Final de Carrera",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "5° Año",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tex-pt4",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "4° Año",
+          "condicion": "aprobada",
+          "label": "4° Año completo"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "tex-ppa",
+      "codigo": "PPA",
+      "nombre": "Práctica Profesional Asistida",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "5° Año",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "4° Año",
+          "condicion": "aprobada",
+          "label": "4° Año completo"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    }
+  ]
+}

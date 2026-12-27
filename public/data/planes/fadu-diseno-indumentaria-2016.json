@@ -1,0 +1,1125 @@
+{
+  "schemaVersion": 1,
+  "id": "fadu-diseno-indumentaria-2016",
+  "facultad": "Facultad de Arquitectura, Diseño y Urbanismo",
+  "facultadSigla": "FADU",
+  "carrera": "Diseño de Indumentaria",
+  "planNombre": "Plan 2016 (IN17)",
+  "anioPlan": 2016,
+  "esEjemplo": false,
+  "fuenteOficial": "CÓDIGO.UBA III-5 (Plan 2016) | Diseno-de-Indumentaria_cuadro-de-correlatividades-Plan-IN17-1-corregido.pdf.",
+  "ultimaActualizacion": "2026-12-27",
+  "notasPlan": "Carga horaria total oficial: 2697 h (incluye 60 h de Práctica Profesional Asistida: 672 h CBC + 525 h 2° año + 600 h 3° año + 495 h 4° año + 345 h 5° año + 60 h PPA).",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "ind-ipc",
+      "codigo": "IPC",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "ind-icse",
+      "codigo": "ICSE",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "ind-cp1",
+      "codigo": "CP1",
+      "nombre": "Introducción al Conocimiento Proyectual 1",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 128
+    },
+    {
+      "id": "ind-cp2",
+      "codigo": "CP2",
+      "nombre": "Introducción al Conocimiento Proyectual 2",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 128
+    },
+    {
+      "id": "ind-mat",
+      "codigo": "MAT",
+      "nombre": "Matemática",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "ind-td",
+      "codigo": "TD",
+      "nombre": "Taller de Dibujo",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 128
+    },
+    {
+      "id": "ind-sem",
+      "codigo": "SEM",
+      "nombre": "Semiología",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "ind-fgdm",
+      "codigo": "FGDM",
+      "nombre": "Fundamentos Geométricos del Modelaje",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "2° Año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "ind-ip",
+      "codigo": "IP",
+      "nombre": "Introducción al Proyecto",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "2° Año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "ind-me1",
+      "codigo": "ME1",
+      "nombre": "Medios Expresivos 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "2° Año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 240,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "ind-tpin1",
+      "codigo": "TPIN1",
+      "nombre": "Técnicas de Producción e Industria Nacional 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "2° Año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "ind-hdit1",
+      "codigo": "HDIT1",
+      "nombre": "Historia del Diseño de Indumentaria y Textil 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "2° Año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "ind-adit1",
+      "codigo": "ADIT1",
+      "nombre": "Análisis del Diseño de Indumentaria y Textil 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "2° Año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "ind-tpin2",
+      "codigo": "TPIN2",
+      "nombre": "Técnicas de Producción e Industria Nacional 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "2° Año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-tpin1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-tpin1",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ind-pi1",
+      "codigo": "PI1",
+      "nombre": "Proyecto de Indumentaria 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "3° Año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 240,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-ip",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-me1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-fgdm",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-tpin1",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "ind-mp",
+      "codigo": "MP",
+      "nombre": "Materialización de Proyecto",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "3° Año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-ip",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-me1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-fgdm",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-tpin1",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "ind-me2",
+      "codigo": "ME2",
+      "nombre": "Medios Expresivos 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "3° Año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 120,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-me1",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "ind-tpi1",
+      "codigo": "TPI1",
+      "nombre": "Técnicas de Producción de Indumentaria 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "3° Año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-tpin1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-ip",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-me1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-tpin2",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-tpin2",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ind-hdit2",
+      "codigo": "HDIT2",
+      "nombre": "Historia del Diseño de Indumentaria y Textil 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "3° Año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-hdit1",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-hdit1",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ind-adit2",
+      "codigo": "ADIT2",
+      "nombre": "Análisis del Diseño de Indumentaria y Textil 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "3° Año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-adit1",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-adit1",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ind-tpi2",
+      "codigo": "TPI2",
+      "nombre": "Técnicas de Producción Indumentaria 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "3° Año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-tpin1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-ip",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-me1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-tpi1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-tpin2",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-tpi1",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ind-pi2",
+      "codigo": "PI2",
+      "nombre": "Proyecto de Indumentaria 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "4° Año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 90,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-pi1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-mp",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-me2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-adit1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-hdit1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-me1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-ip",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-fgdm",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-tpi1",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "ind-soc",
+      "codigo": "SOC",
+      "nombre": "Sociología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "4° Año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-ip",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-me1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-tpin2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-adit1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-hdit1",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-adit1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-hdit1",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ind-cym1",
+      "codigo": "CYM1",
+      "nombre": "Comercialización y Mercado 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "4° Año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-tpi1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-hdit2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-tpi1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-hdit2",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ind-tpi3",
+      "codigo": "TPI3",
+      "nombre": "Técnicas de Producción Indumentaria 3",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "4° Año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-tpi2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-tpi2",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ind-pi3",
+      "codigo": "PI3",
+      "nombre": "Proyecto de Indumentaria 3",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "4° Año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 90,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-pi2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-pi1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-tpi1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-me2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-adit1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-hdit1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-mp",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-tpi2",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "ind-pa1",
+      "codigo": "PA1",
+      "nombre": "Proyecto de Accesorios 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "4° Año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-pi2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-pi1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-mp",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-me2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-me1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-adit1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-hdit1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-tpi1",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "ind-tpi4",
+      "codigo": "TPI4",
+      "nombre": "Técnicas de Producción Indumentaria 4",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "4° Año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-tpi3",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-tpi3",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ind-cc",
+      "codigo": "CC",
+      "nombre": "Comunicación y Crítica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "4° Año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-pi1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-ip",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-me1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-fgdm",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-adit2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-adit1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-tpin1",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-adit2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-adit1",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ind-cym2",
+      "codigo": "CYM2",
+      "nombre": "Comercialización y Mercado 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "4° Año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-cym1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-tpi1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-hdit2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-cym1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-tpi1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-hdit2",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ind-pi4",
+      "codigo": "PI4",
+      "nombre": "Proyecto de Indumentaria 4",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "5° Año",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 90,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-pi3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-pi2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-pi1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-tpi1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-tpi2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-tpi3",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "ind-ep",
+      "codigo": "EP",
+      "nombre": "Ética Profesional",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "5° Año",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 30,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-hdit2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ]
+    },
+    {
+      "id": "ind-pa2",
+      "codigo": "PA2",
+      "nombre": "Proyecto de Accesorios 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "5° Año",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-pa1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-pi2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-pi1",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "ind-mo1",
+      "codigo": "MO1",
+      "nombre": "Optativa 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "5° Año",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-pi2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-pi1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-mp",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-me2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-adit1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-hdit1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-me1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-ip",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-fgdm",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ind-mo2",
+      "codigo": "MO2",
+      "nombre": "Optativa 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "5° Año",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-pi2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-pi1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-mp",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-me2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-adit1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-hdit1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-me1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-ip",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "ind-fgdm",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "ind-tfc",
+      "codigo": "TFC",
+      "nombre": "Trabajo Final de Carrera",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "5° Año",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "ind-pi4",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "4° Año",
+          "condicion": "aprobada",
+          "label": "4° Año completo"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "ind-ppa",
+      "codigo": "PPA",
+      "nombre": "Práctica Profesional Asistida",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "5° Año",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "4° Año",
+          "condicion": "aprobada",
+          "label": "4° Año completo"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    }
+  ]
+}

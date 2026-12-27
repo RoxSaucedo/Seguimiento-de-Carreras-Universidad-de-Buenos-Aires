@@ -1,0 +1,1418 @@
+{
+  "schemaVersion": 1,
+  "id": "fadu-diseno-grafico-2017",
+  "facultad": "Facultad de Arquitectura, Diseño y Urbanismo",
+  "facultadSigla": "FADU",
+  "carrera": "Diseño Gráfico",
+  "planNombre": "Plan 2017 (DG18)",
+  "anioPlan": 2017,
+  "esEjemplo": false,
+  "fuenteOficial": "CÓDIGO.UBA III-7 (Plan 2017 y su modificatoria) | DG_Cuadro-de-correlatividades_PlanDG2022-1.pdf.",
+  "ultimaActualizacion": "2026-12-27",
+  "notasPlan": "Carga horaria oficial: CBC 672 h + CFI (2° año) 600 h + CFG (3° año) 600 h + CFG (4° año) 540 h + CFO (5° año) 420 h (incluye 180 h optativas). Total: 2832 h. Electivas: 1 en 2° año (Fotografía o Ilustración), 1 Socio-Humanística en 4° año y 2 de Formación Orientada en 5° año.",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "dg-ipc",
+      "codigo": "IPC",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "dg-icse",
+      "codigo": "ICSE",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "dg-cp1",
+      "codigo": "CP1",
+      "nombre": "Introducción al Conocimiento Proyectual 1",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 128
+    },
+    {
+      "id": "dg-cp2",
+      "codigo": "CP2",
+      "nombre": "Introducción al Conocimiento Proyectual 2",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 128
+    },
+    {
+      "id": "dg-td",
+      "codigo": "TD",
+      "nombre": "Taller de Dibujo",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 128
+    },
+    {
+      "id": "dg-mat",
+      "codigo": "MAT",
+      "nombre": "Matemática",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "dg-sem",
+      "codigo": "SEM",
+      "nombre": "Semiología",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "dg-dg1",
+      "codigo": "DG1",
+      "nombre": "Diseño Gráfico 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "CFI (2° Año)",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 120,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dg-m1",
+      "codigo": "M1",
+      "nombre": "Morfología 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "CFI (2° Año)",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 120,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dg-tip1",
+      "codigo": "TIP1",
+      "nombre": "Tipografía 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "CFI (2° Año)",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 120,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dg-h1",
+      "codigo": "H1",
+      "nombre": "Historia 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "CFI (2° Año)",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "dg-c1",
+      "codigo": "C1",
+      "nombre": "Comunicación 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "CFI (2° Año)",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "dg-tec1",
+      "codigo": "TEC1",
+      "nombre": "Tecnología 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "CFI (2° Año)",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dg-fot",
+      "codigo": "Fot",
+      "nombre": "Fotografía (Electiva 2° año)",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas 2° Año",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Promoción directa. Elegir Fotografía o Ilustración."
+    },
+    {
+      "id": "dg-ilus",
+      "codigo": "Ilus",
+      "nombre": "Ilustración (Electiva 2° año)",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas 2° Año",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Promoción directa. Elegir Fotografía o Ilustración."
+    },
+    {
+      "id": "dg-dg2",
+      "codigo": "DG2",
+      "nombre": "Diseño Gráfico 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "CFG (3° Año)",
+      "anioSugerido": 3,
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 240,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dg-dg1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-m1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tip1",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dg-m2",
+      "codigo": "M2",
+      "nombre": "Morfología 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "CFG (3° Año)",
+      "anioSugerido": 3,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 120,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dg-m1",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa. Puede cursarse en 3° o 4° año."
+    },
+    {
+      "id": "dg-h2",
+      "codigo": "H2",
+      "nombre": "Historia 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "CFG (3° Año)",
+      "anioSugerido": 3,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dg-h1",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "dg-h1",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "dg-c2",
+      "codigo": "C2",
+      "nombre": "Comunicación 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "CFG (3° Año)",
+      "anioSugerido": 3,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dg-c1",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "dg-c1",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "dg-tec2",
+      "codigo": "TEC2",
+      "nombre": "Tecnología 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "CFG (3° Año)",
+      "anioSugerido": 3,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tec1",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dg-me1",
+      "codigo": "ME1",
+      "nombre": "Medios Expresivos 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "CFG (3° Año)",
+      "anioSugerido": 3,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "anyOf",
+          "opciones": [
+            "dg-fot",
+            "dg-ilus"
+          ],
+          "condicion": "aprobada",
+          "label": "Fotografía o Ilustración aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dg-dgc",
+      "codigo": "MO",
+      "nombre": "Diseño Gráfico por Computación",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "CFG (3° Año)",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dg-dg1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-m1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tip1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tec1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-h1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "anyOf",
+          "opciones": [
+            "dg-fot",
+            "dg-ilus"
+          ],
+          "condicion": "aprobada",
+          "label": "Fotografía o Ilustración aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dg-dg3",
+      "codigo": "DG3",
+      "nombre": "Diseño Gráfico 3",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "CFG (4° Año)",
+      "anioSugerido": 4,
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 240,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dg-dg2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-h1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tec1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "anyOf",
+          "opciones": [
+            "dg-m2",
+            "dg-tip2"
+          ],
+          "condicion": "aprobada",
+          "label": "M2 o TIP2 aprobada"
+        },
+        {
+          "tipo": "anyOf",
+          "opciones": [
+            "dg-fot",
+            "dg-ilus"
+          ],
+          "condicion": "aprobada",
+          "label": "Fotografía o Ilustración aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dg-tip2",
+      "codigo": "TIP2",
+      "nombre": "Tipografía 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "CFG (4° Año)",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 120,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dg-m1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tip1",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa. Puede cursarse en 3° o 4° año."
+    },
+    {
+      "id": "dg-me2",
+      "codigo": "ME2",
+      "nombre": "Medios Expresivos 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "CFG (4° Año)",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dg-me1",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dg-lpp",
+      "codigo": "LPP",
+      "nombre": "Legislación y Práctica Profesional",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "CFG (4° Año)",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dg-dg2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-h1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tec1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-h2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-c2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "anyOf",
+          "opciones": [
+            "dg-m2",
+            "dg-tip2"
+          ],
+          "condicion": "aprobada",
+          "label": "M2 o TIP2 aprobada"
+        },
+        {
+          "tipo": "anyOf",
+          "opciones": [
+            "dg-fot",
+            "dg-ilus"
+          ],
+          "condicion": "aprobada",
+          "label": "Fotografía o Ilustración aprobada"
+        }
+      ]
+    },
+    {
+      "id": "dg-esh-est",
+      "codigo": "ESH1",
+      "nombre": "Estética",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas Socio-Humanísticas",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dg-dg2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-h1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tec1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-h2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-c2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "anyOf",
+          "opciones": [
+            "dg-m2",
+            "dg-tip2"
+          ],
+          "condicion": "aprobada",
+          "label": "M2 o TIP2 aprobada"
+        },
+        {
+          "tipo": "anyOf",
+          "opciones": [
+            "dg-fot",
+            "dg-ilus"
+          ],
+          "condicion": "aprobada",
+          "label": "Fotografía o Ilustración aprobada"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "dg-h2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-c2",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "dg-esh-eco",
+      "codigo": "ESH2",
+      "nombre": "Aspectos Económicos del Diseño",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas Socio-Humanísticas",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dg-dg2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-h1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tec1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-h2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-c2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "anyOf",
+          "opciones": [
+            "dg-m2",
+            "dg-tip2"
+          ],
+          "condicion": "aprobada",
+          "label": "M2 o TIP2 aprobada"
+        },
+        {
+          "tipo": "anyOf",
+          "opciones": [
+            "dg-fot",
+            "dg-ilus"
+          ],
+          "condicion": "aprobada",
+          "label": "Fotografía o Ilustración aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dg-esh-tm",
+      "codigo": "ESH3",
+      "nombre": "Teoría de los Medios",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas Socio-Humanísticas",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dg-dg2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-h1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tec1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-h2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-c2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "anyOf",
+          "opciones": [
+            "dg-m2",
+            "dg-tip2"
+          ],
+          "condicion": "aprobada",
+          "label": "M2 o TIP2 aprobada"
+        },
+        {
+          "tipo": "anyOf",
+          "opciones": [
+            "dg-fot",
+            "dg-ilus"
+          ],
+          "condicion": "aprobada",
+          "label": "Fotografía o Ilustración aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dg-esh-dec",
+      "codigo": "ESH4",
+      "nombre": "Diseño y Estudios Culturales",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas Socio-Humanísticas",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dg-dg2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-h1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tec1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-h2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-c2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "anyOf",
+          "opciones": [
+            "dg-m2",
+            "dg-tip2"
+          ],
+          "condicion": "aprobada",
+          "label": "M2 o TIP2 aprobada"
+        },
+        {
+          "tipo": "anyOf",
+          "opciones": [
+            "dg-fot",
+            "dg-ilus"
+          ],
+          "condicion": "aprobada",
+          "label": "Fotografía o Ilustración aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dg-esh-psi",
+      "codigo": "ESH5",
+      "nombre": "Elementos de Psicología",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas Socio-Humanísticas",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dg-dg2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-h1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tec1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-h2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-c2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "anyOf",
+          "opciones": [
+            "dg-m2",
+            "dg-tip2"
+          ],
+          "condicion": "aprobada",
+          "label": "M2 o TIP2 aprobada"
+        },
+        {
+          "tipo": "anyOf",
+          "opciones": [
+            "dg-fot",
+            "dg-ilus"
+          ],
+          "condicion": "aprobada",
+          "label": "Fotografía o Ilustración aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dg-esh-gen",
+      "codigo": "ESH6",
+      "nombre": "Diseño y Estudios de Género",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas Socio-Humanísticas",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dg-dg2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-h1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tec1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-h2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-c2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "anyOf",
+          "opciones": [
+            "dg-m2",
+            "dg-tip2"
+          ],
+          "condicion": "aprobada",
+          "label": "M2 o TIP2 aprobada"
+        },
+        {
+          "tipo": "anyOf",
+          "opciones": [
+            "dg-fot",
+            "dg-ilus"
+          ],
+          "condicion": "aprobada",
+          "label": "Fotografía o Ilustración aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dg-dg4",
+      "codigo": "DG4",
+      "nombre": "Diseño Gráfico 4",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "CFO (5° Año)",
+      "anioSugerido": 5,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 120,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dg-dg3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-m2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tip2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-me1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tec2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-h2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-c2",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dg-efo1",
+      "codigo": "EFO1",
+      "nombre": "Análisis del Discurso Visual",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas Orientadas",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dg-dg3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-m2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tip2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-me1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tec2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-h2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-c2",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dg-efo2",
+      "codigo": "EFO2",
+      "nombre": "Diseño de Identidad Institucional",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas Orientadas",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dg-dg3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-m2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tip2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-me1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tec2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-h2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-c2",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dg-efo3",
+      "codigo": "EFO3",
+      "nombre": "Gestión de Proyecto",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas Orientadas",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dg-dg3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-m2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tip2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-me1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tec2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-h2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-c2",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dg-efo4",
+      "codigo": "EFO4",
+      "nombre": "Diseño Gráfico Editorial",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas Orientadas",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dg-dg3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-m2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tip2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-me1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tec2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-h2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-c2",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dg-efo5",
+      "codigo": "EFO5",
+      "nombre": "Diseño de la Información",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas Orientadas",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dg-dg3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-m2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tip2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-me1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tec2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-h2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-c2",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dg-efo6",
+      "codigo": "EFO6",
+      "nombre": "Diseño de Interfaces Digitales",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas Orientadas",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dg-dg3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-m2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tip2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-me1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tec2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-h2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-c2",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dg-efo7",
+      "codigo": "EFO7",
+      "nombre": "Heurística",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas Orientadas",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dg-dg3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-m2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tip2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-me1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tec2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-h2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-c2",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dg-efo8",
+      "codigo": "EFO8",
+      "nombre": "Teoría del Habitar",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas Orientadas",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dg-dg3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-m2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tip2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-me1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-tec2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-h2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dg-c2",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 3,
+      "descripcion": "180 h en asignaturas optativas o seminarios (requiere DG2, M2 o TIP2, TEC2, ME1 aprobadas y H2/C2 regulares). Además se eligen 1 electiva de 2° año, 1 Socio-Humanística y 2 Orientadas."
+    }
+  }
+}

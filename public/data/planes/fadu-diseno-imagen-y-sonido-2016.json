@@ -1,0 +1,1212 @@
+{
+  "schemaVersion": 1,
+  "id": "fadu-diseno-imagen-y-sonido-2016",
+  "facultad": "Facultad de Arquitectura, Diseño y Urbanismo",
+  "facultadSigla": "FADU",
+  "carrera": "Diseño de Imagen y Sonido",
+  "planNombre": "Plan 2016 (IS17)",
+  "anioPlan": 2016,
+  "esEjemplo": false,
+  "fuenteOficial": "CÓDIGO.UBA III-4 (Plan 2016) | DIS_Cuadro-de-correlatividades-plan-IS17-corregido.pdf.",
+  "ultimaActualizacion": "2026-12-27",
+  "notasPlan": "Carga horaria total oficial: 2892 h (CBC 672 h + 2° año 600 h + 3° año 600 h + 4° año 420 h + 5° año 120 h + 480 h no obligatorias: 8 materias de 60 h, mínimo 6 electivas y máximo 2 optativas). Para cursar 4° año y electivas/optativas se exige aprobar con final todo 2° año; para cursar 5° año se exigen TP aprobados de todo 3° año.",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "dys-ipc",
+      "codigo": "IPC",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "dys-icse",
+      "codigo": "ICSE",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "dys-cp1",
+      "codigo": "CP1",
+      "nombre": "Introducción al Conocimiento Proyectual 1",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 128
+    },
+    {
+      "id": "dys-cp2",
+      "codigo": "CP2",
+      "nombre": "Introducción al Conocimiento Proyectual 2",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 128
+    },
+    {
+      "id": "dys-mat",
+      "codigo": "MAT",
+      "nombre": "Matemática",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "dys-td",
+      "codigo": "TD",
+      "nombre": "Taller de Dibujo",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 128
+    },
+    {
+      "id": "dys-sem",
+      "codigo": "SEM",
+      "nombre": "Semiología",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "dys-pav1",
+      "codigo": "PAV1",
+      "nombre": "Proyecto Audiovisual 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "2° Año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 120,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dys-na",
+      "codigo": "NA",
+      "nombre": "Narrativas Audiovisuales",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "2° Año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dys-ea1",
+      "codigo": "EA1",
+      "nombre": "Escrituras Audiovisuales 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "2° Año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dys-dyra",
+      "codigo": "DyRA",
+      "nombre": "Dibujo y Representación Audiovisual",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "2° Año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dys-m1",
+      "codigo": "M1",
+      "nombre": "Montaje 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "2° Año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dys-iyc1",
+      "codigo": "IyC1",
+      "nombre": "Iluminación y Cámara 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "2° Año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dys-s1",
+      "codigo": "S1",
+      "nombre": "Sonido 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "2° Año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dys-est",
+      "codigo": "E",
+      "nombre": "Estética",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "2° Año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "dys-soc",
+      "codigo": "SOC",
+      "nombre": "Sociología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "2° Año",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "dys-pav2",
+      "codigo": "PAV2",
+      "nombre": "Proyecto Audiovisual 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "3° Año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 180,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-pav1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dys-soc",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "anyOf",
+          "opciones": [
+            "dys-ea1",
+            "dys-na"
+          ],
+          "condicion": "aprobada",
+          "label": "EA1 o NA aprobada"
+        },
+        {
+          "tipo": "anyOf",
+          "opciones": [
+            "dys-s1",
+            "dys-iyc1",
+            "dys-m1"
+          ],
+          "condicion": "aprobada",
+          "label": "S1, IyC1 o M1 aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dys-pyp",
+      "codigo": "PyP",
+      "nombre": "Producción y Planificación",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "3° Año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-pav1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "anyOf",
+          "opciones": [
+            "dys-ea1",
+            "dys-na"
+          ],
+          "condicion": "aprobada",
+          "label": "EA1 o NA aprobada"
+        },
+        {
+          "tipo": "anyOf",
+          "opciones": [
+            "dys-s1",
+            "dys-iyc1",
+            "dys-m1"
+          ],
+          "condicion": "aprobada",
+          "label": "S1, IyC1 o M1 aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dys-ea2",
+      "codigo": "EA2",
+      "nombre": "Escrituras Audiovisuales 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "3° Año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-ea1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dys-na",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dys-tecav",
+      "codigo": "TecAV",
+      "nombre": "Técnicas Audiovisuales",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "3° Año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "regular",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "dys-iyc2",
+      "codigo": "IyC2",
+      "nombre": "Iluminación y Cámara 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "3° Año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-iyc1",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dys-s2",
+      "codigo": "S2",
+      "nombre": "Sonido 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "3° Año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-s1",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dys-hama1",
+      "codigo": "HAMA1",
+      "nombre": "Historia Analítica de los Medios Audiovisuales 1",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "3° Año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "regular",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "dys-tav",
+      "codigo": "TAV",
+      "nombre": "Teorías Audiovisuales",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "3° Año",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "regular",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "dys-pav3",
+      "codigo": "PAV3",
+      "nombre": "Proyecto Audiovisual 3",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "4° Año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 180,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-pav2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dys-pyp",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dys-tecav",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        },
+        {
+          "tipo": "anyOf",
+          "opciones": [
+            "dys-iyc2",
+            "dys-s2"
+          ],
+          "condicion": "aprobada",
+          "label": "IyC2 o S2 aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dys-dyc",
+      "codigo": "DyC",
+      "nombre": "Difusión y Comercialización de los Medios",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "4° Año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-pav2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dys-pyp",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dys-m2",
+      "codigo": "M2",
+      "nombre": "Montaje 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "4° Año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-pav2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dys-m1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dys-hama2",
+      "codigo": "HAMA2",
+      "nombre": "Historia Analítica de los Medios Audiovisuales 2",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "4° Año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-hama1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-hama1",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "dys-tem",
+      "codigo": "TEM",
+      "nombre": "Teoría y Estética de los Medios",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "4° Año",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ]
+    },
+    {
+      "id": "dys-pav4",
+      "codigo": "PAV4",
+      "nombre": "Proyecto Audiovisual 4",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "5° Año",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 120,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-pav3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dys-m2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dys-dyc",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "3° Año",
+          "condicion": "regular",
+          "label": "TP de todo 3° Año aprobados"
+        }
+      ],
+      "descripcion": "Promoción directa."
+    },
+    {
+      "id": "dys-ea3",
+      "codigo": "EA3",
+      "nombre": "Escrituras Audiovisuales 3",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-pav2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dys-ea2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ]
+    },
+    {
+      "id": "dys-ea4",
+      "codigo": "EA4",
+      "nombre": "Escrituras Audiovisuales 4",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-ea3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ]
+    },
+    {
+      "id": "dys-pnyj",
+      "codigo": "PNyJ",
+      "nombre": "Producción Audiovisual en Niñez y Juventud",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-pav3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dys-dyc",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ]
+    },
+    {
+      "id": "dys-psp",
+      "codigo": "PSP",
+      "nombre": "Producción Audiovisual en el Sector Público",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-pav3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dys-dyc",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ]
+    },
+    {
+      "id": "dys-pymi",
+      "codigo": "PyMI",
+      "nombre": "Producción y Mercados Internacionales",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-pav3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dys-dyc",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ]
+    },
+    {
+      "id": "dys-emda",
+      "codigo": "EMDA",
+      "nombre": "Economía de los Medios y Derecho Aplicado",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-pav3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dys-dyc",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ]
+    },
+    {
+      "id": "dys-ma",
+      "codigo": "MA",
+      "nombre": "Morfologías Audiovisuales",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-pav2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dys-tecav",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ]
+    },
+    {
+      "id": "dys-da",
+      "codigo": "DA",
+      "nombre": "Dirección de Actores",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-pav2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ]
+    },
+    {
+      "id": "dys-dar",
+      "codigo": "DAR",
+      "nombre": "Dirección de Arte",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-pav2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ]
+    },
+    {
+      "id": "dys-df",
+      "codigo": "DF",
+      "nombre": "Dirección de Fotografía",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-pav2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dys-iyc2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ]
+    },
+    {
+      "id": "dys-s3",
+      "codigo": "S3",
+      "nombre": "Sonido 3",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-pav2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dys-s2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ]
+    },
+    {
+      "id": "dys-m3",
+      "codigo": "M3",
+      "nombre": "Montaje 3",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-m2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ]
+    },
+    {
+      "id": "dys-pba",
+      "codigo": "PBA",
+      "nombre": "Principios y Bases de la Animación",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-pav2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dys-tecav",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ]
+    },
+    {
+      "id": "dys-3d",
+      "codigo": "3D",
+      "nombre": "Animación 3D",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-pav2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dys-tecav",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ]
+    },
+    {
+      "id": "dys-pai",
+      "codigo": "PAI",
+      "nombre": "Proyectos Audiovisuales Interactivos",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-pav2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dys-tecav",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ]
+    },
+    {
+      "id": "dys-ip",
+      "codigo": "IP",
+      "nombre": "Introducción a la Programación",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-pav2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dys-tecav",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ]
+    },
+    {
+      "id": "dys-mma",
+      "codigo": "MMA",
+      "nombre": "Música en Medios Audiovisuales",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-pav2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dys-hama1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ]
+    },
+    {
+      "id": "dys-dyec",
+      "codigo": "DyEC",
+      "nombre": "Diseño y Estudios Culturales",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-pav2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dys-tem",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-tem",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "dys-cdav",
+      "codigo": "CDAV",
+      "nombre": "Crítica del Diseño Audiovisual",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-pav2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dys-hama2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-hama2",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "dys-laav",
+      "codigo": "LAAV",
+      "nombre": "Literatura en las Artes Audiovisuales",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Electivas",
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-pav2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "dys-tav",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "2° Año",
+          "condicion": "aprobada",
+          "label": "2° Año completo"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "dys-tav",
+          "condicion": "aprobada"
+        }
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 8,
+      "descripcion": "480 h en materias no obligatorias (8 materias de 60 h): mínimo 6 electivas y máximo 2 optativas (requiere todo 2° año aprobado con final)."
+    }
+  }
+}

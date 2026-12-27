@@ -1,0 +1,2185 @@
+{
+  "schemaVersion": 1,
+  "id": "fvet-veterinaria-2009",
+  "facultad": "Facultad de Ciencias Veterinarias",
+  "facultadSigla": "FVET",
+  "carrera": "Veterinaria",
+  "planNombre": "Plan 2009 (Res. CS 7309/09 y modif.)",
+  "anioPlan": 2009,
+  "esEjemplo": false,
+  "fuenteOficial": "https://codigo.rec.uba.ar/libro_vii_cs_vete/libro-vii-facultad-de-cs-veterinarias/titulo-2-veterinaria/capitulo-a-plan-2009-y-sus-modificatorias/",
+  "ultimaActualizacion": "2026-12-27",
+  "notasPlan": "Carga horaria total oficial: 4234 h (CBC 512 h + Módulo Común 2780 h + Ciclo Superior 582 h + Práctica Profesional Supervisada 360 h). Duración teórica: 7 años. Las materias del Módulo Común a partir de Microbiología (301) exigen tener aprobadas Inglés Técnico (208), Sociología (814) y Actividades de Orientación (701). En el Ciclo Superior se eligen 1 asignatura electiva del Eje 6 (30 h) y 36 h optativas, más 1 orientación de PPS (360 h).",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "vet-cbc24",
+      "codigo": "24",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "vet-cbc40",
+      "codigo": "40",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "vet-cbc08",
+      "codigo": "08",
+      "nombre": "Biología",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "vet-cbc53",
+      "codigo": "53",
+      "nombre": "Física e Introducción a la Biofísica",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "vet-cbc51",
+      "codigo": "51",
+      "nombre": "Matemática",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "vet-cbc05",
+      "codigo": "05",
+      "nombre": "Química",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "vet-201",
+      "codigo": "201",
+      "nombre": "Anatomía I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 110,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "vet-203",
+      "codigo": "203",
+      "nombre": "Química Orgánica de Biomoléculas",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 70,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "vet-603",
+      "codigo": "603",
+      "nombre": "Elementos de Estadística",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 40,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "vet-206",
+      "codigo": "206",
+      "nombre": "Anatomía II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 100,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "vet-202",
+      "codigo": "202",
+      "nombre": "Física Biológica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 80,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-203",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-603",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "vet-604",
+      "codigo": "604",
+      "nombre": "Estadística Analítica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 2,
+      "cargaHorariaTotal": 40,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-603",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "vet-205",
+      "codigo": "205",
+      "nombre": "Histología y Embriología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 120,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-201",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-202",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-203",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "vet-204",
+      "codigo": "204",
+      "nombre": "Química Biológica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 100,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-202",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-203",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "vet-207",
+      "codigo": "207",
+      "nombre": "Fisiología Animal y Bioquímica Fisiológica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 140,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-203",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-204",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-205",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-206",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "vet-602",
+      "codigo": "602",
+      "nombre": "Parasitología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 50,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-204",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-205",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "vet-401",
+      "codigo": "401",
+      "nombre": "Bases Agrícolas para la Producción Animal",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 65,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-203",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "vet-208",
+      "codigo": "208",
+      "nombre": "Inglés Técnico",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 48,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "vet-814",
+      "codigo": "814",
+      "nombre": "Sociología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 48,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "vet-209",
+      "codigo": "209",
+      "nombre": "Taller de Sociología Rural y Urbana y Prácticas Solidarias",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 40,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Mensual."
+    },
+    {
+      "id": "vet-701",
+      "codigo": "701",
+      "nombre": "Actividades de Orientación",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 3,
+      "cargaHorariaTotal": 15,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Mensual."
+    },
+    {
+      "id": "vet-301",
+      "codigo": "301",
+      "nombre": "Microbiología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 70,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-208",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-701",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-204",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-205",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "vet-402",
+      "codigo": "402",
+      "nombre": "Principios de Nutrición y Alimentación",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 70,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-208",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-701",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-204",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-207",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-401",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "vet-403",
+      "codigo": "403",
+      "nombre": "Genética Básica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 40,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-208",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-701",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-204",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-205",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-603",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "vet-405",
+      "codigo": "405",
+      "nombre": "Economía",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 40,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-208",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-701",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-603",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "vet-302",
+      "codigo": "302",
+      "nombre": "Farmacología y Bases de la Terapéutica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 100,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-208",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-701",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-204",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-205",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-207",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-301",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-602",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "vet-503",
+      "codigo": "503",
+      "nombre": "Medicina I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 100,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-208",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-701",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-207",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-301",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-602",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "vet-303",
+      "codigo": "303",
+      "nombre": "Inmunología Básica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 4,
+      "cargaHorariaTotal": 80,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-208",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-701",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-204",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-205",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-207",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-301",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-602",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "vet-304",
+      "codigo": "304",
+      "nombre": "Patología Básica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 130,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-208",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-701",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-207",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-301",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-602",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-303",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "vet-406",
+      "codigo": "406",
+      "nombre": "Genética de Poblaciones",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 40,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-208",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-701",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-603",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-604",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-403",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "vet-501",
+      "codigo": "501",
+      "nombre": "Principios de la Anestesiología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 30,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-208",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-701",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-207",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-302",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Mensual."
+    },
+    {
+      "id": "vet-502",
+      "codigo": "502",
+      "nombre": "Cirugía",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-208",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-701",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-301",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-302",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Trimestral."
+    },
+    {
+      "id": "vet-605",
+      "codigo": "605",
+      "nombre": "Principios de la Epidemiología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 30,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-208",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-701",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-603",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-604",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-301",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-602",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Trimestral."
+    },
+    {
+      "id": "vet-607",
+      "codigo": "607",
+      "nombre": "Enfermedades Infecciosas",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 100,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-208",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-701",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-301",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-605",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-303",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-503",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-302",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-304",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "vet-606",
+      "codigo": "606",
+      "nombre": "Enfermedades Parasitarias",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 45,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-208",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-701",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-602",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-605",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-304",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-302",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-303",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-503",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "vet-505",
+      "codigo": "505",
+      "nombre": "Medicina III",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 100,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-208",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-701",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-402",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-303",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-403",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-304",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-302",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-503",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "vet-407",
+      "codigo": "407",
+      "nombre": "Producción de Ovinos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 6,
+      "cargaHorariaTotal": 30,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-208",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-701",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-401",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-402",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-607",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-606",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-406",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-405",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Mensual."
+    },
+    {
+      "id": "vet-408",
+      "codigo": "408",
+      "nombre": "Producción de Bovinos de Carne",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 6,
+      "cargaHorariaTotal": 30,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-208",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-701",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-401",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-402",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-607",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-606",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-406",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-405",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Mensual."
+    },
+    {
+      "id": "vet-409",
+      "codigo": "409",
+      "nombre": "Producción de Porcinos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 6,
+      "cargaHorariaTotal": 30,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-208",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-701",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-401",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-402",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-607",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-606",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-406",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-405",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Mensual."
+    },
+    {
+      "id": "vet-410",
+      "codigo": "410",
+      "nombre": "Producción de Bovinos Lecheros",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 6,
+      "cargaHorariaTotal": 30,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-208",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-701",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-401",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-402",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-607",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-606",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-406",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-405",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Mensual."
+    },
+    {
+      "id": "vet-411",
+      "codigo": "411",
+      "nombre": "Producción de Aves",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 6,
+      "cargaHorariaTotal": 30,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-208",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-701",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-401",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-402",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-607",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-606",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-406",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-405",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Mensual."
+    },
+    {
+      "id": "vet-412",
+      "codigo": "412",
+      "nombre": "Producción de Equinos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 6,
+      "cargaHorariaTotal": 30,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-208",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-701",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-401",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-402",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-607",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-606",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-406",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-405",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Mensual."
+    },
+    {
+      "id": "vet-504",
+      "codigo": "504",
+      "nombre": "Medicina II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 6,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-208",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-701",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-402",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-303",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-403",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-304",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-503",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-302",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "vet-506",
+      "codigo": "506",
+      "nombre": "Medicina IV",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 6,
+      "cargaHorariaTotal": 70,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-208",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-701",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-303",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-403",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-304",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-503",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-302",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "vet-305",
+      "codigo": "305",
+      "nombre": "Virología Animal",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 6,
+      "cargaHorariaTotal": 34,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-208",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-701",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-301",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-303",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-607",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Trimestral."
+    },
+    {
+      "id": "vet-507",
+      "codigo": "507",
+      "nombre": "Medicina V",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 6,
+      "cargaHorariaTotal": 85,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-208",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-701",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-303",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-403",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-304",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-503",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-302",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Mensual."
+    },
+    {
+      "id": "vet-608",
+      "codigo": "608",
+      "nombre": "Salud Pública",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 6,
+      "cargaHorariaTotal": 35,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-208",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-701",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-605",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-607",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-606",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Bimestral."
+    },
+    {
+      "id": "vet-609",
+      "codigo": "609",
+      "nombre": "Tecnología, Protección e Inspección Veterinaria de Alimentos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 6,
+      "cargaHorariaTotal": 50,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-208",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-701",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-304",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-607",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-606",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Trimestral."
+    },
+    {
+      "id": "vet-508",
+      "codigo": "508",
+      "nombre": "Práctica Hospitalaria en Pequeños Animales",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 6,
+      "cargaHorariaTotal": 90,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-208",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-701",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-503",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-304",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-504",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-505",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-506",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-507",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-607",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-606",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-502",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-501",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Mensual."
+    },
+    {
+      "id": "vet-509",
+      "codigo": "509",
+      "nombre": "Práctica Hospitalaria en Grandes Animales",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Módulo Común",
+      "anioSugerido": 6,
+      "cargaHorariaTotal": 90,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-208",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-814",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-701",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-503",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-304",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-504",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-505",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-506",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-507",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-607",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-606",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-502",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-501",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Mensual."
+    },
+    {
+      "id": "vet-668",
+      "codigo": "668",
+      "nombre": "Eje 1: Salud Animal en Pequeños Animales",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Superior",
+      "anioSugerido": 7,
+      "cargaHorariaTotal": 120,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-209",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-503",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-505",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-507",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-502",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-501",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-508",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "3 semanas."
+    },
+    {
+      "id": "vet-669",
+      "codigo": "669",
+      "nombre": "Eje 2: Salud Animal en Grandes Animales",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Superior",
+      "anioSugerido": 7,
+      "cargaHorariaTotal": 144,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-209",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-503",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-505",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-502",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-501",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-509",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "4 semanas."
+    },
+    {
+      "id": "vet-670",
+      "codigo": "670",
+      "nombre": "Eje 3: Medicina Preventiva y Salud Pública",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Superior",
+      "anioSugerido": 7,
+      "cargaHorariaTotal": 108,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-209",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-608",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-607",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-606",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "3 semanas."
+    },
+    {
+      "id": "vet-671",
+      "codigo": "671",
+      "nombre": "Eje 4: Inocuidad y Calidad de Alimentos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Superior",
+      "anioSugerido": 7,
+      "cargaHorariaTotal": 72,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-209",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-609",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "2 semanas."
+    },
+    {
+      "id": "vet-672",
+      "codigo": "672",
+      "nombre": "Eje 5: Producciones Animales",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Superior",
+      "anioSugerido": 7,
+      "cargaHorariaTotal": 72,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-209",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-505",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-406",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-407",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-408",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-409",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-410",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-411",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-412",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "2 semanas."
+    },
+    {
+      "id": "vet-673",
+      "codigo": "673-678",
+      "nombre": "Eje 6: Producción de Especies no Tradicionales y/o Alternativas",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Ciclo Superior",
+      "anioSugerido": 7,
+      "cargaHorariaTotal": 30,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "vet-209",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-304",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-402",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-606",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-607",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "vet-406",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "1 semana. Conformada por 6 asignaturas electivas (673 a 678); se elige 1."
+    },
+    {
+      "id": "vet-690",
+      "codigo": "690",
+      "nombre": "PPS: Producción Animal",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Práctica Profesional Supervisada",
+      "anioSugerido": 7,
+      "cargaHorariaTotal": 360,
+      "descripcion": "215 h obligatorias + 145 h de libre elección."
+    },
+    {
+      "id": "vet-691",
+      "codigo": "691",
+      "nombre": "PPS: Medicina en Pequeños Animales (Consultorio Clínico-Quirúrgico)",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Práctica Profesional Supervisada",
+      "anioSugerido": 7,
+      "cargaHorariaTotal": 360,
+      "descripcion": "305 h obligatorias + 55 h de libre elección."
+    },
+    {
+      "id": "vet-692",
+      "codigo": "692",
+      "nombre": "PPS: Medicina en Grandes Animales",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Práctica Profesional Supervisada",
+      "anioSugerido": 7,
+      "cargaHorariaTotal": 360,
+      "descripcion": "275 h obligatorias + 85 h de libre elección."
+    },
+    {
+      "id": "vet-693",
+      "codigo": "693",
+      "nombre": "PPS: Medicina Preventiva y Salud Pública",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "Práctica Profesional Supervisada",
+      "anioSugerido": 7,
+      "cargaHorariaTotal": 360,
+      "descripcion": "135 h obligatorias + 225 h de libre elección."
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "descripcion": "36 h de asignaturas optativas en el Ciclo Superior (CÓDIGO.UBA I-19), además de elegir 1 electiva del Eje 6 (30 h) y 1 orientación de Práctica Profesional Supervisada (360 h)."
+    }
+  }
+}

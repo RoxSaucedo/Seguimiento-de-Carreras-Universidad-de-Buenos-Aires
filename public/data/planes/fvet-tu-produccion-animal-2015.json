@@ -1,0 +1,729 @@
+{
+  "schemaVersion": 1,
+  "id": "fvet-tu-produccion-animal-2015",
+  "facultad": "Facultad de Ciencias Veterinarias",
+  "facultadSigla": "FVET",
+  "carrera": "Tecnicatura Universitaria en Producción Animal",
+  "planNombre": "Plan 2015",
+  "anioPlan": 2015,
+  "esEjemplo": false,
+  "fuenteOficial": "https://codigo.rec.uba.ar/libro_vii_cs_vete/libro-vii-facultad-de-cs-veterinarias/titulo-4-tecnicatura-universitaria-en-produccion-animal/capitulo-a-plan-2015/",
+  "ultimaActualizacion": "2026-12-27",
+  "notasPlan": "Carga horaria total oficial: 1584 h reloj (18 materias obligatorias de 1° a 4° cuatrimestre + 1 orientación electiva de 360 h en 5° cuatrimestre: Equinos, Rumiantes, Porcinos o Aves). IPC y Trabajo y Sociedad equivalen al tramo introductorio dictado en la facultad/CBC según resolución.",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "tpa-ipc",
+      "codigo": "1",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "1° Cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "tpa-tys",
+      "codigo": "2",
+      "nombre": "Trabajo y Sociedad",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "1° Cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "tpa-bio",
+      "codigo": "3",
+      "nombre": "Biología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "1° Cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 80
+    },
+    {
+      "id": "tpa-pqpa",
+      "codigo": "4",
+      "nombre": "Principios de Química para la Producción Animal",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "1° Cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 4.5,
+      "cargaHorariaTotal": 72
+    },
+    {
+      "id": "tpa-ing",
+      "codigo": "5",
+      "nombre": "Inglés Técnico",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "1° Cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48
+    },
+    {
+      "id": "tpa-bafa",
+      "codigo": "6",
+      "nombre": "Bases de Anatomía y Fisiología Animal",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "2° Cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 128,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-bio",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-pqpa",
+          "condicion": "regular"
+        }
+      ]
+    },
+    {
+      "id": "tpa-eia",
+      "codigo": "7",
+      "nombre": "Estadística e Informática Aplicada",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "2° Cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "tpa-bapa",
+      "codigo": "8",
+      "nombre": "Bases Agropecuarias para la Producción Animal",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "2° Cuatrimestre",
+      "anioSugerido": 1,
+      "cuatrimestreSugerido": 2,
+      "cargaHoraria": 7,
+      "cargaHorariaTotal": 112,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-bio",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-pqpa",
+          "condicion": "regular"
+        }
+      ]
+    },
+    {
+      "id": "tpa-nut",
+      "codigo": "9",
+      "nombre": "Nutrición Animal",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "3° Cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-bio",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-pqpa",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-bafa",
+          "condicion": "regular"
+        }
+      ]
+    },
+    {
+      "id": "tpa-mg",
+      "codigo": "10",
+      "nombre": "Mejoramiento Genético",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "3° Cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 4.5,
+      "cargaHorariaTotal": 72,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-bio",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-pqpa",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-eia",
+          "condicion": "regular"
+        }
+      ]
+    },
+    {
+      "id": "tpa-adm",
+      "codigo": "11",
+      "nombre": "Administración Rural",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "3° Cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-eia",
+          "condicion": "regular"
+        }
+      ]
+    },
+    {
+      "id": "tpa-pga",
+      "codigo": "12",
+      "nombre": "Principios de Gestión Ambiental",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "3° Cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 40,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-bio",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-pqpa",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-bapa",
+          "condicion": "regular"
+        }
+      ]
+    },
+    {
+      "id": "tpa-ba",
+      "codigo": "13",
+      "nombre": "Bienestar Animal",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "3° Cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 5,
+      "cargaHorariaTotal": 40,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-bio",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-pqpa",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-bafa",
+          "condicion": "regular"
+        }
+      ]
+    },
+    {
+      "id": "tpa-soc",
+      "codigo": "14",
+      "nombre": "Sociología",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "3° Cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48
+    },
+    {
+      "id": "tpa-spa",
+      "codigo": "15",
+      "nombre": "Sistemas de Producción Animal",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "4° Cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHoraria": 7,
+      "cargaHorariaTotal": 112,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-bapa",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-bafa",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-eia",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-nut",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-mg",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-ba",
+          "condicion": "regular"
+        }
+      ]
+    },
+    {
+      "id": "tpa-bioseg",
+      "codigo": "16",
+      "nombre": "Bioseguridad Aplicada a la Producción",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "4° Cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHoraria": 5.5,
+      "cargaHorariaTotal": 88,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-bafa",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-eia",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-nut",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-mg",
+          "condicion": "regular"
+        }
+      ]
+    },
+    {
+      "id": "tpa-lcl",
+      "codigo": "17",
+      "nombre": "Logística, Comercialización y Legislación",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "4° Cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHoraria": 3,
+      "cargaHorariaTotal": 48,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-eia",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-adm",
+          "condicion": "regular"
+        }
+      ]
+    },
+    {
+      "id": "tpa-tsru",
+      "codigo": "18",
+      "nombre": "Taller de Sociología Rural y Urbana y Prácticas Solidarias",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "4° Cuatrimestre",
+      "anioSugerido": 2,
+      "cuatrimestreSugerido": 2,
+      "cargaHoraria": 2.5,
+      "cargaHorariaTotal": 40,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-soc",
+          "condicion": "aprobada"
+        }
+      ]
+    },
+    {
+      "id": "tpa-o1",
+      "codigo": "19A",
+      "nombre": "Orientación en Producción de Equinos",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "5° Cuatrimestre (Orientaciones)",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 22.5,
+      "cargaHorariaTotal": 360,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-ipc",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-tys",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-ing",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-bapa",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-nut",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-mg",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-adm",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-ba",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-pga",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-spa",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-bioseg",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-lcl",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-tsru",
+          "condicion": "regular"
+        }
+      ]
+    },
+    {
+      "id": "tpa-o2",
+      "codigo": "19B",
+      "nombre": "Orientación en Producción de Rumiantes",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "5° Cuatrimestre (Orientaciones)",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 22.5,
+      "cargaHorariaTotal": 360,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-ipc",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-tys",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-ing",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-bapa",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-nut",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-mg",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-adm",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-ba",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-pga",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-spa",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-bioseg",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-lcl",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-tsru",
+          "condicion": "regular"
+        }
+      ]
+    },
+    {
+      "id": "tpa-o3",
+      "codigo": "19C",
+      "nombre": "Orientación en Producción de Porcinos",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "5° Cuatrimestre (Orientaciones)",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 22.5,
+      "cargaHorariaTotal": 360,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-ipc",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-tys",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-ing",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-bapa",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-nut",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-mg",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-adm",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-ba",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-pga",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-spa",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-bioseg",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-lcl",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-tsru",
+          "condicion": "regular"
+        }
+      ]
+    },
+    {
+      "id": "tpa-o4",
+      "codigo": "19D",
+      "nombre": "Orientación en Producción de Aves",
+      "tramo": "carrera",
+      "esObligatoria": false,
+      "ciclo": "5° Cuatrimestre (Orientaciones)",
+      "anioSugerido": 3,
+      "cuatrimestreSugerido": 1,
+      "cargaHoraria": 22.5,
+      "cargaHorariaTotal": 360,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-ipc",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-tys",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-ing",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-bapa",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-nut",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-mg",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-adm",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-ba",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-pga",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-spa",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-bioseg",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-lcl",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "tpa-tsru",
+          "condicion": "regular"
+        }
+      ]
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridasCantidad": 1,
+      "descripcion": "Se elige 1 orientación en el 5° cuatrimestre (360 h): Equinos, Rumiantes, Porcinos o Aves."
+    }
+  }
+}

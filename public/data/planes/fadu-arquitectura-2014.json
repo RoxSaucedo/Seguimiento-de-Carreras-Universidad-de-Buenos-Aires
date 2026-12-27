@@ -1,0 +1,1433 @@
+{
+  "schemaVersion": 1,
+  "id": "fadu-arquitectura-2014",
+  "facultad": "Facultad de Arquitectura, Diseño y Urbanismo",
+  "facultadSigla": "FADU",
+  "carrera": "Arquitectura",
+  "planNombre": "Plan 2014 (vigencia 2015)",
+  "anioPlan": 2014,
+  "esEjemplo": false,
+  "fuenteOficial": "https://www.fadu.uba.ar/arquitectura/ | Correlativas-ARQ.pdf (abril 2025) | CÓDIGO.UBA III-3.",
+  "ultimaActualizacion": "2026-12-27",
+  "notasPlan": "Carga horaria lectiva total oficial: 4212 h (38 asignaturas obligatorias + 20 créditos / 300 h de tramo optativo; para ingresantes desde 2015 incluye PPA de 60 h obligatoria + 240 h optativas). Los estudiantes anteriores a 2015 cursan 300 h optativas. Nota: Matemática II figura como 'MAT2' en el cuadro de correlatividades y 'M2' en la página web; Morfología I/II como M1/M2. Duración teórica: 6 años (CBC + 5 niveles).",
+  "reglaCorrelativasPorDefecto": {
+    "paraCursar": "regular",
+    "paraFinal": "aprobada"
+  },
+  "materias": [
+    {
+      "id": "arq-icse",
+      "codigo": "ICSE",
+      "nombre": "Introducción al Conocimiento de la Sociedad y el Estado",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "arq-ipc",
+      "codigo": "IPC",
+      "nombre": "Introducción al Pensamiento Científico",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "arq-icp1",
+      "codigo": "ICP1",
+      "nombre": "Introducción al Conocimiento Proyectual I",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 128
+    },
+    {
+      "id": "arq-icp2",
+      "codigo": "ICP2",
+      "nombre": "Introducción al Conocimiento Proyectual II",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 128
+    },
+    {
+      "id": "arq-mat",
+      "codigo": "MAT",
+      "nombre": "Matemática",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHoraria": 6,
+      "cargaHorariaTotal": 96
+    },
+    {
+      "id": "arq-fil",
+      "codigo": "FIL",
+      "nombre": "Filosofía",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 64
+    },
+    {
+      "id": "arq-td",
+      "codigo": "TD",
+      "nombre": "Taller de Dibujo",
+      "tramo": "cbc",
+      "esObligatoria": true,
+      "ciclo": "CBC",
+      "anioSugerido": 1,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 128
+    },
+    {
+      "id": "arq-a1",
+      "codigo": "A1",
+      "nombre": "Arquitectura I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 1",
+      "anioSugerido": 2,
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 240,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Promoción directa. Anual."
+    },
+    {
+      "id": "arq-iac",
+      "codigo": "IAC",
+      "nombre": "Introducción a la Arquitectura Contemporánea",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 1",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "arq-srg",
+      "codigo": "SRG",
+      "nombre": "Sistemas de Representación Geométrica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 1",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 120,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Promoción directa. Anual."
+    },
+    {
+      "id": "arq-itc",
+      "codigo": "ITC",
+      "nombre": "Introducción a los Tipos Constructivos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 1",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "arq-ite",
+      "codigo": "ITE",
+      "nombre": "Introducción a los Tipos Estructurales",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 1",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "arq-faa",
+      "codigo": "FAA",
+      "nombre": "Física Aplicada a la Arquitectura",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 1",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "arq-mat2",
+      "codigo": "MAT2",
+      "nombre": "Matemática II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 1",
+      "anioSugerido": 2,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 120,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "cbc",
+          "condicion": "aprobada",
+          "label": "CBC completo"
+        }
+      ],
+      "descripcion": "Anual."
+    },
+    {
+      "id": "arq-a2",
+      "codigo": "A2",
+      "nombre": "Arquitectura II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 2",
+      "anioSugerido": 3,
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 240,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-a1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-srg",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-itc",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Promoción directa. Anual."
+    },
+    {
+      "id": "arq-ra",
+      "codigo": "RA",
+      "nombre": "Representación Arquitectónica",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 2",
+      "anioSugerido": 3,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-srg",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa. 1° Cuat."
+    },
+    {
+      "id": "arq-h1",
+      "codigo": "H1",
+      "nombre": "Historia I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 2",
+      "anioSugerido": 3,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 120,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-iac",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-iac",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Anual."
+    },
+    {
+      "id": "arq-m1",
+      "codigo": "M1",
+      "nombre": "Morfología I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 2",
+      "anioSugerido": 3,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-srg",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa. 2° Cuat."
+    },
+    {
+      "id": "arq-c1",
+      "codigo": "C1",
+      "nombre": "Construcciones I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 2",
+      "anioSugerido": 3,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-itc",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-ite",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-mat2",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-itc",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "arq-e1",
+      "codigo": "E1",
+      "nombre": "Estructuras I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 2",
+      "anioSugerido": 3,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 120,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-itc",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-ite",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-mat2",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-ite",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Anual."
+    },
+    {
+      "id": "arq-i1",
+      "codigo": "I1",
+      "nombre": "Instalaciones I",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 2",
+      "anioSugerido": 3,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-itc",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-faa",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-mat2",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-faa",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "arq-a3",
+      "codigo": "A3",
+      "nombre": "Arquitectura III",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 3",
+      "anioSugerido": 4,
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 240,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-a2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-m1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-ra",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-iac",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-c1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-i1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-e1",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Promoción directa. Anual."
+    },
+    {
+      "id": "arq-mp",
+      "codigo": "MP",
+      "nombre": "Materialización de Proyectos",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 3",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-a2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-m1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-ra",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-iac",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-c1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-i1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-e1",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Promoción directa. 2° Cuat."
+    },
+    {
+      "id": "arq-m2",
+      "codigo": "M2",
+      "nombre": "Morfología II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 3",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-a1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-m1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-ra",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa. 1° Cuat."
+    },
+    {
+      "id": "arq-h2",
+      "codigo": "H2",
+      "nombre": "Historia II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 3",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 120,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-a1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-srg",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-h1",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-h1",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Anual."
+    },
+    {
+      "id": "arq-c2",
+      "codigo": "C2",
+      "nombre": "Construcciones II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 3",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-a1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-srg",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-c1",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-c1",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "arq-e2",
+      "codigo": "E2",
+      "nombre": "Estructuras II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 3",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 120,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-a1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-srg",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-c1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-e1",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-e1",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Anual."
+    },
+    {
+      "id": "arq-i2",
+      "codigo": "I2",
+      "nombre": "Instalaciones II",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 3",
+      "anioSugerido": 4,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-a1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-srg",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-c1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-i1",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-i1",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "arq-a4",
+      "codigo": "A4",
+      "nombre": "Arquitectura IV",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 4",
+      "anioSugerido": 5,
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 240,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-iac",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-itc",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-ite",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-faa",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-mat2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-a3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-m2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-mp",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-h1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-e1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-i2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-c2",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Promoción directa. Anual."
+    },
+    {
+      "id": "arq-t",
+      "codigo": "T",
+      "nombre": "Teoría de la Arquitectura",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 4",
+      "anioSugerido": 5,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-iac",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-itc",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-ite",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-faa",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-mat2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-a3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-m2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-mp",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-h1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-e1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-i1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-c1",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Promoción directa. Cuatrimestral."
+    },
+    {
+      "id": "arq-h3",
+      "codigo": "H3",
+      "nombre": "Historia III",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 4",
+      "anioSugerido": 5,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-iac",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-itc",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-ite",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-faa",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-mat2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-a2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-m1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-ra",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-h2",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-h2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "Nivel 2",
+          "condicion": "aprobada",
+          "label": "3° Nivel (Nivel 2) completo"
+        }
+      ],
+      "descripcion": "Cuatrimestral. Nota: en el cuadro FADU '3° Nivel' equivale a 3° año (Nivel 2)."
+    },
+    {
+      "id": "arq-c3",
+      "codigo": "C3",
+      "nombre": "Construcciones III",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 4",
+      "anioSugerido": 5,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-iac",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-itc",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-ite",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-faa",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-mat2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-a2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-m1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-ra",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-c2",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-c2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "Nivel 2",
+          "condicion": "aprobada",
+          "label": "3° Nivel (Nivel 2) completo"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "arq-e3",
+      "codigo": "E3",
+      "nombre": "Estructuras III",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 4",
+      "anioSugerido": 5,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 120,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-iac",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-itc",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-ite",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-faa",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-mat2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-a2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-m1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-ra",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-e2",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-e2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "Nivel 2",
+          "condicion": "aprobada",
+          "label": "3° Nivel (Nivel 2) completo"
+        }
+      ],
+      "descripcion": "Anual."
+    },
+    {
+      "id": "arq-i3",
+      "codigo": "I3",
+      "nombre": "Instalaciones III",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 4",
+      "anioSugerido": 5,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-iac",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-itc",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-ite",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-faa",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-mat2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-a2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-m1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-ra",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-c2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-i2",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-i2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "Nivel 2",
+          "condicion": "aprobada",
+          "label": "3° Nivel (Nivel 2) completo"
+        }
+      ],
+      "descripcion": "Cuatrimestral."
+    },
+    {
+      "id": "arq-pu",
+      "codigo": "PU",
+      "nombre": "Planificación Urbana",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 4",
+      "anioSugerido": 5,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 120,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-iac",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-itc",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-ite",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-faa",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-mat2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-a3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-m1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-ra",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-h1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-e1",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-i1",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-h2",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "Nivel 2",
+          "condicion": "aprobada",
+          "label": "3° Nivel (Nivel 2) completo"
+        }
+      ],
+      "descripcion": "Anual."
+    },
+    {
+      "id": "arq-ppa",
+      "codigo": "PPA",
+      "nombre": "Prácticas Profesionales Asistidas",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 4",
+      "anioSugerido": 5,
+      "cargaHorariaTotal": 60,
+      "correlativasCursar": [
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "Nivel 3",
+          "condicion": "aprobada",
+          "label": "4° Nivel (Nivel 3) completo"
+        }
+      ],
+      "descripcion": "Promoción directa. Obligatoria para ingresantes desde ciclo lectivo 2015 (4 créditos)."
+    },
+    {
+      "id": "arq-pur",
+      "codigo": "PUR",
+      "nombre": "Proyecto Urbano",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 5",
+      "anioSugerido": 6,
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 120,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-a4",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-h1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-e1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-i1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-t",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-h3",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-c3",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-e3",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-i3",
+          "condicion": "regular"
+        }
+      ],
+      "descripcion": "Promoción directa. Cuatrimestral."
+    },
+    {
+      "id": "arq-pa",
+      "codigo": "PA",
+      "nombre": "Proyecto Arquitectónico",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 5",
+      "anioSugerido": 6,
+      "cargaHoraria": 8,
+      "cargaHorariaTotal": 120,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-pur",
+          "condicion": "aprobada"
+        }
+      ],
+      "descripcion": "Promoción directa. Cuatrimestral. Trabajo individual integrador."
+    },
+    {
+      "id": "arq-dlo",
+      "codigo": "DLO",
+      "nombre": "Dirección y Legislación de Obra",
+      "tramo": "carrera",
+      "esObligatoria": true,
+      "ciclo": "Nivel 5",
+      "anioSugerido": 6,
+      "cargaHoraria": 4,
+      "cargaHorariaTotal": 120,
+      "correlativasCursar": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-a4",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-h1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-c1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-e1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-i1",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-h2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-c2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-e2",
+          "condicion": "regular"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-i2",
+          "condicion": "regular"
+        }
+      ],
+      "correlativasFinal": [
+        {
+          "tipo": "materia",
+          "materiaId": "arq-c3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "materia",
+          "materiaId": "arq-i3",
+          "condicion": "aprobada"
+        },
+        {
+          "tipo": "tramoCompleto",
+          "tramo": "carrera",
+          "ciclo": "Nivel 3",
+          "condicion": "aprobada",
+          "label": "4° Nivel (Nivel 3) completo"
+        }
+      ],
+      "descripcion": "Anual."
+    }
+  ],
+  "requisitosComplementarios": {
+    "optativas": {
+      "requeridosCreditos": 16,
+      "descripcion": "20 créditos (300 h) en total del tramo optativo: para ingresantes desde 2015 son 4 créditos (60 h) de PPA obligatoria + 16 créditos (240 h) en materias optativas (para anteriores a 2015: 300 h optativas). Incluye 'Diseño por Computadora' y Prácticas de Investigación."
+    }
+  }
+}
