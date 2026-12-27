@@ -71,25 +71,25 @@ export function ImportProgressModal({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/50"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#040B16]/55"
       role="dialog"
       aria-modal="true"
       aria-labelledby="import-modal-title"
       onClick={onClose}
     >
       <div
-        className="w-full max-w-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-5 sm:p-6 space-y-4"
+        className="w-full max-w-lg bg-uba-surface dark:bg-uba-night-surface border border-uba-border dark:border-uba-night-border rounded-xl p-5 sm:p-6 space-y-4"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-start justify-between gap-4">
           <div>
             <h2
               id="import-modal-title"
-              className="font-display text-lg font-bold text-slate-900 dark:text-slate-100"
+              className="font-display text-lg font-semibold text-uba-navy dark:text-uba-night-ink"
             >
               Importar respaldo de avance (.json)
             </h2>
-            <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">
+            <p className="mt-1 text-xs text-uba-ink-muted dark:text-uba-night-ink-muted">
               Plan activo: {activePlan.carrera} — {activePlan.planNombre}
             </p>
           </div>
@@ -97,13 +97,13 @@ export function ImportProgressModal({
             type="button"
             onClick={onClose}
             aria-label="Cerrar"
-            className="p-1.5 text-slate-500 hover:text-slate-900 dark:hover:text-slate-100 cursor-pointer"
+            className="p-1.5 text-uba-ink-subtle hover:text-uba-navy dark:text-uba-night-ink-muted dark:hover:text-uba-night-ink cursor-pointer"
           >
             <X className="w-5 h-5" aria-hidden="true" />
           </button>
         </div>
 
-        <label className="flex items-center justify-center gap-2 px-4 py-3 rounded-lg border border-dashed border-slate-300 dark:border-slate-700 hover:border-blue-600 dark:hover:border-blue-400 text-xs font-medium text-slate-700 dark:text-slate-300 cursor-pointer">
+        <label className="flex items-center justify-center gap-2 px-4 py-3 rounded-lg border border-dashed border-uba-border-strong dark:border-uba-night-border-strong hover:border-uba-navy dark:hover:border-uba-celeste-light text-xs font-medium text-uba-navy dark:text-uba-night-ink cursor-pointer">
           <Upload className="w-4 h-4" aria-hidden="true" />
           <span>Seleccionar archivo .json desde tu dispositivo</span>
           <input
@@ -117,7 +117,7 @@ export function ImportProgressModal({
         <div>
           <label
             htmlFor="import-json-textarea"
-            className="block text-xs font-medium text-slate-600 dark:text-slate-400 mb-1"
+            className="block text-xs font-medium text-uba-ink-muted dark:text-uba-night-ink-muted mb-1"
           >
             O pegá el contenido JSON del respaldo:
           </label>
@@ -127,7 +127,7 @@ export function ImportProgressModal({
             value={rawText}
             onChange={(e) => validateText(e.target.value)}
             placeholder='{"app": "uba-curriculum-tracker", ...}'
-            className="w-full p-3 text-xs font-mono rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100"
+            className="w-full p-3 text-xs font-mono rounded-lg border border-uba-border-strong dark:border-uba-night-border-strong bg-uba-canvas dark:bg-uba-night-input text-uba-ink dark:text-uba-night-ink focus-visible:outline-2 focus-visible:outline-uba-navy dark:focus-visible:outline-uba-celeste-light"
           />
         </div>
 
@@ -157,7 +157,7 @@ export function ImportProgressModal({
           <button
             type="button"
             onClick={onClose}
-            className="px-4 py-2 text-xs font-medium rounded-lg border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer"
+            className="px-4 py-2 text-xs font-medium rounded-lg border border-uba-border-strong dark:border-uba-night-border-strong text-uba-ink-muted dark:text-uba-night-ink-muted hover:bg-uba-surface-muted dark:hover:bg-uba-night-muted cursor-pointer"
           >
             Cancelar
           </button>
@@ -165,7 +165,7 @@ export function ImportProgressModal({
             type="button"
             disabled={!preview}
             onClick={handleApply}
-            className="px-4 py-2 text-xs font-medium rounded-lg bg-blue-700 hover:bg-blue-800 disabled:opacity-50 disabled:cursor-not-allowed text-white cursor-pointer"
+            className="px-4 py-2 text-xs font-medium rounded-lg bg-uba-navy hover:bg-uba-navy-deep dark:bg-uba-navy-dark-btn dark:hover:bg-uba-navy-dark-btn-hover disabled:opacity-50 disabled:cursor-not-allowed text-white cursor-pointer"
           >
             Sobrescribir e importar
           </button>
@@ -192,14 +192,14 @@ export function ResetProgressModal({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/50"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#040B16]/55"
       role="dialog"
       aria-modal="true"
       aria-labelledby="reset-modal-title"
       onClick={onClose}
     >
       <div
-        className="w-full max-w-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-5 sm:p-6 space-y-4"
+        className="w-full max-w-md bg-uba-surface dark:bg-uba-night-surface border border-uba-border dark:border-uba-night-border rounded-xl p-5 sm:p-6 space-y-4"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-start gap-3">
@@ -210,13 +210,13 @@ export function ResetProgressModal({
           <div>
             <h2
               id="reset-modal-title"
-              className="font-display text-base font-bold text-slate-900 dark:text-slate-100"
+              className="font-display text-base font-semibold text-uba-navy dark:text-uba-night-ink"
             >
               ¿Reiniciar avance de este plan?
             </h2>
-            <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-400">
+            <p className="mt-1.5 text-sm text-uba-ink-muted dark:text-uba-night-ink-muted">
               Se borrarán todas las materias aprobadas, notas, optativas y requisitos guardados en este navegador para{' '}
-              <strong className="text-slate-900 dark:text-slate-200">
+              <strong className="text-uba-ink dark:text-uba-night-ink">
                 {planName}
               </strong>
               . Esta acción no afecta a otros planes ni a respaldos ya exportados.
@@ -228,7 +228,7 @@ export function ResetProgressModal({
           <button
             type="button"
             onClick={onClose}
-            className="px-4 py-2 text-xs font-medium rounded-lg border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer"
+            className="px-4 py-2 text-xs font-medium rounded-lg border border-uba-border-strong dark:border-uba-night-border-strong text-uba-ink-muted dark:text-uba-night-ink-muted hover:bg-uba-surface-muted dark:hover:bg-uba-night-muted cursor-pointer"
           >
             Cancelar
           </button>

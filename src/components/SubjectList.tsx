@@ -51,15 +51,15 @@ export function SubjectList({
 }: SubjectListProps) {
   if (plan.materias.length === 0) {
     return (
-      <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-8 text-center">
+      <div className="bg-uba-surface dark:bg-uba-night-surface border border-uba-border dark:border-uba-night-border rounded-xl p-8 text-center">
         <BookOpen
-          className="w-8 h-8 text-slate-400 mx-auto mb-3"
+          className="w-8 h-8 text-uba-ink-subtle dark:text-uba-night-ink-subtle mx-auto mb-3"
           aria-hidden="true"
         />
-        <h3 className="font-display text-base font-semibold text-slate-900 dark:text-slate-100">
+        <h3 className="font-display text-base font-semibold text-uba-navy dark:text-uba-night-ink">
           Plan sin materias cargadas aún
         </h3>
-        <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-400 max-w-md mx-auto">
+        <p className="mt-1.5 text-sm text-uba-ink-muted dark:text-uba-night-ink-muted max-w-md mx-auto">
           Este plan de estudios aún no tiene materias cargadas para mostrar.
         </p>
       </div>
@@ -68,17 +68,17 @@ export function SubjectList({
 
   if (subjects.length === 0) {
     return (
-      <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-8 text-center">
-        <h3 className="font-display text-base font-semibold text-slate-900 dark:text-slate-100">
+      <div className="bg-uba-surface dark:bg-uba-night-surface border border-uba-border dark:border-uba-night-border rounded-xl p-8 text-center">
+        <h3 className="font-display text-base font-semibold text-uba-navy dark:text-uba-night-ink">
           Ninguna materia coincide con los filtros actuales
         </h3>
-        <p className="mt-1.5 text-sm text-slate-600 dark:text-slate-400">
+        <p className="mt-1.5 text-sm text-uba-ink-muted dark:text-uba-night-ink-muted">
           Probá limpiar la búsqueda o cambiar el filtro de estado y tramo.
         </p>
         <button
           type="button"
           onClick={onClearFilters}
-          className="mt-4 px-4 py-2 text-xs font-medium rounded-lg bg-blue-700 hover:bg-blue-800 text-white transition-colors cursor-pointer"
+          className="mt-4 px-4 py-2 text-xs font-medium rounded-lg bg-uba-navy hover:bg-uba-navy-deep dark:bg-uba-navy-dark-btn dark:hover:bg-uba-navy-dark-btn-hover text-white transition-colors cursor-pointer"
         >
           Restablecer filtros
         </button>
@@ -118,11 +118,11 @@ export function SubjectList({
 
         return (
           <section key={tramoGroup.tramo} className="space-y-4">
-            <div className="flex items-baseline justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-2">
-              <h2 className="font-display text-lg font-bold text-slate-900 dark:text-slate-100">
+            <div className="flex items-baseline justify-between gap-4 border-b border-uba-border-strong dark:border-uba-night-border-strong pb-2">
+              <h2 className="font-display text-xl font-semibold text-uba-navy dark:text-uba-night-ink">
                 {tramoGroup.title}
               </h2>
-              <span className="text-xs font-mono text-slate-500 dark:text-slate-400 tabular-nums">
+              <span className="text-xs font-mono text-uba-ink-subtle dark:text-uba-night-ink-muted tabular-nums">
                 {tramoGroup.items.length}{' '}
                 {tramoGroup.items.length === 1 ? 'materia' : 'materias'}
               </span>
@@ -137,12 +137,12 @@ export function SubjectList({
                 return (
                   <div key={cycleName} className="space-y-2">
                     {showCycleSubheader && (
-                      <h3 className="text-xs font-semibold text-slate-600 dark:text-slate-400 px-1">
+                      <h3 className="text-xs font-semibold text-uba-navy/80 dark:text-uba-celeste-light px-1">
                         {cycleName}
                       </h3>
                     )}
 
-                    <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl divide-y divide-slate-100 dark:divide-slate-800 overflow-hidden">
+                    <div className="bg-uba-surface dark:bg-uba-night-surface border border-uba-border dark:border-uba-night-border rounded-xl divide-y divide-uba-border/70 dark:divide-uba-night-border overflow-hidden">
                       {cycleSubjects.map((subject) => {
                         const evalResult = evaluateSubjectCorrelatives(
                           subject,
@@ -159,29 +159,29 @@ export function SubjectList({
                             key={subject.id}
                             className={`px-4 py-3.5 transition-colors ${
                               isSelected
-                                ? 'bg-blue-50/70 dark:bg-blue-950/30'
-                                : 'hover:bg-slate-50/80 dark:hover:bg-slate-800/40'
+                                ? 'bg-[#EBF1F8] dark:bg-uba-night-muted'
+                                : 'hover:bg-uba-surface-muted/60 dark:hover:bg-uba-night-muted/50'
                             }`}
                           >
                             <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
                               <div className="min-w-0 flex-1">
                                 <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
-                                  <span className="font-mono text-xs font-medium text-slate-500 dark:text-slate-400 tabular-nums">
+                                  <span className="font-mono text-xs font-medium text-uba-ink-subtle dark:text-uba-night-ink-muted tabular-nums">
                                     {subject.codigo}
                                   </span>
-                                  <span aria-hidden="true" className="text-slate-300 dark:text-slate-700">
+                                  <span aria-hidden="true" className="text-uba-border-strong dark:text-uba-night-border-strong">
                                     ·
                                   </span>
                                   <button
                                     type="button"
                                     onClick={() => onSelectSubject(subject.id)}
-                                    className="text-left font-medium text-sm sm:text-[15px] text-slate-900 dark:text-slate-100 hover:text-blue-700 dark:hover:text-blue-400 transition-colors cursor-pointer"
+                                    className="text-left font-medium text-sm sm:text-[15px] text-uba-ink dark:text-uba-night-ink hover:text-uba-navy dark:hover:text-uba-celeste-light transition-colors cursor-pointer"
                                   >
                                     {subject.nombre}
                                   </button>
                                 </div>
 
-                                <div className="mt-1.5 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs text-slate-600 dark:text-slate-400">
+                                <div className="mt-1.5 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs text-uba-ink-muted dark:text-uba-night-ink-muted">
                                   {/* Explicit Status with Icon + Label */}
                                   <StatusTextIndicator
                                     availability={evalResult.availability}
@@ -194,7 +194,7 @@ export function SubjectList({
                                   {typeof userEntry?.nota === 'number' && (
                                     <>
                                       <span aria-hidden="true">·</span>
-                                      <span className="font-mono font-medium text-slate-800 dark:text-slate-200 tabular-nums">
+                                      <span className="font-mono font-medium text-uba-navy dark:text-uba-night-ink tabular-nums">
                                         Nota: {userEntry.nota}
                                       </span>
                                     </>
@@ -241,7 +241,7 @@ export function SubjectList({
 
                                 {evalResult.availability === 'bloqueada' &&
                                   evalResult.missingForEnroll.length > 0 && (
-                                    <p className="mt-1.5 text-xs text-slate-500 dark:text-slate-400">
+                                    <p className="mt-1.5 text-xs text-uba-ink-subtle dark:text-uba-night-ink-muted">
                                       Requiere para cursar:{' '}
                                       {evalResult.missingForEnroll
                                         .map((m) =>
@@ -283,7 +283,7 @@ export function SubjectList({
                                       e.target.value as SubjectStatus
                                     )
                                   }
-                                  className="h-9 px-2.5 text-xs font-medium rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 text-slate-800 dark:text-slate-200 focus-visible:outline-2 focus-visible:outline-blue-600 cursor-pointer"
+                                  className="h-9 px-2.5 text-xs font-medium rounded-lg border border-uba-border-strong dark:border-uba-night-border-strong bg-uba-surface dark:bg-uba-night-input text-uba-ink dark:text-uba-night-ink focus-visible:outline-2 focus-visible:outline-uba-navy dark:focus-visible:outline-uba-celeste-light cursor-pointer"
                                 >
                                   {STATUS_OPTIONS.map((opt) => (
                                     <option key={opt.value} value={opt.value}>
@@ -296,7 +296,7 @@ export function SubjectList({
                                   type="button"
                                   onClick={() => onSelectSubject(subject.id)}
                                   aria-label={`Ver detalle de ${subject.nombre}`}
-                                  className="inline-flex items-center gap-1 h-9 px-3 text-xs font-medium rounded-lg border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+                                  className="inline-flex items-center gap-1 h-9 px-3 text-xs font-medium rounded-lg border border-uba-border-strong dark:border-uba-night-border-strong text-uba-navy dark:text-uba-night-ink hover:bg-uba-surface-muted dark:hover:bg-uba-night-muted transition-colors whitespace-nowrap shrink-0 cursor-pointer"
                                 >
                                   <span>Detalle</span>
                                   <ChevronRight
@@ -362,7 +362,7 @@ function StatusTextIndicator({
 
   if (availability === 'cursando') {
     return (
-      <span className="inline-flex items-center gap-1 font-medium text-blue-700 dark:text-blue-400">
+      <span className="inline-flex items-center gap-1 font-medium text-uba-navy dark:text-uba-celeste-light">
         <BookOpen className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
         <span>En curso</span>
       </span>
@@ -371,7 +371,7 @@ function StatusTextIndicator({
 
   if (availability === 'habilitada') {
     return (
-      <span className="inline-flex items-center gap-1 font-medium text-sky-700 dark:text-sky-400">
+      <span className="inline-flex items-center gap-1 font-medium text-[#1D6BA0] dark:text-[#78BCEB]">
         <Unlock className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
         <span>Habilitada para cursar</span>
       </span>
@@ -379,7 +379,7 @@ function StatusTextIndicator({
   }
 
   return (
-    <span className="inline-flex items-center gap-1 font-medium text-slate-500 dark:text-slate-400">
+    <span className="inline-flex items-center gap-1 font-medium text-uba-ink-subtle dark:text-uba-night-ink-subtle">
       <Lock className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
       <span className="tabular-nums">
         Bloqueada ({missingCount}{' '}

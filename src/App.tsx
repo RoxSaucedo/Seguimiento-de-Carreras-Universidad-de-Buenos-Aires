@@ -347,7 +347,7 @@ export default function App() {
   }, [activePlan, selectedSubjectId]);
 
   return (
-    <div id="top" className="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100">
+    <div id="top" className="min-h-screen flex flex-col bg-uba-canvas dark:bg-uba-night text-uba-ink dark:text-uba-night-ink">
       <Header
         activeTab={activeTab}
         onSelectTab={setActiveTab}
@@ -419,7 +419,7 @@ export default function App() {
         {catalogLoading || planLoading ? (
           <LoadingSkeleton />
         ) : !activePlan || !metrics ? (
-          <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-8 text-center text-sm text-slate-600 dark:text-slate-400">
+          <div className="bg-uba-surface dark:bg-uba-night-surface border border-uba-border dark:border-uba-night-border rounded-xl p-8 text-center text-sm text-uba-ink-muted dark:text-uba-night-ink-muted">
             Seleccioná una facultad y carrera para comenzar.
           </div>
         ) : (
@@ -474,10 +474,13 @@ export default function App() {
         )}
       </main>
 
-      <footer className="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 py-4 px-4 sm:px-6 lg:px-8 text-xs text-slate-500 dark:text-slate-400">
+      <footer className="border-t border-uba-border dark:border-uba-night-border bg-uba-surface dark:bg-uba-night-surface py-4 px-4 sm:px-6 lg:px-8 text-xs text-uba-ink-subtle dark:text-uba-night-ink-muted">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
-          <span>
-            UBA Curriculum Tracker — Datos guardados localmente en tu navegador
+          <span className="font-medium text-uba-navy dark:text-uba-night-ink">
+            UBA Curriculum Tracker
+            <span className="font-normal text-uba-ink-subtle dark:text-uba-night-ink-muted">
+              {' '}· Datos guardados localmente en tu navegador
+            </span>
           </span>
           <span>Sitio estático compatible con GitHub Pages</span>
         </div>
@@ -527,11 +530,11 @@ function LoadingSkeleton() {
         {[0, 1, 2, 3].map((i) => (
           <div
             key={i}
-            className="h-28 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800"
+            className="h-28 rounded-xl bg-uba-surface dark:bg-uba-night-surface border border-uba-border dark:border-uba-night-border"
           />
         ))}
       </div>
-      <div className="h-64 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800" />
+      <div className="h-64 rounded-xl bg-uba-surface dark:bg-uba-night-surface border border-uba-border dark:border-uba-night-border" />
     </div>
   );
 }

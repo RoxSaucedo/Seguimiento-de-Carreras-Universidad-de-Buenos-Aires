@@ -1,9 +1,40 @@
 @import "tailwindcss";
 @custom-variant dark (&:where(.dark, .dark *));
 
+@theme {
+  --color-uba-navy: #002d62;
+  --color-uba-navy-deep: #001f45;
+  --color-uba-navy-mid: #164b86;
+  --color-uba-navy-dark-btn: #1e5c9e;
+  --color-uba-navy-dark-btn-hover: #286db8;
+  --color-uba-celeste: #569cd6;
+  --color-uba-celeste-light: #7db8e8;
+  --color-uba-gold: #b8933a;
+  --color-uba-gold-light: #d4b25e;
+
+  --color-uba-canvas: #f5f7fb;
+  --color-uba-surface: #ffffff;
+  --color-uba-surface-muted: #edf1f7;
+  --color-uba-border: #d7dfeb;
+  --color-uba-border-strong: #c3cede;
+  --color-uba-ink: #0c1b2e;
+  --color-uba-ink-muted: #46576d;
+  --color-uba-ink-subtle: #5c6e85;
+
+  --color-uba-night: #08111f;
+  --color-uba-night-surface: #0f1b2e;
+  --color-uba-night-input: #0a1424;
+  --color-uba-night-muted: #16253d;
+  --color-uba-night-border: #1e314d;
+  --color-uba-night-border-strong: #2b4266;
+  --color-uba-night-ink: #edf2f8;
+  --color-uba-night-ink-muted: #9eb3cc;
+  --color-uba-night-ink-subtle: #7f97b4;
+}
+
 @layer base {
   :root {
-    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-display: 'Source Serif 4', Georgia, 'Times New Roman', serif;
     --font-sans: 'Public Sans', system-ui, -apple-system, sans-serif;
     --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
   }
