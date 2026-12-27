@@ -153,12 +153,12 @@ Este es un producto independiente y no oficial. No está afiliado, patrocinado n
 
 ## Licencia y contacto comercial
 
-**Copyright © 2026 [Tu Nombre o Empresa]. Todos los derechos reservados.**
+**Copyright © 2026 [Roxana Saucedo]. Todos los derechos reservados.**
 
 Este software y su base de datos de planes de estudio se distribuyen bajo **licencia comercial / propietario**. No se permite su copia, redistribución, reventa, publicación ni uso comercial sin autorización previa y por escrito del titular.
 
 Para licencias, adquisición del proyecto, demostraciones o desarrollo a medida:
 
-- **Email:** `[tu-email@ejemplo.com]`
-- **Sitio / Portfolio:** `[https://tu-sitio.com]`
-- **Contacto directo:** `[tu-linkedin-o-whatsapp]`
+- **Email:** `[roxanan.saucedo@gmail.com]`
+- **Sitio / Portfolio:** `[https://[(https://github.com/RoxSaucedo)]`
+- **Contacto directo:** `[+54 9 11 3007-6915]`
