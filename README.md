@@ -2,30 +2,39 @@
   <img src="./public/favicon.svg" alt="Emblema de UBA Curriculum Tracker" width="76" height="76" />
   <h1>UBA Curriculum Tracker</h1>
   <p>
-    Seguidor modular de avance académico, correlatividades, optativas y requisitos complementarios para carreras de la Universidad de Buenos Aires.
+    Plataforma web modular para el seguimiento de avance académico, correlatividades, optativas y requisitos de graduación en carreras de la Universidad de Buenos Aires.
   </p>
   <p>
-    <strong>13 facultades</strong> · <strong>126 planes de estudio</strong> · <strong>100% local y estático</strong>
+    <strong>13 facultades</strong> · <strong>126 planes de estudio</strong> · <strong>Costo de infraestructura mínimo</strong> · <strong>Licencia comercial</strong>
   </p>
 </div>
 
 ---
 
-## Características principales
+## Por qué este producto
 
-- **Catálogo completo de las 13 facultades de la UBA** con carga bajo demanda desde archivos JSON estáticos.
-- **Evaluación automática de correlatividades** para cursar y rendir final, incluyendo reglas compuestas:
+- **Cobertura única**: las 13 facultades de la UBA y 126 planes de grado, profesorado y tecnicatura ya estructurados y validados en JSON.
+- **Arquitectura sin backend obligatorio**: funciona como aplicación web estática (hosting gratuito o de muy bajo costo), con carga bajo demanda de cada plan para una experiencia rápida.
+- **Diseño institucional y moderno**: identidad visual cuidada en modo claro y oscuro, pensada para uso diario en escritorio y dispositivos móviles.
+- **Fácil de mantener y escalar**: agregar un nuevo plan o actualizar una correlatividad solo requiere editar un archivo JSON, sin tocar el código fuente.
+- **Privacidad por defecto**: el progreso del estudiante se almacena localmente en su navegador, con exportación e importación de respaldos `.json` (ideal como base lista para comercializar o extender con cuentas en la nube).
+
+---
+
+## Funcionalidades incluidas
+
+- **Motor de correlatividades compuestas** para cursar y rendir final:
   - Materia puntual (`regular` o `aprobada`)
   - Tramo o ciclo completo (`tramoCompleto`)
   - Opciones alternativas (`anyOf`)
   - Cantidad mínima de materias (`cantidadMinima`)
   - Créditos mínimos (`creditosMinimos`)
-- **Estados académicos y registro personal por materia**: `pendiente`, `cursando`, `regular`, `aprobada` y `equivalencia`, con nota opcional (0 a 10), cuatrimestre, cátedra/turno y observaciones.
-- **Panel de resumen e indicador flotante** con porcentaje de avance, materias restantes, promedio académico (calculado sobre materias con nota), desglose por tramo (CBC / Carrera) y por ciclo.
-- **Filtros y búsqueda instantánea** por nombre o código, estado, tramo/ciclo y conmutador de *Solo habilitadas para cursar*.
-- **Requisitos complementarios**: seguimiento de optativas, seminarios (sugeridos o personalizados), idiomas exigidos, tesis, prácticas profesionales y créditos adicionales.
-- **Privacidad total y respaldos portables**: todos los datos se guardan en el `localStorage` del navegador. Permite exportar e importar respaldos en formato `.json` o reiniciar el avance de un plan puntual.
-- **Modo claro y modo oscuro** con estética institucional inspirada en la UBA y diseño adaptable a escritorio y móvil.
+- **Registro académico detallado por materia**: estados (`pendiente`, `cursando`, `regular`, `aprobada`, `equivalencia`), nota opcional (0 a 10), cuatrimestre, cátedra/turno y notas personales.
+- **Panel de métricas e indicador flotante**: porcentaje de avance, materias restantes, promedio académico, desglose por tramo (CBC / Carrera) y por ciclo.
+- **Búsqueda y filtros instantáneos** por nombre o código, estado, tramo/ciclo y filtro rápido *Solo habilitadas para cursar*.
+- **Requisitos complementarios**: gestión de optativas, seminarios (sugeridos o personalizados), idiomas exigidos, tesis, prácticas profesionales y créditos adicionales.
+- **Respaldo portable**: exportación e importación de progreso en `.json` y reinicio independiente por plan.
+- **Tema claro y oscuro** persistente.
 
 ---
 
@@ -89,45 +98,27 @@ npm run preview
 
 ---
 
-## Despliegue en GitHub Pages
+## Despliegue
 
-El proyecto ya incluye el workflow [`.github/workflows/deploy.yml`](./.github/workflows/deploy.yml) y `base: './'` en [`vite.config.ts`](./vite.config.ts), por lo que funciona correctamente tanto en un dominio raíz como en un subdirectorio de repositorio (`https://<usuario>.github.io/<repositorio>/`).
-
-1. Subí este repositorio a GitHub con tu rama principal llamada `main` (o `master`).
-2. En el repositorio, ingresá a **Settings → Pages**.
-3. En **Build and deployment → Source**, seleccioná **GitHub Actions**.
-4. Cada push a `main` / `master` (o ejecución manual desde la pestaña **Actions**) compilará `./dist` y lo publicará automáticamente.
+La aplicación está configurada con `base: './'` en [`vite.config.ts`](./vite.config.ts) y un workflow listo en [`.github/workflows/deploy.yml`](./.github/workflows/deploy.yml), por lo que puede publicarse fácilmente en **GitHub Pages**, **Vercel**, **Netlify**, **Cloudflare Pages** o cualquier servidor de archivos estáticos.
 
 ---
 
 ## Estructura del proyecto
 
 ```text
-├── .github/workflows/deploy.yml   # Despliegue automático a GitHub Pages
+├── .github/workflows/deploy.yml   # Despliegue automatizado opcional
 ├── public/
 │   ├── favicon.svg                # Emblema original inspirado en la UBA
 │   └── data/planes/
 │       ├── index.json             # Catálogo maestro de facultades y planes
 │       └── *.json                 # Un archivo JSON por cada plan de estudios
 ├── src/
-│   ├── components/
-│   │   ├── BackupModals.tsx       # Modales de importación y reinicio
-│   │   ├── ComplementaryRequirements.tsx
-│   │   ├── FloatingProgress.tsx   # Indicador flotante de avance
-│   │   ├── Header.tsx             # Encabezado y navegación principal
-│   │   ├── PlanSelectorBar.tsx    # Selectores de facultad/plan y modo oscuro
-│   │   ├── ProgressSummary.tsx    # Tarjetas de métricas y progreso por tramo
-│   │   ├── SubjectDetailDrawer.tsx# Panel lateral de detalle y correlatividades
-│   │   ├── SubjectFilters.tsx     # Buscador y filtros
-│   │   └── SubjectList.tsx        # Listado agrupado por tramo y ciclo
-│   ├── types/curriculum.ts        # Tipos TypeScript del esquema de planes y progreso
-│   ├── utils/
-│   │   ├── correlatives.ts        # Motor de evaluación de correlatividades
-│   │   ├── metrics.ts             # Cálculo de avance y promedios
-│   │   ├── planLoader.ts          # Carga bajo demanda de catálogo y planes
-│   │   └── storage.ts             # Persistencia en localStorage y respaldos JSON
+│   ├── components/                # Interfaz modular (header, métricas, filtros, drawer, modales)
+│   ├── types/curriculum.ts        # Esquema TypeScript de planes y progreso
+│   ├── utils/                     # Motor de correlatividades, métricas, carga y respaldos
 │   ├── App.tsx
-│   └── index.css                  # Tokens de paleta UBA y estilos base
+│   └── index.css                  # Tokens de paleta institucional y estilos base
 ├── index.html
 ├── package.json
 └── vite.config.ts
@@ -135,57 +126,39 @@ El proyecto ya incluye el workflow [`.github/workflows/deploy.yml`](./.github/wo
 
 ---
 
-## Cómo agregar o actualizar un plan de estudios
+## Posibles extensiones comerciales
 
-1. Creá o editá el archivo correspondiente en `public/data/planes/<facultad>-<carrera>-<anio>.json` respetando el tipo `CurriculumPlan` definido en [`src/types/curriculum.ts`](./src/types/curriculum.ts):
+La base de código está preparada para escalar según el modelo de negocio:
 
-```json
-{
-  "schemaVersion": 1,
-  "id": "mi-facultad-carrera-2025",
-  "facultad": "Facultad de Ejemplo",
-  "facultadSigla": "FEJ",
-  "carrera": "Licenciatura en Ejemplo",
-  "planNombre": "Plan 2025",
-  "anioPlan": 2025,
-  "reglaCorrelativasPorDefecto": {
-    "paraCursar": "regular",
-    "paraFinal": "aprobada"
-  },
-  "materias": [
-    {
-      "id": "cbc-01",
-      "codigo": "CBC-01",
-      "nombre": "Introducción al Pensamiento Científico",
-      "tramo": "cbc",
-      "ciclo": "CBC",
-      "anioSugerido": 1,
-      "correlativasCursar": [],
-      "correlativasFinal": []
-    }
-  ]
-}
-```
-
-2. Registrá la entrada en `public/data/planes/index.json` con el mismo `id`, `facultad`, `facultadSigla`, `carrera`, `planNombre` y `archivo`.
-3. Ejecutá `npm run lint && npm run build` para verificar que todo compile sin errores.
+- **Versión SaaS / freemium**: sincronización en la nube con cuentas de usuario y acceso multidispositivo.
+- **Personalización institucional**: adaptación de marca blanca para centros de estudiantes, academias o institutos de apoyo universitario.
+- **Planificación inteligente**: armado sugerido de cuatrimestres, calendario de parciales/finales y alertas de correlatividades críticas.
+- **Expansión a otras universidades**: la estructura JSON permite incorporar nuevas instituciones reutilizando el mismo motor.
 
 ---
 
 ## Privacidad y respaldo de datos
 
-- La aplicación no utiliza servidores propios ni envía datos personales a terceros.
-- Todo el progreso se almacena en el `localStorage` del navegador.
-- Si cambiás de dispositivo o limpiás los datos del navegador, usá **Exportar respaldo** para descargar un archivo `.json` y **Importar avance** para restaurarlo cuando lo necesites.
+- Sin backend obligatorio ni envío de datos personales a terceros en la versión actual.
+- El avance del usuario se persiste en `localStorage`.
+- Incluye **Exportar respaldo** e **Importar avance** en formato `.json` para conservar o migrar los datos entre dispositivos.
 
 ---
 
 ## Aviso
 
-Este es un proyecto independiente desarrollado con fines informativos y de organización personal. No es una aplicación oficial ni está afiliado a la Universidad de Buenos Aires. Algunos planes cargados pueden estar marcados como parciales o requerir revisión; verificá siempre la información vigente en el sitio oficial de cada facultad.
+Este es un producto independiente y no oficial. No está afiliado, patrocinado ni avalado por la Universidad de Buenos Aires. Algunos planes incluidos pueden requerir revisión o actualización frente a reformas curriculares; se recomienda contrastar siempre con la normativa oficial vigente de cada facultad.
 
 ---
 
-## Licencia
+## Licencia y contacto comercial
 
-Distribuido bajo licencia **Apache-2.0**.
+**Copyright © 2026 [Tu Nombre o Empresa]. Todos los derechos reservados.**
+
+Este software y su base de datos de planes de estudio se distribuyen bajo **licencia comercial / propietario**. No se permite su copia, redistribución, reventa, publicación ni uso comercial sin autorización previa y por escrito del titular.
+
+Para licencias, adquisición del proyecto, demostraciones o desarrollo a medida:
+
+- **Email:** `[tu-email@ejemplo.com]`
+- **Sitio / Portfolio:** `[https://tu-sitio.com]`
+- **Contacto directo:** `[tu-linkedin-o-whatsapp]`

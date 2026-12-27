@@ -1,6 +1,7 @@
 /**
  * @license
- * SPDX-License-Identifier: Apache-2.0
+ * Copyright (c) 2026 [Tu Nombre o Empresa]. Todos los derechos reservados.
+ * Software propietario — prohibida su copia, redistribución o reventa sin autorización.
  */
 
 import { useCallback, useEffect, useMemo, useState } from 'react';
